@@ -1,0 +1,64 @@
+dataset_sodium_modulated_normalized.npz: 308 campioni di test, 100 istantanee, t_plus_factor da 0.7504 a 1.249
+
+RMSE in mol/m3 su c_e, mediana dentro la fascia, mediana fra semi.
+Colonne: modi temporali / hidden / perdita.
+
+fascia di t_plus_factor     n              m62/h32/dati/ic/fp32         m62/h32/h1/canale/ic/fp32  62/h32/h1/canale/pd8-1-1/ic/fp32  canale/pdx0.948/pdt0.582/ic/fp32        m62/h32/h1/globale/ic/fp32  m62/h32/h1/globale/qt0.8/ic/fp32
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   0.75 - 0.867     77                             0.816                             0.736                             0.579                             0.525                             0.535                             0.523
+  0.867 - 1.01      77                             0.799                             0.663                             0.496                             0.486                             0.497                             0.473
+   1.01 - 1.13      77                             0.722                             0.594                             0.476                             0.461                             0.464                             0.480
+   1.13 - 1.25      77                             0.829                             0.699                             0.511                             0.482                             0.503                             0.498
+
+Crescita dalla prima all'ultima fascia:
+  m62/h32/dati/ic/fp32     0.816 -> 0.829   x1.02
+  m62/h32/h1/canale/ic/fp32 0.736 -> 0.699   x0.95
+  m62/h32/h1/canale/pd8-1-1/ic/fp32 0.579 -> 0.511   x0.88
+  m62/h32/h1/canale/pdx0.948/pdt0.582/ic/fp32 0.525 -> 0.482   x0.92
+  m62/h32/h1/globale/ic/fp32 0.535 -> 0.503   x0.94
+  m62/h32/h1/globale/qt0.8/ic/fp32 0.523 -> 0.498   x0.95
+
+Scarto relativo rispetto a 'm62/h32/dati/ic/fp32', fascia per fascia (negativo = il braccio sbaglia meno):
+  m62/h32/h1/canale/ic/fp32            -8.6%~   -20.2%   -16.6%   -12.0%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 3)
+  m62/h32/h1/canale/pd8-1-1/ic/fp32   -30.7%   -39.6%   -32.8%   -37.4%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/canale/pdx0.948/pdt0.582/ic/fp32  -34.9%   -40.3%   -35.4%   -39.6%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/globale/ic/fp32          -34.0%   -38.9%   -33.5%   -38.1%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/globale/qt0.8/ic/fp32    -34.7%   -39.3%   -33.5%   -38.2%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+
+Lettura: segno costante in tutte le fasce significa che l'ordinamento dei bracci
+  non dipende da dove cada il campione lungo 't_plus_factor', quindi la larghezza
+  scelta per quella dimensione non cambia la conclusione. Un segno che cambia
+  significa il contrario, e allora va dichiarato su quale sottointervallo il
+  risultato vale.  (5 bracci su 5 a segno costante)
+dataset_lithium_modulated_normalized.npz: 308 campioni di test, 100 istantanee, t_plus_factor da 0.7504 a 1.249
+
+RMSE in mol/m3 su c_e, mediana dentro la fascia, mediana fra semi.
+Colonne: modi temporali / hidden / perdita.
+
+fascia di t_plus_factor     n              m62/h32/dati/ic/fp32         m62/h32/h1/canale/ic/fp32  62/h32/h1/canale/pd8-1-1/ic/fp32  canale/pdx0.912/pdt0.819/ic/fp32        m62/h32/h1/globale/ic/fp32  m62/h32/h1/globale/qt0.8/ic/fp32
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   0.75 - 0.867     77                             0.646                             0.547                             0.440                             0.429                             0.438                             0.483
+  0.867 - 1.01      77                             0.661                             0.521                             0.455                             0.449                             0.449                             0.463
+   1.01 - 1.13      77                             0.654                             0.520                             0.446                             0.418                             0.398                             0.428
+   1.13 - 1.25      77                             0.707                             0.620                             0.515                             0.479                             0.488                             0.544
+
+Crescita dalla prima all'ultima fascia:
+  m62/h32/dati/ic/fp32     0.646 -> 0.707   x1.09
+  m62/h32/h1/canale/ic/fp32 0.547 -> 0.620   x1.13
+  m62/h32/h1/canale/pd8-1-1/ic/fp32 0.440 -> 0.515   x1.17
+  m62/h32/h1/canale/pdx0.912/pdt0.819/ic/fp32 0.429 -> 0.479   x1.12
+  m62/h32/h1/globale/ic/fp32 0.438 -> 0.488   x1.11
+  m62/h32/h1/globale/qt0.8/ic/fp32 0.483 -> 0.544   x1.13
+
+Scarto relativo rispetto a 'm62/h32/dati/ic/fp32', fascia per fascia (negativo = il braccio sbaglia meno):
+  m62/h32/h1/canale/ic/fp32           -14.4%   -20.7%   -18.2%   -14.8%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/canale/pd8-1-1/ic/fp32   -29.5%   -27.7%   -31.4%   -27.0%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/canale/pdx0.912/pdt0.819/ic/fp32  -33.4%   -31.2%   -34.5%   -33.1%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/globale/ic/fp32          -31.1%   -30.3%   -34.7%   -31.0%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+  m62/h32/h1/globale/qt0.8/ic/fp32    -26.4%   -29.1%   -33.5%   -24.7%   segno costante (meglio in tutte le 4 fasce, concorde sui semi in 4)
+
+Lettura: segno costante in tutte le fasce significa che l'ordinamento dei bracci
+  non dipende da dove cada il campione lungo 't_plus_factor', quindi la larghezza
+  scelta per quella dimensione non cambia la conclusione. Un segno che cambia
+  significa il contrario, e allora va dichiarato su quale sottointervallo il
+  risultato vale.  (5 bracci su 5 a segno costante)

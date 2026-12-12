@@ -1,0 +1,379 @@
+{
+ "solutore": "risultati/efficienza_solutore_aurorapc.json",
+ "fno": "risultati/efficienza_fno_aurorapc_h80.json",
+ "macchina": "AURORAPC",
+ "insiemi": {
+  "sodium_constant": {
+   "tempo_dati_s": 0.23773515000240877,
+   "surrogato_s": {
+    "gpu_lotto_1": 0.00720210000872612,
+    "gpu_lotto_32": 0.003132873438516981,
+    "gpu_lotto_308": 0.012063691233792766,
+    "cpu_lotto_1": 0.3760927999392152,
+    "cpu_lotto_32": 0.04517263124944293,
+    "cpu_lotto_308": 0.04370886396107191,
+    "cpu_1thread_lotto_1": 0.35465739999199286,
+    "cpu_1thread_lotto_32": 0.0866565812502813,
+    "cpu_1thread_lotto_308": 0.09531128506498206
+   },
+   "accelerazione_dati": {
+    "gpu_lotto_1": 33.00914312691674,
+    "gpu_lotto_32": 75.88405809171348,
+    "gpu_lotto_308": 19.706667337146857,
+    "cpu_lotto_1": 0.6321183230331237,
+    "cpu_lotto_32": 5.262813863767136,
+    "cpu_lotto_308": 5.43906037489652,
+    "cpu_1thread_lotto_1": 0.6703233881706011,
+    "cpu_1thread_lotto_32": 2.7434171366140414,
+    "cpu_1thread_lotto_308": 2.4943022207740024
+   },
+   "livelli": {
+    "DFN:x20:r60": {
+     "tempo_s": 0.23773515000240877,
+     "E0": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accurato_quanto_il_surrogato": true,
+     "accelerazione_gpu_lotto_1": 33.00914312691674,
+     "accelerazione_cpu_lotto_1": 0.6321183230331237
+    },
+    "DFN:x20:r10": {
+     "tempo_s": 0.0786799980001524,
+     "E0": [
+      0.0025389125881028814,
+      0.05261895684966511,
+      0.022841444726955484
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 10.924591147696244,
+     "accelerazione_cpu_lotto_1": 0.20920368061518013
+    },
+    "DFN:x20:r20": {
+     "tempo_s": 0.1092367099947296,
+     "E0": [
+      0.0010485586485827105,
+      0.018984331194146168,
+      0.00941408480718933
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 15.167341450740418,
+     "accelerazione_cpu_lotto_1": 0.29045147902960294
+    },
+    "DFN:x20:r30": {
+     "tempo_s": 0.1421943200007081,
+     "E0": [
+      0.0005423567907392233,
+      0.008886541503918013,
+      0.004722959301104098
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 19.743452580278582,
+     "accelerazione_cpu_lotto_1": 0.3780830689225899
+    },
+    "DFN:x20:r120": {
+     "tempo_s": 0.41624077199026943,
+     "E0": [
+      0.00025331147797601867,
+      0.0029979872346090827,
+      0.001865785952835519
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 57.79436157314518,
+     "accelerazione_cpu_lotto_1": 1.1067501745780377
+    },
+    "DFN:x40:r60": {
+     "tempo_s": 0.469003987996839,
+     "E0": [
+      0.0003544506067114879,
+      0.0001812208901869628,
+      0.00018002665558970065
+     ],
+     "accurato_quanto_il_surrogato": true,
+     "accelerazione_gpu_lotto_1": 65.12044923405537,
+     "accelerazione_cpu_lotto_1": 1.2470432512205507
+    },
+    "DFN:x80:r60": {
+     "tempo_s": 0.9537705340166576,
+     "E0": [
+      0.0003715774447341112,
+      0.00018518889381684826,
+      0.00018322575439309175
+     ],
+     "accurato_quanto_il_surrogato": true,
+     "accelerazione_gpu_lotto_1": 132.42950429195122,
+     "accelerazione_cpu_lotto_1": 2.53599785523894
+    },
+    "SPMe:x20:r60": {
+     "tempo_s": 0.016935670014936476,
+     "E0": [
+      0.01791450179439522,
+      0.009829229627339078,
+      0.05779417541176164
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 2.3514905367069447,
+     "accelerazione_cpu_lotto_1": 0.04503056165306448
+    },
+    "SPM:x20:r60": {
+     "tempo_s": 0.012500129994004966,
+     "E0": [
+      0.46535403675121356,
+      0.009883085163295707,
+      0.05780280619679541
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 1.7356229403729067,
+     "accelerazione_cpu_lotto_1": 0.03323682345427847
+    }
+   },
+   "E0_surrogato_stessi_campioni": {
+    "dati": [
+     0.0017492587699587216,
+     0.0019361098619518754,
+     0.002009672959913585
+    ],
+    "dati_h80": [
+     0.0010619606008560204,
+     0.0008122135513628696,
+     0.0011120300493206539
+    ],
+    "per_direzione_h80": [
+     0.0006913113602106171,
+     0.001239628300755712,
+     0.0015044081562760234
+    ],
+    "senza_x_h80": [
+     0.0007173062917057998,
+     0.0010132813824931916,
+     0.0011279868695426173
+    ]
+   },
+   "pari_accuratezza": {
+    "livello": "DFN:x20:r60",
+    "tempo_s": 0.23773515000240877,
+    "accelerazione": {
+     "gpu_lotto_1": 33.00914312691674,
+     "gpu_lotto_32": 75.88405809171348,
+     "gpu_lotto_308": 19.706667337146857,
+     "cpu_lotto_1": 0.6321183230331237,
+     "cpu_lotto_32": 5.262813863767136,
+     "cpu_lotto_308": 5.43906037489652,
+     "cpu_1thread_lotto_1": 0.6703233881706011,
+     "cpu_1thread_lotto_32": 2.7434171366140414,
+     "cpu_1thread_lotto_308": 2.4943022207740024
+    }
+   },
+   "debito_s": 4573.763174409866,
+   "pareggio_interrogazioni": {
+    "gpu_lotto_1": 19839.94561532588,
+    "gpu_lotto_32": 19495.817523169873,
+    "gpu_lotto_308": 20267.35325488992,
+    "cpu_lotto_1": null,
+    "cpu_lotto_32": 23752.094665304234,
+    "cpu_lotto_308": 23572.904825047448,
+    "cpu_1thread_lotto_1": null,
+    "cpu_1thread_lotto_32": 30274.07005631604,
+    "cpu_1thread_lotto_308": 32113.741446486718
+   },
+   "pareggio_pari_accuratezza": {
+    "gpu_lotto_1": 19839.94561532588,
+    "gpu_lotto_32": 19495.817523169873,
+    "gpu_lotto_308": 20267.35325488992,
+    "cpu_lotto_1": null,
+    "cpu_lotto_32": 23752.094665304234,
+    "cpu_lotto_308": 23572.904825047448,
+    "cpu_1thread_lotto_1": null,
+    "cpu_1thread_lotto_32": 30274.07005631604,
+    "cpu_1thread_lotto_308": 32113.741446486718
+   }
+  },
+  "lithium_constant": {
+   "tempo_dati_s": 0.0596680499939248,
+   "surrogato_s": {
+    "gpu_lotto_1": 0.00720210000872612,
+    "gpu_lotto_32": 0.003132873438516981,
+    "gpu_lotto_308": 0.012063691233792766,
+    "cpu_lotto_1": 0.3760927999392152,
+    "cpu_lotto_32": 0.04517263124944293,
+    "cpu_lotto_308": 0.04370886396107191,
+    "cpu_1thread_lotto_1": 0.35465739999199286,
+    "cpu_1thread_lotto_32": 0.0866565812502813,
+    "cpu_1thread_lotto_308": 0.09531128506498206
+   },
+   "accelerazione_dati": {
+    "gpu_lotto_1": 8.284812752062667,
+    "gpu_lotto_32": 19.045790123641275,
+    "gpu_lotto_308": 4.946085641414867,
+    "cpu_lotto_1": 0.1586524655711794,
+    "cpu_lotto_32": 1.3208894045697332,
+    "cpu_lotto_308": 1.3651247043864259,
+    "cpu_1thread_lotto_1": 0.16824137884976298,
+    "cpu_1thread_lotto_32": 0.688557627511195,
+    "cpu_1thread_lotto_308": 0.6260334225191052
+   },
+   "livelli": {
+    "DFN:x20:r60": {
+     "tempo_s": 0.0596680499939248,
+     "E0": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accurato_quanto_il_surrogato": true,
+     "accelerazione_gpu_lotto_1": 8.284812752062667,
+     "accelerazione_cpu_lotto_1": 0.1586524655711794
+    },
+    "DFN:x20:r10": {
+     "tempo_s": 0.021349353997502474,
+     "E0": [
+      0.00019608382869865757,
+      0.0003376972439920452,
+      0.004508953048484671
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 2.964323457274327,
+     "accelerazione_cpu_lotto_1": 0.05676618643311703
+    },
+    "DFN:x20:r20": {
+     "tempo_s": 0.029404217994306238,
+     "E0": [
+      0.00014456480140453103,
+      0.0001782307461889416,
+      0.001099210265759789
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 4.082728365154589,
+     "accelerazione_cpu_lotto_1": 0.07818341111305135
+    },
+    "DFN:x20:r30": {
+     "tempo_s": 0.037047081994824115,
+     "E0": [
+      0.0001614610869613546,
+      0.0001779438251904467,
+      0.00044273766268478374
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 5.143927736346008,
+     "accelerazione_cpu_lotto_1": 0.0985051614942156
+    },
+    "DFN:x20:r120": {
+     "tempo_s": 0.10575927999569103,
+     "E0": [
+      0.00017439640835737236,
+      0.00018884237021103258,
+      0.0001734226104756672
+     ],
+     "accurato_quanto_il_surrogato": true,
+     "accelerazione_gpu_lotto_1": 14.684505889608902,
+     "accelerazione_cpu_lotto_1": 0.28120527702945664
+    },
+    "DFN:x40:r60": {
+     "tempo_s": 0.11465887199155986,
+     "E0": [
+      0.0007181779338398048,
+      0.00017531524420809333,
+      0.00017632994911392919
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 15.920199921222737,
+     "accelerazione_cpu_lotto_1": 0.30486856438116133
+    },
+    "DFN:x80:r60": {
+     "tempo_s": 0.22449734999798238,
+     "E0": [
+      0.0008186115759857677,
+      0.00017862151260099847,
+      0.00012715923412718108
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 31.17109589230636,
+     "accelerazione_cpu_lotto_1": 0.5969200953441971
+    },
+    "SPMe:x20:r60": {
+     "tempo_s": 0.008747863997705281,
+     "E0": [
+      0.03158450673120058,
+      0.07662593070256746,
+      0.010922436472740828
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 1.214626843157732,
+     "accelerazione_cpu_lotto_1": 0.02325985501216489
+    },
+    "SPM:x20:r60": {
+     "tempo_s": 0.006750819999724627,
+     "E0": [
+      0.47986295963133097,
+      0.07664207665160645,
+      0.011023706396522141
+     ],
+     "accurato_quanto_il_surrogato": false,
+     "accelerazione_gpu_lotto_1": 0.9373404967364076,
+     "accelerazione_cpu_lotto_1": 0.01794987833007095
+    }
+   },
+   "E0_surrogato_stessi_campioni": {
+    "dati": [
+     0.0011022231441310591,
+     0.0006307984925431089,
+     0.0007296482574908481
+    ],
+    "dati_h80": [
+     0.0006302125821031495,
+     0.00031775201554809957,
+     0.00036828965365260703
+    ],
+    "per_direzione_h80": [
+     0.0004646593881843876,
+     0.00028575898535975033,
+     0.0003754005452346201
+    ],
+    "senza_x_h80": [
+     0.0004833914734273598,
+     0.0002895007939052163,
+     0.00034867546485802686
+    ]
+   },
+   "pari_accuratezza": {
+    "livello": "DFN:x20:r60",
+    "tempo_s": 0.0596680499939248,
+    "accelerazione": {
+     "gpu_lotto_1": 8.284812752062667,
+     "gpu_lotto_32": 19.045790123641275,
+     "gpu_lotto_308": 4.946085641414867,
+     "cpu_lotto_1": 0.1586524655711794,
+     "cpu_lotto_32": 1.3208894045697332,
+     "cpu_lotto_308": 1.3651247043864259,
+     "cpu_1thread_lotto_1": 0.16824137884976298,
+     "cpu_1thread_lotto_32": 0.688557627511195,
+     "cpu_1thread_lotto_308": 0.6260334225191052
+    }
+   },
+   "debito_s": 3844.400332775116,
+   "pareggio_interrogazioni": {
+    "gpu_lotto_1": 73274.19657624938,
+    "gpu_lotto_32": 68000.14728896046,
+    "gpu_lotto_308": 80757.3178781004,
+    "cpu_lotto_1": null,
+    "cpu_lotto_32": 265214.8517088274,
+    "cpu_lotto_308": 240889.4993053656,
+    "cpu_1thread_lotto_1": null,
+    "cpu_1thread_lotto_32": null,
+    "cpu_1thread_lotto_308": null
+   },
+   "pareggio_pari_accuratezza": {
+    "gpu_lotto_1": 73274.19657624938,
+    "gpu_lotto_32": 68000.14728896046,
+    "gpu_lotto_308": 80757.3178781004,
+    "cpu_lotto_1": null,
+    "cpu_lotto_32": 265214.8517088274,
+    "cpu_lotto_308": 240889.4993053656,
+    "cpu_1thread_lotto_1": null,
+    "cpu_1thread_lotto_32": null,
+    "cpu_1thread_lotto_308": null
+   }
+  }
+ }
+}

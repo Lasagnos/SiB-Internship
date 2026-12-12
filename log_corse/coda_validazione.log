@@ -1,0 +1,148 @@
+=== la verifica sulla validazione, avviata Thu Dec  3 04:41:32 PM CET 2026 ===
+ae6d6048  valutazione.py
+33fa2ab3  conservazione_sale.py
+0fcbd4c6  famiglia.py
+9ef5be1a  riepilogo_validazione.py
+d3125cd6  riepilogo_replica.py
+6869f326  riepilogo_larga80.py
+3e616c62  verifica_rivalutazione.py
+74e1c7de  risultati/valutazione_fp32.json
+=================== [16:41:32] cancello 1: le 39 affermazioni rifatte sul test
+=== le 39 affermazioni sulla test, B = 10000
+  IDENTITA' 32 canali (replica.json): riprodotto cifra per cifra
+  IDENTITA' 80 canali (riepilogo_larga80.json): riprodotto cifra per cifra
+=================== [16:41:53] cancello 2: la famiglia a tre semi rifatta sul test
+  IDENTITA' famiglia a tre semi (risultati/famiglia.json): riprodotta cifra per cifra
+=================== [16:41:58] cancello 3: i checkpoint del JSON canonico
+861 checkpoint su 861; 0 non trovati, 0 con copie diverse
+checkpoint da valutare sulla validazione: 861
+=================== [16:43:26] cancello 4: tre checkpoint sul test, con il valutazione.py di oggi
+corse/fno_lithium_constant_dati_s0_n2455_e400_finale.pth
+corse/fno_sodium_constant_dati_s0_n2455_e400_h80_fp32_finale.pth
+corse/fno_sodium_modulated_dati_s0_n2455_e400_finale.pth
+canonico 3 voci, rivalutato 3 (0 solo nel rivalutato)
+tutti i numeri del canonico tornano entro 1e-6 relativo, e ogni voce ha i suoi pezzi per campione
+cancelli passati
+=================== [16:43:42] la validazione, a lotti di 25 (salva() unisce le voci)
+uscita della valutazione: 0 (dettagli in log_corse/coda_validazione_metriche.log)
+861 voci su 861; split {'val'}; campioni per voce {306}
+=================== [17:06:17] il sale sulla validazione
+uscita: 0 (dettagli in log_corse/coda_validazione_sale.log)
+fno_lithium_constant_dati_s9_n2455_e400_h80_fp32_finale.pth: violazione 8.892e-05 (p95 per campione 1.615e-04), pavimento 2.760e-08, rapporto 3222.0
+scritto risultati/conservazione_sale_val.json
+=================== [17:10:06] la famiglia a tre semi sulla validazione
+uscita: 0 (dettagli in log_corse/coda_validazione_famiglia.log)
+reggono 24 su 30 (concordi sui semi e sopravvissute a Holm sul test, nel verso atteso)
+=================== [17:10:11] i verdetti
+=== le 39 affermazioni sulla validazione, B = 10000
+
+  affermazione        32 canali: test -> validazione (stime)        80 canali: test -> validazione (stime)
+  E1   per direzione migliora c_e, sodi conf -> conf ( -28.0  -35.0)       conf -> conf ( -32.7  -26.5)
+  E2   globale migliora c_e, sodio      conf -> conf ( -26.2  -34.6)       conf -> conf ( -31.3  -25.9)
+  E3   vettore unico migliora c_e, sodi conf -> conf ( -26.8  -34.7)       conf -> conf ( -30.9  -28.0)
+  E4   senza x migliora c_e, sodio      conf -> conf ( -27.5  -35.5)       conf -> conf ( -28.9  -25.3)
+  E5   uniforme migliora c_e, sodio     conf -> conf ( -10.8  -16.1)       conf -> conf ( -15.1  -14.7)
+  E6   per direzione migliora c_e, liti conf -> conf ( -19.0  -13.2)       conf -> conf ( -27.8  -26.1)
+  E7   globale migliora c_e, litio      conf -> conf ( -18.3  -12.8)       conf -> conf ( -27.0  -27.0)
+  E8   vettore unico migliora c_e, liti conf -> conf ( -18.3  -13.2)       conf -> conf ( -30.0  -27.0)
+  E9   senza x migliora c_e, litio      conf -> conf ( -17.3  -13.1)       conf -> conf ( -24.2  -23.1)
+  U1   globale batte uniforme su c_e, s conf -> conf ( -17.0  -21.8)       conf -> conf ( -19.0  -13.4)
+  U2   per direzione batte uniforme su  conf -> conf ( -19.0  -22.4)       conf -> conf ( -20.6  -14.0)
+  U3   globale batte uniforme su c_e, l conf -> no   ( -11.7   -7.6)       no   -> conf (  -6.5  -12.2)
+  U4   per direzione batte uniforme su  conf -> no   ( -12.3   -8.1)       conf -> conf (  -7.5  -11.1)
+  U5   senza x batte uniforme su c_e, s conf -> conf ( -18.6  -23.1)       conf -> conf ( -16.0  -12.0)
+  U6   senza x batte uniforme su c_e, l conf -> no   ( -10.7   -8.1)       no   -> conf (  -2.7   -7.5)
+  K1   per direzione riproduce globale  conf -> conf (  -2.4   -0.6)       no   -> no   (  -2.1   -0.6)
+  K2   per direzione riproduce globale  conf -> conf (  -0.7   -0.5)       no   -> conf (  -1.0   +1.3) !
+  P1   uniforme peggiora l'anodo, sodio conf -> conf ( +40.2  +34.1)       no   -> conf ( +24.2  +27.0)
+  P2   vettore unico peggiora l'anodo,  conf -> conf ( +60.8  +53.4)       no   -> conf ( +29.0  +50.0)
+  P3   per direzione peggiora l'anodo,  conf -> conf ( +30.1  +31.7)       no   -> conf ( +16.6  +30.7)
+  P4   globale peggiora l'anodo, sodio  conf -> conf ( +32.7  +34.1)       no   -> conf ( +18.8  +33.9)
+  P5   uniforme peggiora il catodo, sod conf -> no   ( +12.4   +6.3)       no   -> no   (  +7.5   +7.1)
+  P6   vettore unico peggiora il catodo conf -> no   ( +29.6  +21.3)       conf -> no   ( +19.6  +13.7)
+  P7   per direzione peggiora il catodo conf -> no   ( +17.9   +7.6)       no   -> no   ( +12.2   +8.9)
+  P8   globale peggiora il catodo, sodi conf -> no   ( +17.0   +5.6)       no   -> no   (  +9.0   +6.1)
+  N1   senza x non paga sull'anodo oltr no   -> no   ( +18.2  +18.9)       no   -> no   (  +8.9  +16.3)
+  N2   senza x non paga sul catodo oltr no   -> no   (  +8.3   -1.7) !     no   -> no   (  -3.7   -3.5)
+  X1   senza x batte uniforme sull'anod conf -> no   ( -15.1  -10.9)       no   -> no   ( -10.4   -6.3)
+  X2   senza x batte uniforme sul catod no   -> no   (  -3.6   -7.3)       no   -> no   (  -9.0   -8.7)
+  Q1   uniforme peggiora il sale, sodio conf -> conf ( +26.6  +38.6)       conf -> conf ( +27.7  +32.1)
+  Q2   vettore unico peggiora il sale,  conf -> conf ( +17.3  +17.7)       no   -> conf (  +9.6  +14.5)
+  Q3   per direzione peggiora il sale,  no   -> conf ( +12.4  +11.9)       no   -> no   (  +3.8   +0.7)
+  Q4   globale peggiora il sale, sodio  no   -> conf ( +12.7  +13.6)       no   -> no   (  +4.2   +2.9)
+  Q5   uniforme peggiora il sale, litio conf -> conf ( +34.1  +35.2)       no   -> conf ( +11.5  +16.5)
+  Q6   vettore unico peggiora il sale,  conf -> conf ( +24.2  +37.6)       riti -> no   (  -0.1  +10.4) !
+  Q7   per direzione peggiora il sale,  conf -> conf ( +26.0  +36.5)       no   -> no   (  +6.3  +14.7)
+  Q8   globale peggiora il sale, litio  conf -> conf ( +26.0  +35.9)       no   -> no   (  +4.5  +11.4)
+  N3   senza x non peggiora il sale olt no   -> no   (  -0.2   -0.5)       no   -> conf (  +0.6   -3.5) !
+  N4   senza x non peggiora il sale olt no   -> no   ( +12.7  +19.5)       conf -> no   (  -4.0   +4.6) !
+
+  confermate sulla validazione: 26 su 39 a 32 canali (sul test 32), 24 su 39 a 80 canali (sul test 16)
+
+  I GRUPPI FRA LE LARGHEZZE, sulla validazione (fra parentesi il test)
+     E sodio  attenuazione  0.75 ( 1.19)  p attenuato 0.0173 (0.994)  p cambia 0.0346 (0.0113)
+     E litio  attenuazione  2.10 ( 1.58)  p attenuato 1 (1)  p cambia 2.26e-06 (5.49e-05)
+     U        attenuazione  0.74 ( 0.81)  p attenuato 0.0519 (0.08)  p cambia 0.104 (0.16)
+     P        attenuazione  0.92 ( 0.59)  p attenuato 0.329 (0.0236)  p cambia 0.657 (0.0472)
+     Q        attenuazione  0.47 ( 0.38)  p attenuato 5.16e-05 (3.13e-05)  p cambia 0.000103 (6.27e-05)
+
+  fascia, 32 canali: 19 campioni su 306 con alpha_p < 0.25 (minimo 0.200); quota mediana dell'errore quadratico nella fascia: c_e 8%, c_s_n 20%, c_s_p 49%; del campione peggiore: c_e 8%, c_s_n 30%, c_s_p 27%
+  fascia, 80 canali: 19 campioni su 306 con alpha_p < 0.25 (minimo 0.200); quota mediana dell'errore quadratico nella fascia: c_e 7%, c_s_n 58%, c_s_p 68%; del campione peggiore: c_e 14%, c_s_n 55%, c_s_p 56%
+
+  LA FAMIGLIA A TRE SEMI (famiglia.py): regge sul test -> sulla validazione (stime)
+     S1  si -> si (  -30.0   -34.7)  per direzione migliora c_e, sodio
+     S2  si -> si (  -18.7   -15.5)  per direzione migliora c_e, litio
+     S3  si -> si (  -35.2   -35.8)  per direzione migliora c_e, sodio modulato
+     S4  si -> si (  -32.0   -29.7)  per direzione migliora c_e, litio modulato
+     S5  si -> si (  -23.4   -24.7)  per direzione batte uniforme su c_e, sodio
+     S6  si -> si (  -12.5   -10.6)  per direzione batte uniforme su c_e, litio
+     S7  si -> si (   -8.6   -13.0)  uniforme migliora c_e, sodio
+     A1  si -> no (  +13.2    +5.2)  in TF32 uniforme peggiora c_e, sodio
+     A2  si -> si (  +38.1   +27.5)  in TF32 uniforme peggiora c_e, litio
+     B1  si -> no (  +63.6   +27.3)  H1 della libreria peggiora c_e, sodio
+     B2  si -> si ( +216.6  +210.8)  H1 della libreria peggiora c_e, litio
+     C1  si -> si (  -23.1   -19.1)  per direzione migliora c_e a n=153, sodio
+     C2  si -> si (  -19.9   -24.1)  per direzione migliora c_e a n=307, sodio
+     C3  si -> si (  -23.1   -24.2)  per direzione migliora c_e a n=614, sodio
+     C4  si -> si (  -27.8   -28.2)  per direzione migliora c_e a n=1228, sodio
+     C5  si -> si (  -26.7   -25.1)  per direzione migliora c_e a n=153, litio
+     C6  si -> si (  -28.4   -20.4)  per direzione migliora c_e a n=307, litio
+     C7  si -> si (  -18.4   -18.7)  per direzione migliora c_e a n=614, litio
+     C8  si -> si (  -15.9   -14.2)  per direzione migliora c_e a n=1228, litio
+     D1  si -> si (  +28.6   +26.2)  uniforme peggiora l'anodo, sodio
+     D2  si -> si (  +10.6   +19.4)  per direzione peggiora l'anodo, sodio
+     D3  si -> si (  -27.0   -38.0)  senza x migliora c_e, sodio
+     D4  no -> no (  -14.6   +10.1)  per direzione migliora il catodo, litio
+     R1  si -> si (  +92.9  +109.0)  il residuo al peso piu' alto peggiora c_e, sodio
+     R2  si -> si ( +174.5  +184.9)  il residuo al peso piu' alto peggiora c_e, litio
+     R3  si -> no (  -20.6    -9.7)  a 153 campioni il residuo migliora c_e, sodio
+     R4  si -> si (  -34.7   -31.2)  a 153 campioni il residuo migliora c_e, litio
+     R5  si -> no (  -10.9    -7.7)  a 153 campioni il residuo batte per direzione su c_e, litio
+     R6  si -> no (   -8.8    -5.4)  l'operatore vero batte lo scambiato su c_e, litio
+     R7  si -> si (  -10.4    -6.5)  l'operatore vero batte il lineare su c_e, litio
+
+LE PREVISIONI (code/coda_validazione.sh)
+  V1: CADE    a 32 canali almeno 29 delle 32 confermate sul test sono confermate sulla validazione, e nessuna delle 39 e' ritirata
+      {"confermate": 24, "ritirate": []}
+  V2: REGGE   a 80 canali almeno 13 delle 16 confermate sul test sono confermate sulla validazione
+      {"confermate": 14}
+  V3: REGGE   almeno 60 delle 66 coppie (affermazione di effetto, larghezza) hanno la stima sulla validazione dalla stessa parte di quella sul test
+      {"stessa_parte": 65, "opposte": ["Q6@80"]}
+  V4: CADE    fra le larghezze, sulla validazione, il prezzo sui solidi del sodio (P) e il peggioramento del sale (Q) si attenuano (p unilaterale < 0.05) e il guadagno su c_e al litio cambia (p bilaterale < 0.05, attenuazione > 1)
+      {"P": [0.9150572815593053, 0.32872957630690647], "Q": [0.47329703050380223, 5.156323713578219e-05], "E litio": [2.1045347721964385, 2.256731966236787e-06]}
+  V5: CADE    al litio, braccio sui soli dati a 32 canali, i campioni di validazione con alpha_p < 0.25 portano almeno il 50% dell'errore quadratico su c_s_p e non piu' del 40% su c_e (mediana sui semi)
+      {"c_s_p": 0.4937472874773653, "c_e": 0.0771547690564669}
+  V6: CADE    almeno 26 delle 29 affermazioni della famiglia a tre semi che reggono sul test reggono anche sulla validazione
+      {"reggono": 24, "cadono": ["A1", "B1", "R3", "R5", "R6"]}
+
+LA REGOLA REGISTRATA: che cosa ne fa il testo
+  famiglia a tre semi: reggono su entrambi 24; solo sul test A1, B1, R3, R5, R6; solo sulla validazione nessuna
+  32 canali: confermate su entrambi 24; solo sul test (nel testo: 'non replicata sulla validazione') U3, U4, U6, P5, P6, P7, P8, X1; solo sulla validazione (restano non confermate) Q3, Q4; ritirate sulla validazione nessuna
+  80 canali: confermate su entrambi 14; solo sul test (nel testo: 'non replicata sulla validazione') P6, N4; solo sulla validazione (restano non confermate) U3, U6, K2, P1, P2, P3, P4, Q2, Q5, N3; ritirate sulla validazione nessuna
+
+scritto risultati/riepilogo_validazione.json
+=== [17:10:30] FINITO ===
+3171c8a9  risultati/validazione_fp32.json
+84e49f0c  risultati/conservazione_sale_val.json
+a99a5a15  risultati/famiglia_val.json
+66803f4c  risultati/riepilogo_validazione.json

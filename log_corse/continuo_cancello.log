@@ -1,0 +1,61 @@
+continuo.py sha256 473acf4601b8
+valutazione su cuda, TF32 spento
+le voci della replica in risultati/valutazione_fp32.json:
+  sodium_constant    dati_fp32                                                      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_fp32                                                semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_pd8-1-1_fp32                                        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dglobale_fp32                                               semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32             semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   dati_fp32                                                      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_fp32                                                semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_pd8-1-1_fp32                                        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dglobale_fp32                                               semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32             semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_modulated   dati_ic_fp32                                                   semi [0, 1, 2]
+  sodium_modulated   h1_dcanale_ic_fp32                                             semi [0, 1, 2]
+  sodium_modulated   h1_dcanale_pd8-1-1_ic_fp32                                     semi [0, 1, 2]
+  sodium_modulated   h1_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32   semi [0, 1, 2]
+  sodium_modulated   h1_dglobale_ic_fp32                                            semi [0, 1, 2]
+  sodium_modulated   h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32          semi [0, 1, 2]
+  lithium_modulated  dati_ic_fp32                                                   semi [0, 1, 2]
+  lithium_modulated  h1_dcanale_ic_fp32                                             semi [0, 1, 2]
+  lithium_modulated  h1_dcanale_pd8-1-1_ic_fp32                                     semi [0, 1, 2]
+  lithium_modulated  h1_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32   semi [0, 1, 2]
+  lithium_modulated  h1_dglobale_ic_fp32                                            semi [0, 1, 2]
+  lithium_modulated  h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32          semi [0, 1, 2]
+24 checkpoint da valutare
+
+===== sodium_constant: dataset dataset_sodium_constant_normalized.npz (sha256 243fa1228cec), bersaglio fine (sha256 3c7b9889734b)
+  [  1/24] fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth: E0 dati 1.841e-03 1.939e-03 2.221e-03  riferimento 1.933e-03 4.684e-03 3.648e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 3 s)
+  [  2/24] fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: E0 dati 1.652e-03 2.345e-03 2.343e-03  riferimento 1.751e-03 4.876e-03 3.789e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 4 s)
+  [  3/24] fno_sodium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: E0 dati 1.309e-03 2.810e-03 2.585e-03  riferimento 1.413e-03 5.172e-03 3.949e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 4 s)
+  [  4/24] fno_sodium_constant_h1_s0_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: E0 dati 1.261e-03 2.219e-03 2.263e-03  riferimento 1.378e-03 4.801e-03 3.677e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 5 s)
+  [  5/24] fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: E0 dati 1.305e-03 2.328e-03 2.241e-03  riferimento 1.417e-03 4.885e-03 3.708e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 6 s)
+  [  6/24] fno_sodium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: E0 dati 1.327e-03 2.054e-03 2.184e-03  riferimento 1.428e-03 4.736e-03 3.544e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 6 s)
+
+===== lithium_constant: dataset dataset_lithium_constant_normalized.npz (sha256 bb347c489319), bersaglio fine (sha256 91daa02b0308)
+  [  7/24] fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.pth: E0 dati 1.296e-03 1.259e-03 1.561e-03  riferimento 1.540e-03 1.262e-03 1.582e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 8 s)
+  [  8/24] fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: E0 dati 1.174e-03 1.576e-03 1.442e-03  riferimento 1.437e-03 1.564e-03 1.459e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 8 s)
+  [  9/24] fno_lithium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: E0 dati 1.039e-03 1.216e-03 1.530e-03  riferimento 1.319e-03 1.207e-03 1.544e-03  (cancello: E0 0e+00, e2 per campione 0e+00; 8 s)
+  [ 10/24] fno_lithium_constant_h1_s0_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: E0 dati 1.064e-03 1.837e-03 1.350e-03  riferimento 1.337e-03 1.846e-03 1.358e-03  (cancello: E0 1e-16, e2 per campione 0e+00; 8 s)
+  [ 11/24] fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: E0 dati 1.086e-03 1.417e-03 1.318e-03  riferimento 1.353e-03 1.421e-03 1.323e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 9 s)
+  [ 12/24] fno_lithium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: E0 dati 1.048e-03 1.778e-03 1.524e-03  riferimento 1.290e-03 1.786e-03 1.534e-03  (cancello: E0 0e+00, e2 per campione 0e+00; 9 s)
+
+===== sodium_modulated: dataset dataset_sodium_modulated_normalized.npz (sha256 c0fc17b9c287), bersaglio fine (sha256 40a0ae743d3c)
+  [ 13/24] fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth: E0 dati 4.960e-03 4.948e-03 6.185e-03  riferimento 1.720e-02 2.142e-02 1.352e-02  (cancello: E0 2e-16, e2 per campione 0e+00; 11 s)
+  [ 14/24] fno_sodium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth: E0 dati 4.375e-03 5.104e-03 5.739e-03  riferimento 1.705e-02 2.131e-02 1.339e-02  (cancello: E0 3e-16, e2 per campione 0e+00; 11 s)
+  [ 15/24] fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: E0 dati 3.324e-03 6.669e-03 7.025e-03  riferimento 1.695e-02 2.160e-02 1.429e-02  (cancello: E0 2e-16, e2 per campione 0e+00; 12 s)
+  [ 16/24] fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth: E0 dati 3.120e-03 5.343e-03 6.593e-03  riferimento 1.683e-02 2.136e-02 1.395e-02  (cancello: E0 2e-16, e2 per campione 0e+00; 13 s)
+  [ 17/24] fno_sodium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth: E0 dati 3.273e-03 5.071e-03 6.399e-03  riferimento 1.688e-02 2.127e-02 1.382e-02  (cancello: E0 2e-16, e2 per campione 0e+00; 13 s)
+  [ 18/24] fno_sodium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth: E0 dati 3.333e-03 5.335e-03 5.819e-03  riferimento 1.686e-02 2.127e-02 1.352e-02  (cancello: E0 1e-16, e2 per campione 0e+00; 13 s)
+
+===== lithium_modulated: dataset dataset_lithium_modulated_normalized.npz (sha256 157c24eab332), bersaglio fine (sha256 eb0bdb591d91)
+  [ 19/24] fno_lithium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth: E0 dati 3.925e-03 3.223e-03 2.841e-03  riferimento 4.115e-03 3.238e-03 2.875e-03  (cancello: E0 4e-16, e2 per campione 0e+00; 15 s)
+  [ 20/24] fno_lithium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth: E0 dati 3.356e-03 2.590e-03 3.060e-03  riferimento 3.593e-03 2.608e-03 3.077e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 15 s)
+  [ 21/24] fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: E0 dati 2.796e-03 2.905e-03 3.027e-03  riferimento 3.078e-03 2.925e-03 3.040e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 15 s)
+  [ 22/24] fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth: E0 dati 2.664e-03 2.968e-03 3.172e-03  riferimento 2.948e-03 2.989e-03 3.203e-03  (cancello: E0 0e+00, e2 per campione 0e+00; 16 s)
+  [ 23/24] fno_lithium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth: E0 dati 2.707e-03 2.931e-03 2.959e-03  riferimento 2.991e-03 2.953e-03 2.979e-03  (cancello: E0 2e-16, e2 per campione 0e+00; 16 s)
+  [ 24/24] fno_lithium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth: E0 dati 2.881e-03 2.648e-03 2.889e-03  riferimento 3.187e-03 2.670e-03 2.911e-03  (cancello: E0 0e+00, e2 per campione 0e+00; 16 s)
+scritto /tmp/continuo_cancello/valutazione_continuo.json (24 voci, sha256 2a9b7424cdaa)

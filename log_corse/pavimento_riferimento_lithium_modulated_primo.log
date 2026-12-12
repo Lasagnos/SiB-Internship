@@ -1,0 +1,22 @@
+pavimento_dati.py sha256 5c3e7c381ff3
+
+===== lithium_modulated: 308 campioni di test, capacita' 5.077 Ah
+    dati: 25/308 campioni, 6 s
+    dati: 50/308 campioni, 10 s
+    dati: 75/308 campioni, 16 s
+    dati: 100/308 campioni, 22 s
+    dati: 125/308 campioni, 27 s
+    dati: 150/308 campioni, 32 s
+    dati: 175/308 campioni, 39 s
+    dati: 200/308 campioni, 42 s
+    dati: 225/308 campioni, 46 s
+    dati: 250/308 campioni, 50 s
+    dati: 275/308 campioni, 54 s
+    dati: 300/308 campioni, 58 s
+    dati: 308/308 campioni, 59 s
+  dati          x20 r60 dei dati      59 s,   0.19 s per campione
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3; durata della scarica entro 1.1e-03 (campione 3077)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 2e-07/4e-03  c_e.max 5e-07/4e-03  c_s_n.min 1e-07/2e-04  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 7e-08/8e-04
+   il peggiore: c_e.max del campione 2646, 4.4e-03 dell'escursione
+i campi non riproducono il generatore o il dataset (soglie: durata 1e-03, mediana degli estremi 1e-03, estremo peggiore 1e-02 dell'escursione): si ferma qui, i tempi misurerebbero un'altra cella

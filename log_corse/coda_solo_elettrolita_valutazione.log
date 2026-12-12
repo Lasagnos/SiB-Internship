@@ -1,0 +1,1925 @@
+Valutazione su cuda, TF32 spento.
+16 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.254       6.407       6.128
+    p95                        0.542      16.536      14.728
+  L2 rel. per campione       0.00111     0.00192     0.00195
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    357.7x       70.2x       84.7x
+  punti negativi %            0.0000      0.0007      0.0000
+  |d/dx| pred/vero            1.0000      1.0202      0.9996
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      2.9897      1.0864
+  L2 rel. derivate            0.0103      0.1229      0.0464
+  E0 = L2 rel. (RMS)         0.00122     0.00237     0.00249
+    quota peggiore %            16.7         6.8        11.7
+    E0 senza peggiore        0.00111     0.00229     0.00235
+    mediana per camp.        0.00085     0.00142     0.00141
+    E2/E0  d/dt                13.3x        6.1x       12.7x
+    E4/E0  d2/dt2              37.5x       46.1x      140.3x
+    E4/E0  d2/dx2               7.3x     1201.7x      259.1x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.990).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.086).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.238       7.647      12.401
+    p95                        0.499      14.237      22.512
+  L2 rel. per campione       0.00097     0.00092     0.00108
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    415.8x       28.1x      106.7x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9998      0.9997      1.0040
+  |d/dt| pred/vero            0.9998      0.9999      1.0000
+  |d2/dx2| pred/vero          1.0003      1.0410      1.4228
+  L2 rel. derivate            0.0047      0.0163      0.0700
+  E0 = L2 rel. (RMS)         0.00110     0.00176     0.00201
+    quota peggiore %            11.8        50.7        31.3
+    E0 senza peggiore        0.00104     0.00124     0.00167
+    mediana per camp.        0.00074     0.00065     0.00077
+    E2/E0  d/dt                 5.6x        5.8x        7.7x
+    E4/E0  d2/dt2               6.9x      106.9x       61.3x
+    E4/E0  d2/dx2               6.7x      165.2x      533.5x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.423).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.249       6.215       5.762
+    p95                        0.520      16.114      14.010
+  L2 rel. per campione       0.00109     0.00187     0.00183
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    365.1x       72.4x       90.1x
+  punti negativi %            0.0000      0.0029      0.0000
+  |d/dx| pred/vero            0.9998      1.0191      0.9998
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0000      2.8399      1.1030
+  L2 rel. derivate            0.0099      0.1176      0.0471
+  E0 = L2 rel. (RMS)         0.00124     0.00233     0.00240
+    quota peggiore %            24.2         6.1        10.9
+    E0 senza peggiore        0.00108     0.00227     0.00227
+    mediana per camp.        0.00088     0.00134     0.00133
+    E2/E0  d/dt                12.4x        6.1x       13.7x
+    E4/E0  d2/dt2              34.8x       47.8x      159.6x
+    E4/E0  d2/dx2               7.0x     1149.5x      277.8x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.840).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.103).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.213       7.392      11.395
+    p95                        0.464      13.853      23.576
+  L2 rel. per campione       0.00087     0.00088     0.00100
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    465.0x       29.1x      116.1x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9995      1.0034
+  |d/dt| pred/vero            1.0000      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0411      1.2927
+  L2 rel. derivate            0.0044      0.0159      0.0604
+  E0 = L2 rel. (RMS)         0.00094     0.00182     0.00177
+    quota peggiore %             6.8        68.2        28.2
+    E0 senza peggiore        0.00091     0.00103     0.00151
+    mediana per camp.        0.00067     0.00066     0.00070
+    E2/E0  d/dt                 6.3x        5.4x        7.3x
+    E4/E0  d2/dt2               8.1x      103.3x       55.8x
+    E4/E0  d2/dx2               6.3x      154.4x      497.9x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.293).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.244       6.486       6.027
+    p95                        0.567      15.583      14.563
+  L2 rel. per campione       0.00107     0.00195     0.00192
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    372.2x       69.4x       86.1x
+  punti negativi %            0.0000      0.0019      0.0000
+  |d/dx| pred/vero            0.9998      1.0281      0.9996
+  |d/dt| pred/vero            0.9999      0.9998      0.9998
+  |d2/dx2| pred/vero          1.0002      3.2306      1.1110
+  L2 rel. derivate            0.0099      0.1306      0.0489
+  E0 = L2 rel. (RMS)         0.00115     0.00248     0.00249
+    quota peggiore %            13.2         8.7        12.7
+    E0 senza peggiore        0.00107     0.00237     0.00233
+    mediana per camp.        0.00086     0.00136     0.00141
+    E2/E0  d/dt                13.4x        6.4x       12.7x
+    E4/E0  d2/dt2              37.4x       49.9x      139.6x
+    E4/E0  d2/dx2               8.1x     1248.0x      280.0x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 3.231).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.111).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.248       7.912      13.477
+    p95                        0.601      14.119      25.460
+  L2 rel. per campione       0.00104     0.00095     0.00118
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    398.9x       27.2x       98.2x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9998      1.0003      1.0051
+  |d/dt| pred/vero            0.9999      0.9999      0.9996
+  |d2/dx2| pred/vero          1.0000      1.0387      1.3884
+  L2 rel. derivate            0.0052      0.0180      0.0683
+  E0 = L2 rel. (RMS)         0.00113     0.00156     0.00222
+    quota peggiore %            13.7        45.1        37.2
+    E0 senza peggiore        0.00105     0.00116     0.00177
+    mediana per camp.        0.00073     0.00072     0.00084
+    E2/E0  d/dt                 6.2x        8.0x        7.0x
+    E4/E0  d2/dt2               7.6x      160.8x       51.5x
+    E4/E0  d2/dx2               6.4x      184.9x      454.5x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.388).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.264       5.837       5.669
+    p95                        0.514      15.081      13.517
+  L2 rel. per campione       0.00115     0.00176     0.00181
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    344.2x       77.1x       91.6x
+  punti negativi %            0.0000      0.0007      0.0000
+  |d/dx| pred/vero            0.9998      1.0187      0.9990
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          0.9999      2.7180      1.0704
+  L2 rel. derivate            0.0105      0.1117      0.0456
+  E0 = L2 rel. (RMS)         0.00136     0.00239     0.00238
+    quota peggiore %            27.1        21.6        14.2
+    E0 senza peggiore        0.00116     0.00212     0.00221
+    mediana per camp.        0.00092     0.00122     0.00129
+    E2/E0  d/dt                12.2x        5.8x       13.1x
+    E4/E0  d2/dt2              34.3x       44.9x      146.1x
+    E4/E0  d2/dx2               6.2x     1068.8x      262.2x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.718).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.070).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.235       7.792      12.076
+    p95                        0.588      13.694      22.119
+  L2 rel. per campione       0.00096     0.00093     0.00106
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    421.3x       27.6x      109.5x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9998      1.0047
+  |d/dt| pred/vero            0.9999      1.0000      0.9996
+  |d2/dx2| pred/vero          1.0003      1.0415      1.3286
+  L2 rel. derivate            0.0049      0.0167      0.0660
+  E0 = L2 rel. (RMS)         0.00108     0.00178     0.00188
+    quota peggiore %             9.3        61.1        42.1
+    E0 senza peggiore        0.00103     0.00111     0.00144
+    mediana per camp.        0.00072     0.00070     0.00076
+    E2/E0  d/dt                 6.1x        5.8x        8.0x
+    E4/E0  d2/dt2               7.6x      107.4x       59.1x
+    E4/E0  d2/dx2               6.4x      161.3x      498.9x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.329).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.258       6.615       6.052
+    p95                        0.526      16.731      15.201
+  L2 rel. per campione       0.00113     0.00198     0.00193
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    352.7x       68.0x       85.8x
+  punti negativi %            0.0000      0.0005      0.0000
+  |d/dx| pred/vero            0.9999      1.0148      0.9999
+  |d/dt| pred/vero            0.9999      0.9998      0.9997
+  |d2/dx2| pred/vero          1.0002      2.7884      1.0887
+  L2 rel. derivate            0.0105      0.1134      0.0463
+  E0 = L2 rel. (RMS)         0.00125     0.00243     0.00250
+    quota peggiore %            20.1         5.9        10.3
+    E0 senza peggiore        0.00112     0.00236     0.00238
+    mediana per camp.        0.00088     0.00145     0.00130
+    E2/E0  d/dt                13.2x        6.1x       12.1x
+    E4/E0  d2/dt2              38.1x       46.8x      134.1x
+    E4/E0  d2/dx2               6.7x     1084.6x      263.8x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.788).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.089).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.227       7.502      11.499
+    p95                        0.485      14.378      23.448
+  L2 rel. per campione       0.00093     0.00090     0.00101
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    435.3x       28.7x      115.0x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9997      1.0048
+  |d/dt| pred/vero            0.9998      0.9999      0.9997
+  |d2/dx2| pred/vero          1.0002      1.0389      1.4009
+  L2 rel. derivate            0.0047      0.0160      0.0671
+  E0 = L2 rel. (RMS)         0.00106     0.00189     0.00175
+    quota peggiore %            11.1        68.8        32.6
+    E0 senza peggiore        0.00100     0.00106     0.00144
+    mediana per camp.        0.00072     0.00067     0.00071
+    E2/E0  d/dt                 6.0x        5.7x        8.1x
+    E4/E0  d2/dt2               7.2x      111.7x       60.7x
+    E4/E0  d2/dx2               6.4x      152.4x      595.8x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.401).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.257       6.379       5.805
+    p95                        0.551      17.225      14.369
+  L2 rel. per campione       0.00112     0.00192     0.00185
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    354.0x       70.5x       89.4x
+  punti negativi %            0.0000      0.0006      0.0000
+  |d/dx| pred/vero            1.0001      1.0199      0.9996
+  |d/dt| pred/vero            0.9999      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0003      2.8176      1.1057
+  L2 rel. derivate            0.0100      0.1168      0.0476
+  E0 = L2 rel. (RMS)         0.00118     0.00254     0.00235
+    quota peggiore %             9.5        18.0        10.0
+    E0 senza peggiore        0.00112     0.00230     0.00223
+    mediana per camp.        0.00087     0.00133     0.00133
+    E2/E0  d/dt                13.2x        5.8x       13.8x
+    E4/E0  d2/dt2              36.7x       45.7x      158.1x
+    E4/E0  d2/dx2               7.4x     1054.0x      289.4x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.818).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.106).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.228       7.280      11.187
+    p95                        0.462      13.726      27.110
+  L2 rel. per campione       0.00093     0.00087     0.00098
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    433.2x       29.6x      118.3x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0000      1.0037
+  |d/dt| pred/vero            1.0000      0.9999      0.9997
+  |d2/dx2| pred/vero          1.0002      1.0320      1.2894
+  L2 rel. derivate            0.0045      0.0156      0.0609
+  E0 = L2 rel. (RMS)         0.00101     0.00165     0.00177
+    quota peggiore %             6.0        61.4        38.2
+    E0 senza peggiore        0.00098     0.00102     0.00140
+    mediana per camp.        0.00076     0.00062     0.00069
+    E2/E0  d/dt                 6.0x        6.4x        7.6x
+    E4/E0  d2/dt2               7.8x      119.5x       60.4x
+    E4/E0  d2/dx2               6.8x      154.8x      499.7x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.289).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.267       6.624       5.829
+    p95                        0.542      16.049      13.880
+  L2 rel. per campione       0.00116     0.00199     0.00186
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    341.2x       67.9x       89.0x
+  punti negativi %            0.0000      0.0015      0.0000
+  |d/dx| pred/vero            1.0000      1.0191      0.9989
+  |d/dt| pred/vero            0.9999      1.0000      0.9997
+  |d2/dx2| pred/vero          1.0000      2.8599      1.1112
+  L2 rel. derivate            0.0105      0.1174      0.0470
+  E0 = L2 rel. (RMS)         0.00126     0.00255     0.00244
+    quota peggiore %            17.6        14.1        14.6
+    E0 senza peggiore        0.00115     0.00237     0.00226
+    mediana per camp.        0.00093     0.00144     0.00132
+    E2/E0  d/dt                13.1x        5.6x       12.9x
+    E4/E0  d2/dt2              37.4x       43.4x      142.3x
+    E4/E0  d2/dx2               6.7x     1061.0x      281.7x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.860).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.111).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.229       7.930      11.684
+    p95                        0.525      16.001      23.495
+  L2 rel. per campione       0.00093     0.00095     0.00102
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    432.5x       27.1x      113.2x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9998      1.0001      1.0038
+  |d/dt| pred/vero            0.9999      1.0000      0.9998
+  |d2/dx2| pred/vero          0.9997      1.0384      1.3299
+  L2 rel. derivate            0.0046      0.0165      0.0626
+  E0 = L2 rel. (RMS)         0.00108     0.00171     0.00205
+    quota peggiore %             8.9        47.2        34.9
+    E0 senza peggiore        0.00104     0.00124     0.00166
+    mediana per camp.        0.00070     0.00069     0.00073
+    E2/E0  d/dt                 5.6x        6.1x        6.8x
+    E4/E0  d2/dt2               7.0x      112.4x       53.5x
+    E4/E0  d2/dx2               6.3x      162.8x      457.7x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.330).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 10, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.260       6.601       6.445
+    p95                        0.560      16.122      16.090
+  L2 rel. per campione       0.00115     0.00198     0.00206
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    350.5x       68.2x       80.5x
+  punti negativi %            0.0000      0.0043      0.0000
+  |d/dx| pred/vero            1.0000      1.0199      0.9993
+  |d/dt| pred/vero            0.9999      1.0001      1.0000
+  |d2/dx2| pred/vero          1.0005      2.8931      1.1051
+  L2 rel. derivate            0.0107      0.1210      0.0495
+  E0 = L2 rel. (RMS)         0.00119     0.00250     0.00273
+    quota peggiore %             9.3         8.2         8.8
+    E0 senza peggiore        0.00114     0.00240     0.00261
+    mediana per camp.        0.00089     0.00140     0.00143
+    E2/E0  d/dt                14.4x        6.2x       12.4x
+    E4/E0  d2/dt2              41.3x       49.0x      139.0x
+    E4/E0  d2/dx2               7.1x     1099.1x      248.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.893).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.105).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 10, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.239       8.868      11.406
+    p95                        0.552      16.902      18.982
+  L2 rel. per campione       0.00096     0.00106     0.00099
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    414.3x       24.3x      116.0x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9997      1.0062
+  |d/dt| pred/vero            0.9999      0.9998      0.9997
+  |d2/dx2| pred/vero          0.9999      1.0647      1.4028
+  L2 rel. derivate            0.0052      0.0186      0.0690
+  E0 = L2 rel. (RMS)         0.00118     0.00194     0.00194
+    quota peggiore %            14.0        40.3        36.4
+    E0 senza peggiore        0.00110     0.00150     0.00155
+    mediana per camp.        0.00072     0.00076     0.00075
+    E2/E0  d/dt                 5.9x        5.3x        7.4x
+    E4/E0  d2/dt2               7.0x       96.3x       55.8x
+    E4/E0  d2/dx2               6.3x      194.3x      528.7x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.065).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.403).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+16 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.269       6.401       6.101
+    p95                        0.536      16.850      15.082
+  L2 rel. per campione       0.00118     0.00192     0.00195
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    365.9x       73.4x       91.0x
+  punti negativi %            0.0000      0.0028      0.0000
+  |d/dx| pred/vero            1.0002      1.0153      1.0004
+  |d/dt| pred/vero            1.0000      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0003      2.7799      1.0863
+  L2 rel. derivate            0.0111      0.1163      0.0465
+  E0 = L2 rel. (RMS)         0.00141     0.00236     0.00253
+    quota peggiore %            25.8         5.8        17.1
+    E0 senza peggiore        0.00122     0.00230     0.00231
+    mediana per camp.        0.00092     0.00137     0.00150
+    E2/E0  d/dt                12.4x        6.2x       12.6x
+    E4/E0  d2/dt2              34.0x       45.8x      140.4x
+    E4/E0  d2/dx2               6.3x     1110.3x      247.9x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.780).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.086).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.249       7.155      12.130
+    p95                        0.539      13.338      22.983
+  L2 rel. per campione       0.00101     0.00086     0.00106
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    425.0x       31.1x      109.1x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0006      1.0007
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          0.9999      1.0397      1.3230
+  L2 rel. derivate            0.0045      0.0158      0.0651
+  E0 = L2 rel. (RMS)         0.00106     0.00113     0.00173
+    quota peggiore %             9.3        17.9        29.0
+    E0 senza peggiore        0.00101     0.00102     0.00146
+    mediana per camp.        0.00079     0.00069     0.00077
+    E2/E0  d/dt                 5.7x        8.7x        8.6x
+    E4/E0  d2/dt2               7.5x      156.8x       72.1x
+    E4/E0  d2/dx2               6.4x      253.6x      571.0x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.323).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.270       6.072       5.957
+    p95                        0.574      14.347      13.639
+  L2 rel. per campione       0.00120     0.00183     0.00190
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    364.4x       77.4x       93.2x
+  punti negativi %            0.0000      0.0021      0.0000
+  |d/dx| pred/vero            1.0000      1.0164      0.9999
+  |d/dt| pred/vero            1.0001      1.0000      1.0000
+  |d2/dx2| pred/vero          1.0004      2.6518      1.1011
+  L2 rel. derivate            0.0112      0.1096      0.0466
+  E0 = L2 rel. (RMS)         0.00155     0.00221     0.00256
+    quota peggiore %            39.9         7.9        16.0
+    E0 senza peggiore        0.00121     0.00212     0.00235
+    mediana per camp.        0.00086     0.00134     0.00137
+    E2/E0  d/dt                11.2x        6.5x       12.7x
+    E4/E0  d2/dt2              29.9x       50.1x      150.0x
+    E4/E0  d2/dx2               5.7x     1122.5x      251.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.652).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.101).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.220       6.664      10.908
+    p95                        0.436      12.607      19.684
+  L2 rel. per campione       0.00089     0.00080     0.00096
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    480.2x       33.4x      121.3x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0005      1.0028
+  |d/dt| pred/vero            1.0000      0.9999      0.9997
+  |d2/dx2| pred/vero          0.9999      1.0397      1.2278
+  L2 rel. derivate            0.0043      0.0157      0.0576
+  E0 = L2 rel. (RMS)         0.00095     0.00095     0.00153
+    quota peggiore %            10.7         9.2        26.1
+    E0 senza peggiore        0.00090     0.00090     0.00132
+    mediana per camp.        0.00071     0.00067     0.00070
+    E2/E0  d/dt                 6.1x       10.4x        8.4x
+    E4/E0  d2/dt2               8.4x      188.0x       68.5x
+    E4/E0  d2/dx2               6.1x      298.9x      555.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.228).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.271       6.450       6.308
+    p95                        0.584      16.624      15.508
+  L2 rel. per campione       0.00121     0.00194     0.00202
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    362.7x       72.9x       88.0x
+  punti negativi %            0.0000      0.0018      0.0000
+  |d/dx| pred/vero            1.0000      1.0207      0.9993
+  |d/dt| pred/vero            0.9999      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0002      3.0082      1.1117
+  L2 rel. derivate            0.0110      0.1220      0.0483
+  E0 = L2 rel. (RMS)         0.00150     0.00238     0.00269
+    quota peggiore %            29.9         8.9        15.4
+    E0 senza peggiore        0.00125     0.00227     0.00248
+    mediana per camp.        0.00083     0.00145     0.00147
+    E2/E0  d/dt                11.4x        6.5x       11.8x
+    E4/E0  d2/dt2              31.2x       49.8x      131.2x
+    E4/E0  d2/dx2               6.1x     1203.5x      251.1x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 3.008).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.112).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.264       7.614      13.183
+    p95                        0.559      15.072      24.975
+  L2 rel. per campione       0.00107     0.00091     0.00116
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    400.0x       29.3x      100.4x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0004      1.0013
+  |d/dt| pred/vero            1.0001      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0383      1.3294
+  L2 rel. derivate            0.0050      0.0178      0.0662
+  E0 = L2 rel. (RMS)         0.00119     0.00125     0.00187
+    quota peggiore %            12.2        24.5        25.1
+    E0 senza peggiore        0.00112     0.00108     0.00162
+    mediana per camp.        0.00080     0.00073     0.00087
+    E2/E0  d/dt                 5.7x        9.8x        8.3x
+    E4/E0  d2/dt2               7.3x      186.9x       64.4x
+    E4/E0  d2/dx2               5.7x      232.6x      527.6x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.329).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.284       5.538       5.726
+    p95                        0.654      13.139      13.418
+  L2 rel. per campione       0.00127     0.00166     0.00183
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    346.8x       84.9x       96.9x
+  punti negativi %            0.0000      0.0013      0.0000
+  |d/dx| pred/vero            0.9999      1.0119      0.9999
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0002      2.5636      1.0741
+  L2 rel. derivate            0.0114      0.1062      0.0452
+  E0 = L2 rel. (RMS)         0.00145     0.00204     0.00246
+    quota peggiore %            28.0         6.6        22.8
+    E0 senza peggiore        0.00123     0.00197     0.00217
+    mediana per camp.        0.00092     0.00124     0.00132
+    E2/E0  d/dt                12.4x        6.7x       12.7x
+    E4/E0  d2/dt2              34.6x       51.5x      142.7x
+    E4/E0  d2/dx2               5.9x     1172.1x      245.8x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.564).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.074).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.240       7.274      11.515
+    p95                        0.524      14.773      24.664
+  L2 rel. per campione       0.00098     0.00087     0.00101
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    439.4x       30.6x      114.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0005      1.0018
+  |d/dt| pred/vero            0.9999      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0003      1.0416      1.2667
+  L2 rel. derivate            0.0049      0.0165      0.0635
+  E0 = L2 rel. (RMS)         0.00106     0.00101     0.00147
+    quota peggiore %            11.3         7.3        19.4
+    E0 senza peggiore        0.00100     0.00097     0.00133
+    mediana per camp.        0.00074     0.00074     0.00078
+    E2/E0  d/dt                 6.3x       10.0x        9.9x
+    E4/E0  d2/dt2               8.1x      176.4x       77.5x
+    E4/E0  d2/dx2               6.3x      284.1x      617.9x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.267).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.272       6.343       5.900
+    p95                        0.586      15.576      14.123
+  L2 rel. per campione       0.00121     0.00190     0.00188
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    361.5x       74.1x       94.1x
+  punti negativi %            0.0000      0.0007      0.0000
+  |d/dx| pred/vero            1.0001      1.0116      0.9999
+  |d/dt| pred/vero            1.0001      0.9999      0.9997
+  |d2/dx2| pred/vero          1.0005      2.6379      1.0887
+  L2 rel. derivate            0.0111      0.1083      0.0450
+  E0 = L2 rel. (RMS)         0.00138     0.00227     0.00243
+    quota peggiore %            21.2         5.9        12.3
+    E0 senza peggiore        0.00123     0.00220     0.00228
+    mediana per camp.        0.00091     0.00148     0.00142
+    E2/E0  d/dt                12.8x        6.7x       12.5x
+    E4/E0  d2/dt2              36.3x       50.5x      140.2x
+    E4/E0  d2/dx2               6.3x     1091.3x      261.3x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.638).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.089).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.229       6.815      11.599
+    p95                        0.500      13.745      24.425
+  L2 rel. per campione       0.00092     0.00082     0.00102
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    460.6x       32.7x      114.1x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0004      1.0027
+  |d/dt| pred/vero            0.9999      0.9999      0.9997
+  |d2/dx2| pred/vero          1.0001      1.0403      1.3123
+  L2 rel. derivate            0.0046      0.0163      0.0631
+  E0 = L2 rel. (RMS)         0.00100     0.00094     0.00162
+    quota peggiore %            10.0         7.5        22.8
+    E0 senza peggiore        0.00096     0.00091     0.00143
+    mediana per camp.        0.00075     0.00068     0.00076
+    E2/E0  d/dt                 6.1x       11.7x        8.4x
+    E4/E0  d2/dt2               8.0x      221.3x       68.0x
+    E4/E0  d2/dx2               6.7x      306.9x      597.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.312).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.274       6.174       5.935
+    p95                        0.548      15.601      14.153
+  L2 rel. per campione       0.00122     0.00186     0.00189
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    359.0x       76.1x       93.5x
+  punti negativi %            0.0000      0.0005      0.0000
+  |d/dx| pred/vero            1.0001      1.0146      1.0000
+  |d/dt| pred/vero            1.0001      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0003      2.6266      1.1104
+  L2 rel. derivate            0.0113      0.1104      0.0484
+  E0 = L2 rel. (RMS)         0.00144     0.00231     0.00255
+    quota peggiore %            28.0         6.9        19.9
+    E0 senza peggiore        0.00122     0.00223     0.00229
+    mediana per camp.        0.00093     0.00134     0.00134
+    E2/E0  d/dt                12.3x        6.5x       12.8x
+    E4/E0  d2/dt2              32.5x       50.2x      147.3x
+    E4/E0  d2/dx2               6.2x     1067.5x      261.2x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.627).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.110).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.249       6.937      10.869
+    p95                        0.542      13.960      22.000
+  L2 rel. per campione       0.00101     0.00083     0.00095
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    425.2x       32.1x      121.7x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0006      1.0001
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0004      1.0323      1.2125
+  L2 rel. derivate            0.0046      0.0156      0.0580
+  E0 = L2 rel. (RMS)         0.00108     0.00109     0.00154
+    quota peggiore %             8.0        23.8        24.0
+    E0 senza peggiore        0.00104     0.00095     0.00134
+    mediana per camp.        0.00081     0.00065     0.00072
+    E2/E0  d/dt                 5.6x        9.4x        8.5x
+    E4/E0  d2/dt2               7.5x      171.9x       71.1x
+    E4/E0  d2/dx2               6.1x      236.9x      549.9x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.212).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.292       6.455       5.807
+    p95                        0.609      14.134      14.064
+  L2 rel. per campione       0.00128     0.00194     0.00185
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    337.0x       72.8x       95.6x
+  punti negativi %            0.0000      0.0021      0.0000
+  |d/dx| pred/vero            1.0000      1.0186      1.0001
+  |d/dt| pred/vero            1.0001      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0004      2.7139      1.1073
+  L2 rel. derivate            0.0121      0.1129      0.0471
+  E0 = L2 rel. (RMS)         0.00164     0.00234     0.00241
+    quota peggiore %            39.2         6.5        17.3
+    E0 senza peggiore        0.00128     0.00227     0.00220
+    mediana per camp.        0.00093     0.00150     0.00132
+    E2/E0  d/dt                11.5x        6.0x       13.0x
+    E4/E0  d2/dt2              30.6x       45.7x      145.2x
+    E4/E0  d2/dx2               5.4x     1092.6x      276.1x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.714).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.107).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.232       7.592      11.268
+    p95                        0.539      15.098      21.056
+  L2 rel. per campione       0.00092     0.00091     0.00099
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    455.2x       29.3x      117.4x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0005      1.0015
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0001      1.0381      1.2714
+  L2 rel. derivate            0.0046      0.0162      0.0602
+  E0 = L2 rel. (RMS)         0.00106     0.00132     0.00168
+    quota peggiore %             9.9        22.4        33.5
+    E0 senza peggiore        0.00101     0.00116     0.00137
+    mediana per camp.        0.00073     0.00070     0.00073
+    E2/E0  d/dt                 5.8x        7.8x        8.2x
+    E4/E0  d2/dt2               7.5x      138.5x       68.5x
+    E4/E0  d2/dx2               5.7x      213.5x      546.0x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.271).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_sodium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 10, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.277       6.504       6.297
+    p95                        0.587      16.237      15.343
+  L2 rel. per campione       0.00124     0.00195     0.00201
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    354.9x       72.3x       88.1x
+  punti negativi %            0.0000      0.0028      0.0000
+  |d/dx| pred/vero            1.0000      1.0180      1.0005
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0001      2.7543      1.1073
+  L2 rel. derivate            0.0115      0.1154      0.0491
+  E0 = L2 rel. (RMS)         0.00142     0.00241     0.00261
+    quota peggiore %            24.4         9.4         9.8
+    E0 senza peggiore        0.00124     0.00230     0.00248
+    mediana per camp.        0.00091     0.00144     0.00146
+    E2/E0  d/dt                12.7x        6.5x       13.1x
+    E4/E0  d2/dt2              36.4x       49.8x      149.5x
+    E4/E0  d2/dx2               6.2x     1078.8x      255.1x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.754).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.107).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 10, n_train 2455, 400 epoche, 4.208M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.246       8.731      10.854
+    p95                        0.536      16.992      20.566
+  L2 rel. per campione       0.00097     0.00105     0.00095
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    430.3x       25.5x      121.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0004      1.0042
+  |d/dt| pred/vero            1.0000      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0001      1.0638      1.3036
+  L2 rel. derivate            0.0049      0.0184      0.0637
+  E0 = L2 rel. (RMS)         0.00110     0.00161     0.00140
+    quota peggiore %            11.8        24.7        28.3
+    E0 senza peggiore        0.00103     0.00140     0.00119
+    mediana per camp.        0.00079     0.00076     0.00075
+    E2/E0  d/dt                 6.0x        6.2x        9.8x
+    E4/E0  d2/dt2               7.7x      107.7x       78.8x
+    E4/E0  d2/dx2               6.2x      231.2x      678.9x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.064).
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.304).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.879e-04 (p95 per campione 3.449e-04), pavimento 4.264e-08, rapporto 4407.1
+fno_lithium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.628e-04 (p95 per campione 2.847e-04), pavimento 2.735e-08, rapporto 5953.1
+fno_sodium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.698e-04 (p95 per campione 3.149e-04), pavimento 4.264e-08, rapporto 3982.7
+fno_lithium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.477e-04 (p95 per campione 2.828e-04), pavimento 2.735e-08, rapporto 5398.8
+fno_sodium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.701e-04 (p95 per campione 3.222e-04), pavimento 4.264e-08, rapporto 3990.2
+fno_lithium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.944e-04 (p95 per campione 3.786e-04), pavimento 2.735e-08, rapporto 7107.4
+fno_sodium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.059e-04 (p95 per campione 3.460e-04), pavimento 4.264e-08, rapporto 4828.8
+fno_lithium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.631e-04 (p95 per campione 3.115e-04), pavimento 2.735e-08, rapporto 5962.2
+fno_sodium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.021e-04 (p95 per campione 3.335e-04), pavimento 4.264e-08, rapporto 4739.3
+fno_lithium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.669e-04 (p95 per campione 2.912e-04), pavimento 2.735e-08, rapporto 6101.9
+fno_sodium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.863e-04 (p95 per campione 4.015e-04), pavimento 4.264e-08, rapporto 4368.6
+fno_lithium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.749e-04 (p95 per campione 3.519e-04), pavimento 2.735e-08, rapporto 6396.8
+fno_sodium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.893e-04 (p95 per campione 3.562e-04), pavimento 4.264e-08, rapporto 4439.6
+fno_lithium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.738e-04 (p95 per campione 3.051e-04), pavimento 2.735e-08, rapporto 6355.9
+fno_sodium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.970e-04 (p95 per campione 3.911e-04), pavimento 4.264e-08, rapporto 4619.3
+fno_lithium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.914e-04 (p95 per campione 3.247e-04), pavimento 2.735e-08, rapporto 6999.3
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.721e-04 (p95 per campione 3.298e-04), pavimento 4.198e-08, rapporto 4100.6
+fno_lithium_constant_h1_s3_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.658e-04 (p95 per campione 3.094e-04), pavimento 2.760e-08, rapporto 6006.7
+fno_sodium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.649e-04 (p95 per campione 2.948e-04), pavimento 4.198e-08, rapporto 3927.6
+fno_lithium_constant_h1_s4_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.570e-04 (p95 per campione 2.813e-04), pavimento 2.760e-08, rapporto 5689.7
+fno_sodium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.065e-04 (p95 per campione 3.598e-04), pavimento 4.198e-08, rapporto 4918.3
+fno_lithium_constant_h1_s5_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.155e-04 (p95 per campione 3.706e-04), pavimento 2.760e-08, rapporto 7807.2
+fno_sodium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.088e-04 (p95 per campione 4.195e-04), pavimento 4.198e-08, rapporto 4974.8
+fno_lithium_constant_h1_s6_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.779e-04 (p95 per campione 3.647e-04), pavimento 2.760e-08, rapporto 6446.4
+fno_sodium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.778e-04 (p95 per campione 3.335e-04), pavimento 4.198e-08, rapporto 4234.4
+fno_lithium_constant_h1_s7_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.524e-04 (p95 per campione 2.951e-04), pavimento 2.760e-08, rapporto 5520.4
+fno_sodium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.834e-04 (p95 per campione 3.309e-04), pavimento 4.198e-08, rapporto 4367.8
+fno_lithium_constant_h1_s8_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 2.018e-04 (p95 per campione 3.610e-04), pavimento 2.760e-08, rapporto 7312.1
+fno_sodium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.992e-04 (p95 per campione 3.427e-04), pavimento 4.198e-08, rapporto 4745.0
+fno_lithium_constant_h1_s9_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.753e-04 (p95 per campione 3.130e-04), pavimento 2.760e-08, rapporto 6350.5
+fno_sodium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.840e-04 (p95 per campione 3.827e-04), pavimento 4.198e-08, rapporto 4382.4
+fno_lithium_constant_h1_s10_n2455_e400_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.923e-04 (p95 per campione 3.974e-04), pavimento 2.760e-08, rapporto 6968.3
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 0, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.142       3.218       3.223
+    p95                        0.335       8.019       7.637
+  L2 rel. per campione       0.00061     0.00098     0.00103
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    642.1x      139.8x      161.1x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0083      0.9990
+  |d/dt| pred/vero            0.9998      1.0000      0.9999
+  |d2/dx2| pred/vero          0.9999      1.9670      1.0030
+  L2 rel. derivate            0.0076      0.0731      0.0328
+  E0 = L2 rel. (RMS)         0.00071     0.00141     0.00142
+    quota peggiore %            17.0        21.1        19.0
+    E0 senza peggiore        0.00065     0.00125     0.00128
+    mediana per camp.        0.00049     0.00065     0.00071
+    E2/E0  d/dt                17.2x        6.7x       15.7x
+    E4/E0  d2/dt2              46.9x       53.9x      179.0x
+    E4/E0  d2/dx2               7.2x     1226.2x      333.3x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.967).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 0, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.127       3.611       5.292
+    p95                        0.294       5.328       8.176
+  L2 rel. per campione       0.00050     0.00043     0.00046
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    780.7x       59.6x      250.0x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0000      1.0010
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0000      1.0117      1.0756
+  L2 rel. derivate            0.0035      0.0092      0.0365
+  E0 = L2 rel. (RMS)         0.00067     0.00177     0.00180
+    quota peggiore %            25.4        94.0        88.5
+    E0 senza peggiore        0.00058     0.00043     0.00061
+    mediana per camp.        0.00038     0.00027     0.00027
+    E2/E0  d/dt                 7.4x        2.9x        4.5x
+    E4/E0  d2/dt2               9.6x       48.8x       35.4x
+    E4/E0  d2/dx2               5.1x       90.5x      281.5x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.076).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 0, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.166       3.239       3.369
+    p95                        0.370       7.598       8.531
+  L2 rel. per campione       0.00073     0.00098     0.00108
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    593.6x      145.1x      164.7x
+  punti negativi %            0.0000      0.0011      0.0000
+  |d/dx| pred/vero            1.0000      1.0062      0.9996
+  |d/dt| pred/vero            0.9999      1.0001      0.9998
+  |d2/dx2| pred/vero          1.0002      1.8367      1.0046
+  L2 rel. derivate            0.0095      0.0680      0.0322
+  E0 = L2 rel. (RMS)         0.00110     0.00126     0.00153
+    quota peggiore %            39.4         8.9        20.4
+    E0 senza peggiore        0.00086     0.00120     0.00136
+    mediana per camp.        0.00047     0.00070     0.00073
+    E2/E0  d/dt                13.7x        7.6x       14.6x
+    E4/E0  d2/dt2              34.9x       60.3x      165.8x
+    E4/E0  d2/dx2               5.2x     1254.1x      292.4x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.837).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 0, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.129       2.993       4.425
+    p95                        0.278       5.471       8.827
+  L2 rel. per campione       0.00050     0.00036     0.00039
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    820.0x       74.4x      299.0x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0002      1.0001
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0000      1.0100      1.0271
+  L2 rel. derivate            0.0030      0.0079      0.0355
+  E0 = L2 rel. (RMS)         0.00059     0.00059     0.00071
+    quota peggiore %            12.3        35.9        34.0
+    E0 senza peggiore        0.00056     0.00047     0.00058
+    mediana per camp.        0.00040     0.00028     0.00027
+    E2/E0  d/dt                 7.3x        7.9x       11.4x
+    E4/E0  d2/dt2              11.5x      133.2x       98.6x
+    E4/E0  d2/dx2               5.5x      255.3x      722.3x
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.746e-05 (p95 per campione 1.674e-04), pavimento 4.264e-08, rapporto 2051.2
+fno_lithium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.036e-04 (p95 per campione 1.836e-04), pavimento 2.735e-08, rapporto 3789.6
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.775e-05 (p95 per campione 1.941e-04), pavimento 4.198e-08, rapporto 2328.5
+fno_lithium_constant_h1_s0_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.001e-04 (p95 per campione 2.117e-04), pavimento 2.760e-08, rapporto 3628.0
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.151       3.716       3.896
+    p95                        0.335      10.627      11.204
+  L2 rel. per campione       0.00066     0.00113     0.00124
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    602.6x      121.1x      133.2x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0091      0.9983
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0000      1.9205      1.0020
+  L2 rel. derivate            0.0077      0.0719      0.0333
+  E0 = L2 rel. (RMS)         0.00078     0.00172     0.00183
+    quota peggiore %            22.3        19.4        17.8
+    E0 senza peggiore        0.00069     0.00154     0.00166
+    mediana per camp.        0.00049     0.00069     0.00077
+    E2/E0  d/dt                16.0x        5.6x       12.5x
+    E4/E0  d2/dt2              42.7x       44.1x      141.0x
+    E4/E0  d2/dx2               6.6x      977.3x      255.0x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.920).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.123       3.904       5.548
+    p95                        0.267       6.068       8.944
+  L2 rel. per campione       0.00049     0.00047     0.00048
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    801.8x       55.1x      238.4x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9999      1.0007
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0001      1.0121      1.1279
+  L2 rel. derivate            0.0036      0.0094      0.0410
+  E0 = L2 rel. (RMS)         0.00068     0.00192     0.00189
+    quota peggiore %            28.8        92.7        87.9
+    E0 senza peggiore        0.00058     0.00052     0.00066
+    mediana per camp.        0.00036     0.00029     0.00028
+    E2/E0  d/dt                 7.5x        2.9x        4.1x
+    E4/E0  d2/dt2               9.3x       44.9x       32.5x
+    E4/E0  d2/dx2               5.0x       83.2x      319.7x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.128).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.168       3.670       3.956
+    p95                        0.356      11.149      11.168
+  L2 rel. per campione       0.00074     0.00110     0.00126
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    585.8x      128.1x      140.3x
+  punti negativi %            0.0000      0.0003      0.0000
+  |d/dx| pred/vero            1.0000      1.0067      0.9999
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0002      1.8020      1.0062
+  L2 rel. derivate            0.0101      0.0675      0.0331
+  E0 = L2 rel. (RMS)         0.00119     0.00154     0.00194
+    quota peggiore %            51.6         8.9        26.1
+    E0 senza peggiore        0.00083     0.00147     0.00167
+    mediana per camp.        0.00050     0.00067     0.00079
+    E2/E0  d/dt                13.7x        6.2x       11.8x
+    E4/E0  d2/dt2              33.6x       49.5x      132.0x
+    E4/E0  d2/dx2               4.6x     1001.0x      228.5x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.802).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.120       3.299       4.982
+    p95                        0.260       6.247       9.416
+  L2 rel. per campione       0.00048     0.00039     0.00044
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    883.0x       67.5x      265.6x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0001      0.9992
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          0.9999      1.0097      1.0560
+  L2 rel. derivate            0.0030      0.0081      0.0380
+  E0 = L2 rel. (RMS)         0.00055     0.00071     0.00086
+    quota peggiore %            13.9        55.7        44.7
+    E0 senza peggiore        0.00051     0.00048     0.00064
+    mediana per camp.        0.00036     0.00030     0.00030
+    E2/E0  d/dt                 7.8x        6.7x        9.4x
+    E4/E0  d2/dt2              12.4x      112.5x       80.4x
+    E4/E0  d2/dx2               5.7x      210.7x      666.0x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.056).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.119e-04 (p95 per campione 2.155e-04), pavimento 4.264e-08, rapporto 2623.5
+fno_lithium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.980e-05 (p95 per campione 1.768e-04), pavimento 2.735e-08, rapporto 3283.4
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.973e-05 (p95 per campione 2.101e-04), pavimento 4.198e-08, rapporto 2375.7
+fno_lithium_constant_h1_s1_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.468e-05 (p95 per campione 1.520e-04), pavimento 2.760e-08, rapporto 3068.2
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 2, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.151       3.189       3.088
+    p95                        0.327       7.187       7.757
+  L2 rel. per campione       0.00065     0.00097     0.00099
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    601.0x      141.1x      168.1x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0070      0.9994
+  |d/dt| pred/vero            0.9998      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0000      1.9166      0.9993
+  L2 rel. derivate            0.0074      0.0705      0.0325
+  E0 = L2 rel. (RMS)         0.00079     0.00145     0.00141
+    quota peggiore %            25.7        21.3        23.5
+    E0 senza peggiore        0.00068     0.00129     0.00123
+    mediana per camp.        0.00051     0.00065     0.00070
+    E2/E0  d/dt                14.9x        6.5x       15.5x
+    E4/E0  d2/dt2              39.9x       52.4x      175.2x
+    E4/E0  d2/dx2               6.6x     1148.9x      330.0x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.917).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 2, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.130       3.797       6.019
+    p95                        0.310       6.488      11.370
+  L2 rel. per campione       0.00052     0.00046     0.00052
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    760.9x       56.7x      219.8x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      0.9999      1.0017
+  |d/dt| pred/vero            1.0000      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0119      1.1148
+  L2 rel. derivate            0.0036      0.0093      0.0389
+  E0 = L2 rel. (RMS)         0.00069     0.00178     0.00193
+    quota peggiore %            22.5        94.0        86.6
+    E0 senza peggiore        0.00061     0.00044     0.00071
+    mediana per camp.        0.00038     0.00028     0.00031
+    E2/E0  d/dt                 7.4x        3.0x        4.2x
+    E4/E0  d2/dt2               9.4x       48.6x       32.3x
+    E4/E0  d2/dx2               5.5x       91.5x      300.8x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.115).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 2, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.176       3.208       3.380
+    p95                        0.371       8.293       8.641
+  L2 rel. per campione       0.00078     0.00097     0.00108
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    559.5x      146.5x      164.2x
+  punti negativi %            0.0000      0.0005      0.0000
+  |d/dx| pred/vero            1.0000      1.0051      0.9998
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0002      1.8136      1.0007
+  L2 rel. derivate            0.0097      0.0675      0.0324
+  E0 = L2 rel. (RMS)         0.00121     0.00126     0.00172
+    quota peggiore %            47.0         8.7        38.9
+    E0 senza peggiore        0.00089     0.00120     0.00135
+    mediana per camp.        0.00052     0.00067     0.00073
+    E2/E0  d/dt                12.7x        7.7x       12.7x
+    E4/E0  d2/dt2              30.7x       60.8x      143.4x
+    E4/E0  d2/dx2               4.6x     1237.6x      253.4x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.814).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 2, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.130       3.343       5.294
+    p95                        0.263       5.800      10.009
+  L2 rel. per campione       0.00052     0.00040     0.00046
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    812.2x       66.6x      249.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0000      0.9994
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0000      1.0089      1.0579
+  L2 rel. derivate            0.0031      0.0080      0.0378
+  E0 = L2 rel. (RMS)         0.00060     0.00077     0.00091
+    quota peggiore %             9.8        51.2        42.5
+    E0 senza peggiore        0.00057     0.00054     0.00069
+    mediana per camp.        0.00041     0.00030     0.00032
+    E2/E0  d/dt                 7.4x        6.3x        9.0x
+    E4/E0  d2/dt2              11.5x      102.7x       76.2x
+    E4/E0  d2/dx2               5.6x      191.1x      629.7x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.058).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.752e-05 (p95 per campione 1.740e-04), pavimento 4.264e-08, rapporto 2287.1
+fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.499e-05 (p95 per campione 1.679e-04), pavimento 2.735e-08, rapporto 3107.5
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.041e-04 (p95 per campione 1.926e-04), pavimento 4.198e-08, rapporto 2479.4
+fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.273e-05 (p95 per campione 1.849e-04), pavimento 2.760e-08, rapporto 3360.1
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.157       3.278       3.193
+    p95                        0.375       7.464       7.677
+  L2 rel. per campione       0.00068     0.00099     0.00102
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    577.8x      137.3x      162.5x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0082      0.9988
+  |d/dt| pred/vero            0.9998      1.0000      0.9998
+  |d2/dx2| pred/vero          0.9999      1.9348      1.0004
+  L2 rel. derivate            0.0075      0.0718      0.0329
+  E0 = L2 rel. (RMS)         0.00078     0.00145     0.00143
+    quota peggiore %            13.3        21.0        19.6
+    E0 senza peggiore        0.00073     0.00129     0.00129
+    mediana per camp.        0.00050     0.00067     0.00070
+    E2/E0  d/dt                15.4x        7.0x       15.3x
+    E4/E0  d2/dt2              41.1x       56.5x      171.7x
+    E4/E0  d2/dx2               6.9x     1164.2x      327.0x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.935).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.129       4.144       6.397
+    p95                        0.291       6.358       9.814
+  L2 rel. per campione       0.00051     0.00050     0.00055
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    768.2x       51.9x      206.8x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0001      1.0026
+  |d/dt| pred/vero            1.0000      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0115      1.1086
+  L2 rel. derivate            0.0037      0.0097      0.0387
+  E0 = L2 rel. (RMS)         0.00070     0.00214     0.00229
+    quota peggiore %            24.0        95.2        80.8
+    E0 senza peggiore        0.00062     0.00047     0.00101
+    mediana per camp.        0.00037     0.00031     0.00030
+    E2/E0  d/dt                 7.5x        2.9x        3.4x
+    E4/E0  d2/dt2               9.2x       47.4x       26.5x
+    E4/E0  d2/dx2               5.2x       71.9x      246.1x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.109).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.175       3.321       3.453
+    p95                        0.378      10.033       8.879
+  L2 rel. per campione       0.00077     0.00100     0.00110
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    562.5x      141.5x      160.7x
+  punti negativi %            0.0000      0.0006      0.0000
+  |d/dx| pred/vero            1.0000      1.0065      0.9995
+  |d/dt| pred/vero            0.9998      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0002      1.8292      1.0056
+  L2 rel. derivate            0.0104      0.0679      0.0330
+  E0 = L2 rel. (RMS)         0.00122     0.00129     0.00175
+    quota peggiore %            40.6         7.3        35.3
+    E0 senza peggiore        0.00094     0.00124     0.00141
+    mediana per camp.        0.00049     0.00073     0.00074
+    E2/E0  d/dt                13.6x        8.0x       12.7x
+    E4/E0  d2/dt2              32.1x       64.2x      140.2x
+    E4/E0  d2/dx2               4.7x     1218.9x      255.2x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.829).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 3, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.124       3.424       5.111
+    p95                        0.273       6.121      10.898
+  L2 rel. per campione       0.00050     0.00041     0.00045
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    855.3x       65.0x      258.8x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0001      1.0000
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0000      1.0101      1.0533
+  L2 rel. derivate            0.0030      0.0083      0.0377
+  E0 = L2 rel. (RMS)         0.00057     0.00071     0.00091
+    quota peggiore %            10.7        56.7        53.5
+    E0 senza peggiore        0.00054     0.00047     0.00062
+    mediana per camp.        0.00038     0.00032     0.00032
+    E2/E0  d/dt                 7.6x        7.5x        9.0x
+    E4/E0  d2/dt2              12.1x      130.2x       76.2x
+    E4/E0  d2/dx2               5.8x      208.7x      622.7x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.053).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.154e-04 (p95 per campione 2.171e-04), pavimento 4.264e-08, rapporto 2707.3
+fno_lithium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.886e-05 (p95 per campione 1.785e-04), pavimento 2.735e-08, rapporto 3614.6
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.035e-04 (p95 per campione 2.227e-04), pavimento 4.198e-08, rapporto 2465.5
+fno_lithium_constant_h1_s3_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.375e-05 (p95 per campione 1.459e-04), pavimento 2.760e-08, rapporto 3034.7
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.146       3.161       3.271
+    p95                        0.314       8.316       8.188
+  L2 rel. per campione       0.00063     0.00096     0.00104
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    622.6x      142.3x      158.7x
+  punti negativi %            0.0000      0.0001      0.0000
+  |d/dx| pred/vero            0.9999      1.0087      0.9994
+  |d/dt| pred/vero            0.9999      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0002      1.9497      1.0043
+  L2 rel. derivate            0.0074      0.0705      0.0342
+  E0 = L2 rel. (RMS)         0.00073     0.00135     0.00144
+    quota peggiore %            16.8        20.3        21.4
+    E0 senza peggiore        0.00067     0.00120     0.00128
+    mediana per camp.        0.00050     0.00064     0.00074
+    E2/E0  d/dt                16.2x        7.2x       16.7x
+    E4/E0  d2/dt2              43.7x       57.0x      197.7x
+    E4/E0  d2/dx2               7.7x     1267.0x      332.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.950).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.121       4.051       6.160
+    p95                        0.258       6.274       9.089
+  L2 rel. per campione       0.00049     0.00049     0.00053
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    820.4x       53.1x      214.7x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0001      1.0021
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0146      1.1525
+  L2 rel. derivate            0.0036      0.0101      0.0419
+  E0 = L2 rel. (RMS)         0.00063     0.00200     0.00192
+    quota peggiore %            27.6        94.6        77.4
+    E0 senza peggiore        0.00054     0.00047     0.00091
+    mediana per camp.        0.00035     0.00030     0.00032
+    E2/E0  d/dt                 8.1x        2.9x        4.4x
+    E4/E0  d2/dt2              10.3x       51.5x       35.9x
+    E4/E0  d2/dx2               5.9x       86.5x      339.5x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.152).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.174       3.214       3.474
+    p95                        0.392       8.342       9.182
+  L2 rel. per campione       0.00076     0.00097     0.00111
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    565.7x      146.2x      159.7x
+  punti negativi %            0.0000      0.0001      0.0000
+  |d/dx| pred/vero            1.0001      1.0064      0.9999
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0003      1.8578      1.0069
+  L2 rel. derivate            0.0102      0.0675      0.0344
+  E0 = L2 rel. (RMS)         0.00122     0.00126     0.00170
+    quota peggiore %            49.3         7.3        33.3
+    E0 senza peggiore        0.00087     0.00121     0.00139
+    mediana per camp.        0.00052     0.00066     0.00075
+    E2/E0  d/dt                13.3x        7.7x       14.3x
+    E4/E0  d2/dt2              33.8x       60.9x      169.2x
+    E4/E0  d2/dx2               4.8x     1275.4x      266.8x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.858).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 4, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.123       3.444       5.321
+    p95                        0.259       6.264       9.864
+  L2 rel. per campione       0.00048     0.00041     0.00047
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    859.4x       64.7x      248.7x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0003      0.9997
+  |d/dt| pred/vero            0.9999      0.9999      0.9999
+  |d2/dx2| pred/vero          0.9999      1.0120      1.0895
+  L2 rel. derivate            0.0032      0.0088      0.0404
+  E0 = L2 rel. (RMS)         0.00060     0.00077     0.00090
+    quota peggiore %            13.7        39.1        28.4
+    E0 senza peggiore        0.00056     0.00060     0.00076
+    mediana per camp.        0.00038     0.00031     0.00032
+    E2/E0  d/dt                 7.7x        7.0x        9.7x
+    E4/E0  d2/dt2              11.7x      124.1x       83.6x
+    E4/E0  d2/dx2               5.5x      207.6x      703.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.089).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.060e-04 (p95 per campione 1.926e-04), pavimento 4.264e-08, rapporto 2486.1
+fno_lithium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.517e-05 (p95 per campione 1.610e-04), pavimento 2.735e-08, rapporto 3114.3
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.084e-04 (p95 per campione 1.816e-04), pavimento 4.198e-08, rapporto 2581.6
+fno_lithium_constant_h1_s4_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.621e-05 (p95 per campione 1.581e-04), pavimento 2.760e-08, rapporto 3123.8
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.155       3.560       3.473
+    p95                        0.339       8.729      10.110
+  L2 rel. per campione       0.00067     0.00108     0.00111
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    588.3x      126.4x      149.5x
+  punti negativi %            0.0000      0.0009      0.0000
+  |d/dx| pred/vero            1.0000      1.0085      0.9991
+  |d/dt| pred/vero            0.9999      1.0001      0.9999
+  |d2/dx2| pred/vero          1.0000      1.9555      1.0047
+  L2 rel. derivate            0.0078      0.0749      0.0330
+  E0 = L2 rel. (RMS)         0.00077     0.00161     0.00161
+    quota peggiore %            15.5        20.2        19.7
+    E0 senza peggiore        0.00071     0.00144     0.00145
+    mediana per camp.        0.00052     0.00074     0.00071
+    E2/E0  d/dt                16.3x        6.4x       14.0x
+    E4/E0  d2/dt2              44.1x       50.2x      157.7x
+    E4/E0  d2/dx2               7.2x     1066.4x      292.5x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.956).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.117       3.702       5.763
+    p95                        0.280       5.689       9.737
+  L2 rel. per campione       0.00047     0.00044     0.00050
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    841.6x       58.1x      229.6x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      1.0000      1.0010
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          0.9999      1.0120      1.1268
+  L2 rel. derivate            0.0033      0.0093      0.0397
+  E0 = L2 rel. (RMS)         0.00060     0.00147     0.00165
+    quota peggiore %            17.5        89.6        75.3
+    E0 senza peggiore        0.00054     0.00047     0.00082
+    mediana per camp.        0.00035     0.00029     0.00030
+    E2/E0  d/dt                 8.0x        3.9x        5.2x
+    E4/E0  d2/dt2              10.7x       66.7x       42.3x
+    E4/E0  d2/dx2               5.7x      109.8x      362.1x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.127).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.179       3.581       3.558
+    p95                        0.378      10.481       9.401
+  L2 rel. per campione       0.00079     0.00108     0.00114
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    551.1x      131.2x      156.0x
+  punti negativi %            0.0000      0.0007      0.0000
+  |d/dx| pred/vero            1.0001      1.0076      0.9994
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0003      1.8297      1.0100
+  L2 rel. derivate            0.0098      0.0701      0.0333
+  E0 = L2 rel. (RMS)         0.00120     0.00144     0.00175
+    quota peggiore %            46.0        10.0        29.0
+    E0 senza peggiore        0.00088     0.00137     0.00148
+    mediana per camp.        0.00052     0.00073     0.00074
+    E2/E0  d/dt                13.1x        7.2x       12.9x
+    E4/E0  d2/dt2              33.1x       55.4x      143.9x
+    E4/E0  d2/dx2               4.8x     1093.2x      258.2x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.830).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 5, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.122       3.486       5.281
+    p95                        0.266       6.551       9.759
+  L2 rel. per campione       0.00049     0.00042     0.00046
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    864.5x       63.9x      250.5x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0000      1.0005
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          0.9999      1.0102      1.0703
+  L2 rel. derivate            0.0032      0.0084      0.0389
+  E0 = L2 rel. (RMS)         0.00058     0.00080     0.00097
+    quota peggiore %            15.0        35.7        40.8
+    E0 senza peggiore        0.00054     0.00064     0.00075
+    mediana per camp.        0.00036     0.00031     0.00031
+    E2/E0  d/dt                 7.9x        6.7x        9.0x
+    E4/E0  d2/dt2              11.9x      114.3x       77.9x
+    E4/E0  d2/dx2               5.4x      191.1x      607.2x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.070).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.056e-04 (p95 per campione 2.047e-04), pavimento 4.264e-08, rapporto 2477.5
+fno_lithium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.393e-05 (p95 per campione 1.670e-04), pavimento 2.735e-08, rapporto 3068.9
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.047e-04 (p95 per campione 2.168e-04), pavimento 4.198e-08, rapporto 2495.1
+fno_lithium_constant_h1_s5_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.956e-05 (p95 per campione 1.693e-04), pavimento 2.760e-08, rapporto 3244.9
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.149       3.405       3.530
+    p95                        0.300       9.032       8.781
+  L2 rel. per campione       0.00065     0.00103     0.00112
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    609.7x      132.2x      147.0x
+  punti negativi %            0.0000      0.0001      0.0000
+  |d/dx| pred/vero            0.9999      1.0094      0.9991
+  |d/dt| pred/vero            0.9998      0.9999      0.9998
+  |d2/dx2| pred/vero          0.9999      1.9540      1.0026
+  L2 rel. derivate            0.0077      0.0696      0.0339
+  E0 = L2 rel. (RMS)         0.00078     0.00142     0.00158
+    quota peggiore %            28.5        11.3        19.2
+    E0 senza peggiore        0.00066     0.00134     0.00142
+    mediana per camp.        0.00049     0.00069     0.00076
+    E2/E0  d/dt                16.0x        6.6x       15.2x
+    E4/E0  d2/dt2              43.2x       52.2x      176.5x
+    E4/E0  d2/dx2               6.9x     1202.8x      300.7x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.954).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.127       4.446       7.239
+    p95                        0.295       7.106      11.540
+  L2 rel. per campione       0.00050     0.00053     0.00062
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    778.5x       48.4x      182.7x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9999      1.0032
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0144      1.1650
+  L2 rel. derivate            0.0038      0.0104      0.0439
+  E0 = L2 rel. (RMS)         0.00067     0.00213     0.00222
+    quota peggiore %            30.4        92.7        66.9
+    E0 senza peggiore        0.00056     0.00058     0.00128
+    mediana per camp.        0.00038     0.00033     0.00035
+    E2/E0  d/dt                 8.1x        3.0x        3.8x
+    E4/E0  d2/dt2               9.7x       52.7x       29.5x
+    E4/E0  d2/dx2               6.2x       82.1x      299.2x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.165).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.168       3.498       3.610
+    p95                        0.367      10.301       9.922
+  L2 rel. per campione       0.00074     0.00105     0.00115
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    584.5x      134.4x      153.7x
+  punti negativi %            0.0000      0.0008      0.0000
+  |d/dx| pred/vero            1.0001      1.0057      0.9997
+  |d/dt| pred/vero            0.9999      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0002      1.8359      1.0068
+  L2 rel. derivate            0.0100      0.0661      0.0332
+  E0 = L2 rel. (RMS)         0.00107     0.00146     0.00165
+    quota peggiore %            37.4        11.6        21.6
+    E0 senza peggiore        0.00084     0.00137     0.00146
+    mediana per camp.        0.00050     0.00070     0.00077
+    E2/E0  d/dt                15.1x        6.6x       14.7x
+    E4/E0  d2/dt2              38.4x       51.3x      171.7x
+    E4/E0  d2/dx2               5.3x     1086.1x      272.5x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.836).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 6, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.128       3.938       6.293
+    p95                        0.284       7.743      12.446
+  L2 rel. per campione       0.00050     0.00047     0.00055
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    824.1x       56.6x      210.3x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0000      1.0001
+  |d/dt| pred/vero            1.0000      1.0000      0.9999
+  |d2/dx2| pred/vero          1.0000      1.0132      1.1007
+  L2 rel. derivate            0.0034      0.0092      0.0415
+  E0 = L2 rel. (RMS)         0.00064     0.00101     0.00123
+    quota peggiore %            14.6        54.1        41.3
+    E0 senza peggiore        0.00059     0.00069     0.00094
+    mediana per camp.        0.00039     0.00033     0.00036
+    E2/E0  d/dt                 7.5x        5.8x        7.1x
+    E4/E0  d2/dt2              10.9x      102.3x       59.5x
+    E4/E0  d2/dx2               5.9x      166.7x      526.0x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.101).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.856e-05 (p95 per campione 1.665e-04), pavimento 4.264e-08, rapporto 2077.1
+fno_lithium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.601e-05 (p95 per campione 1.673e-04), pavimento 2.735e-08, rapporto 3144.7
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.487e-05 (p95 per campione 1.771e-04), pavimento 4.198e-08, rapporto 2260.0
+fno_lithium_constant_h1_s6_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.893e-05 (p95 per campione 1.758e-04), pavimento 2.760e-08, rapporto 3222.1
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.151       3.362       3.352
+    p95                        0.328       8.347       8.174
+  L2 rel. per campione       0.00065     0.00102     0.00107
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    603.5x      133.8x      154.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0077      0.9991
+  |d/dt| pred/vero            0.9998      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0000      1.8550      1.0033
+  L2 rel. derivate            0.0078      0.0698      0.0339
+  E0 = L2 rel. (RMS)         0.00074     0.00143     0.00153
+    quota peggiore %            16.3        17.0        20.7
+    E0 senza peggiore        0.00068     0.00131     0.00137
+    mediana per camp.        0.00050     0.00068     0.00071
+    E2/E0  d/dt                17.0x        7.0x       15.2x
+    E4/E0  d2/dt2              46.2x       57.9x      173.9x
+    E4/E0  d2/dx2               7.5x     1116.2x      309.0x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.855).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.118       3.910       5.863
+    p95                        0.266       5.734       9.815
+  L2 rel. per campione       0.00047     0.00047     0.00050
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    839.0x       55.0x      225.6x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9999      1.0020
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          0.9998      1.0089      1.1243
+  L2 rel. derivate            0.0035      0.0092      0.0397
+  E0 = L2 rel. (RMS)         0.00064     0.00203     0.00211
+    quota peggiore %            24.9        93.6        89.1
+    E0 senza peggiore        0.00056     0.00051     0.00070
+    mediana per camp.        0.00035     0.00028     0.00028
+    E2/E0  d/dt                 7.7x        2.9x        3.8x
+    E4/E0  d2/dt2               9.9x       51.0x       30.8x
+    E4/E0  d2/dx2               5.5x       70.3x      281.5x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.124).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.172       3.441       3.639
+    p95                        0.451      10.202      10.466
+  L2 rel. per campione       0.00075     0.00104     0.00116
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    573.6x      136.6x      152.5x
+  punti negativi %            0.0000      0.0001      0.0000
+  |d/dx| pred/vero            1.0001      1.0066      0.9997
+  |d/dt| pred/vero            0.9999      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0003      1.7789      1.0059
+  L2 rel. derivate            0.0104      0.0665      0.0342
+  E0 = L2 rel. (RMS)         0.00111     0.00138     0.00176
+    quota peggiore %            35.2         7.9        24.2
+    E0 senza peggiore        0.00089     0.00132     0.00154
+    mediana per camp.        0.00050     0.00070     0.00072
+    E2/E0  d/dt                15.1x        7.4x       13.6x
+    E4/E0  d2/dt2              37.5x       59.9x      152.9x
+    E4/E0  d2/dx2               5.4x     1099.4x      253.8x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.779).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 7, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.114       3.111       4.895
+    p95                        0.248       5.701       8.566
+  L2 rel. per campione       0.00045     0.00037     0.00043
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    924.7x       71.6x      270.3x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0000      1.0002
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          0.9999      1.0074      1.0526
+  L2 rel. derivate            0.0030      0.0080      0.0373
+  E0 = L2 rel. (RMS)         0.00053     0.00070     0.00092
+    quota peggiore %            16.6        66.5        57.4
+    E0 senza peggiore        0.00049     0.00041     0.00060
+    mediana per camp.        0.00035     0.00029     0.00029
+    E2/E0  d/dt                 8.2x        7.4x        8.9x
+    E4/E0  d2/dt2              12.9x      129.0x       77.1x
+    E4/E0  d2/dx2               6.3x      196.1x      609.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.053).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.178e-05 (p95 per campione 1.854e-04), pavimento 4.264e-08, rapporto 2152.6
+fno_lithium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 7.830e-05 (p95 per campione 1.510e-04), pavimento 2.735e-08, rapporto 2863.0
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.890e-05 (p95 per campione 1.812e-04), pavimento 4.198e-08, rapporto 2117.7
+fno_lithium_constant_h1_s7_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.149e-05 (p95 per campione 1.623e-04), pavimento 2.760e-08, rapporto 2952.8
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.150       3.118       3.130
+    p95                        0.351       8.834       7.143
+  L2 rel. per campione       0.00065     0.00094     0.00100
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    605.6x      144.3x      165.8x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0094      0.9994
+  |d/dt| pred/vero            0.9999      1.0000      0.9998
+  |d2/dx2| pred/vero          1.0000      1.9152      0.9994
+  L2 rel. derivate            0.0074      0.0716      0.0328
+  E0 = L2 rel. (RMS)         0.00073     0.00122     0.00141
+    quota peggiore %            13.3        12.4        26.8
+    E0 senza peggiore        0.00068     0.00115     0.00121
+    mediana per camp.        0.00050     0.00065     0.00071
+    E2/E0  d/dt                16.5x        8.6x       16.2x
+    E4/E0  d2/dt2              44.8x       70.3x      186.8x
+    E4/E0  d2/dx2               7.6x     1358.2x      323.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.915).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.130       4.003       5.974
+    p95                        0.312       5.958      10.751
+  L2 rel. per campione       0.00053     0.00048     0.00052
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    759.9x       53.8x      221.4x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      0.9998      1.0018
+  |d/dt| pred/vero            0.9999      0.9999      0.9998
+  |d2/dx2| pred/vero          0.9999      1.0130      1.1021
+  L2 rel. derivate            0.0035      0.0098      0.0391
+  E0 = L2 rel. (RMS)         0.00066     0.00183     0.00167
+    quota peggiore %            22.8        91.3        78.0
+    E0 senza peggiore        0.00058     0.00054     0.00078
+    mediana per camp.        0.00038     0.00030     0.00032
+    E2/E0  d/dt                 7.6x        3.5x        5.0x
+    E4/E0  d2/dt2               9.9x       61.6x       39.3x
+    E4/E0  d2/dx2               5.8x       90.5x      334.1x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.102).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.174       3.161       3.290
+    p95                        0.382       7.866       8.001
+  L2 rel. per campione       0.00078     0.00095     0.00105
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    564.8x      148.7x      168.7x
+  punti negativi %            0.0000      0.0004      0.0000
+  |d/dx| pred/vero            1.0001      1.0077      0.9997
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0003      1.8012      1.0006
+  L2 rel. derivate            0.0097      0.0687      0.0320
+  E0 = L2 rel. (RMS)         0.00114     0.00123     0.00155
+    quota peggiore %            37.3         8.9        22.1
+    E0 senza peggiore        0.00090     0.00117     0.00137
+    mediana per camp.        0.00050     0.00067     0.00073
+    E2/E0  d/dt                13.7x        8.8x       14.8x
+    E4/E0  d2/dt2              35.4x       71.9x      173.2x
+    E4/E0  d2/dx2               5.0x     1251.7x      275.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.801).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 8, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.130       3.432       5.402
+    p95                        0.277       6.437      10.301
+  L2 rel. per campione       0.00052     0.00041     0.00047
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    814.2x       64.9x      244.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0000      0.9993
+  |d/dt| pred/vero            1.0000      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0001      1.0116      1.0509
+  L2 rel. derivate            0.0031      0.0089      0.0387
+  E0 = L2 rel. (RMS)         0.00063     0.00074     0.00085
+    quota peggiore %            18.1        51.5        35.4
+    E0 senza peggiore        0.00057     0.00051     0.00069
+    mediana per camp.        0.00037     0.00031     0.00034
+    E2/E0  d/dt                 6.9x        8.0x       10.0x
+    E4/E0  d2/dt2              10.8x      141.6x       84.1x
+    E4/E0  d2/dx2               5.6x      217.3x      662.8x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.051).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.629e-05 (p95 per campione 1.870e-04), pavimento 4.264e-08, rapporto 2258.4
+fno_lithium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.237e-05 (p95 per campione 1.840e-04), pavimento 2.735e-08, rapporto 3377.4
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.029e-04 (p95 per campione 1.981e-04), pavimento 4.198e-08, rapporto 2450.9
+fno_lithium_constant_h1_s8_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.249e-05 (p95 per campione 1.673e-04), pavimento 2.760e-08, rapporto 3351.3
+scritto risultati/conservazione_sale_val.json
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.152       3.675       3.795
+    p95                        0.322       8.900       9.773
+  L2 rel. per campione       0.00066     0.00111     0.00121
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    598.4x      122.4x      136.8x
+  punti negativi %            0.0000      0.0002      0.0000
+  |d/dx| pred/vero            0.9999      1.0074      0.9988
+  |d/dt| pred/vero            0.9999      1.0000      0.9997
+  |d2/dx2| pred/vero          1.0000      2.1081      1.0093
+  L2 rel. derivate            0.0078      0.0774      0.0334
+  E0 = L2 rel. (RMS)         0.00079     0.00159     0.00178
+    quota peggiore %            27.5        10.6        11.4
+    E0 senza peggiore        0.00067     0.00150     0.00167
+    mediana per camp.        0.00051     0.00071     0.00077
+    E2/E0  d/dt                15.8x        6.2x       12.8x
+    E4/E0  d2/dt2              43.3x       49.9x      145.6x
+    E4/E0  d2/dx2               7.4x     1190.0x      274.4x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 2.108).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 26.295M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.127       4.059       6.019
+    p95                        0.270       5.727       9.627
+  L2 rel. per campione       0.00051     0.00049     0.00052
+  campo medio (banale)        98.887     215.182    1322.845
+  guadagno                    779.0x       53.0x      219.8x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0000      1.0001      1.0009
+  |d/dt| pred/vero            1.0000      0.9999      0.9998
+  |d2/dx2| pred/vero          1.0000      1.0123      1.0968
+  L2 rel. derivate            0.0037      0.0095      0.0372
+  E0 = L2 rel. (RMS)         0.00069     0.00198     0.00188
+    quota peggiore %            25.0        91.2        75.3
+    E0 senza peggiore        0.00060     0.00059     0.00094
+    mediana per camp.        0.00038     0.00029     0.00030
+    E2/E0  d/dt                 7.6x        2.7x        4.3x
+    E4/E0  d2/dt2               9.4x       45.1x       34.1x
+    E4/E0  d2/dx2               5.5x       81.7x      291.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.097).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/valutazione_fp32.json'
+Valutazione su cuda, TF32 spento.
+2 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.177       3.714       3.775
+    p95                        0.392      11.217      10.667
+  L2 rel. per campione       0.00078     0.00112     0.00120
+  campo medio (banale)        98.453     469.929     554.923
+  guadagno                    556.7x      126.5x      147.0x
+  punti negativi %            0.0000      0.0004      0.0000
+  |d/dx| pred/vero            1.0001      1.0045      0.9998
+  |d/dt| pred/vero            1.0000      1.0000      0.9997
+  |d2/dx2| pred/vero          1.0002      1.9360      1.0094
+  L2 rel. derivate            0.0104      0.0710      0.0336
+  E0 = L2 rel. (RMS)         0.00121     0.00155     0.00180
+    quota peggiore %            43.8        12.0        22.5
+    E0 senza peggiore        0.00091     0.00145     0.00159
+    mediana per camp.        0.00052     0.00075     0.00080
+    E2/E0  d/dt                13.8x        6.4x       12.8x
+    E4/E0  d2/dt2              33.9x       50.8x      142.4x
+    E4/E0  d2/dx2               5.0x     1095.7x      252.6x
+    -> c_s_n: con CURVATURA IN ECCESSO (d2/dx2 1.936).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+fno_lithium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth
+  perdita 'h1', seme 9, n_train 2455, 400 epoche, 26.295M parametri
+  val 306 campioni               c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.122       3.400       5.124
+    p95                        0.256       5.758       9.855
+  L2 rel. per campione       0.00048     0.00041     0.00045
+  campo medio (banale)       105.671     222.725    1323.055
+  guadagno                    865.9x       65.5x      258.2x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            1.0001      1.0001      0.9997
+  |d/dt| pred/vero            1.0000      1.0000      1.0000
+  |d2/dx2| pred/vero          0.9999      1.0105      1.0515
+  L2 rel. derivate            0.0031      0.0082      0.0374
+  E0 = L2 rel. (RMS)         0.00058     0.00077     0.00087
+    quota peggiore %            15.4        51.3        38.1
+    E0 senza peggiore        0.00054     0.00054     0.00068
+    mediana per camp.        0.00037     0.00031     0.00030
+    E2/E0  d/dt                 7.7x        6.4x        9.7x
+    E4/E0  d2/dt2              11.8x      108.4x       83.1x
+    E4/E0  d2/dx2               5.4x      196.9x      643.3x
+    -> c_s_p: con CURVATURA IN ECCESSO (d2/dx2 1.051).
+       solidi: la curvatura in x non entra in nessuna equazione del modello (diffusione
+       radiale nelle particelle): e' un difetto di forma, che pesa solo attraverso i valori.
+
+risultati aggiornati in 'risultati/validazione_fp32.json'
+fno_sodium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.730e-05 (p95 per campione 1.961e-04), pavimento 4.264e-08, rapporto 2282.0
+fno_lithium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 9.876e-05 (p95 per campione 1.730e-04), pavimento 2.735e-08, rapporto 3611.1
+scritto risultati/conservazione_sale.json
+fno_sodium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 1.121e-04 (p95 per campione 1.888e-04), pavimento 4.198e-08, rapporto 2670.2
+fno_lithium_constant_h1_s9_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth: violazione 8.809e-05 (p95 per campione 1.511e-04), pavimento 2.760e-08, rapporto 3192.0
+scritto risultati/conservazione_sale_val.json

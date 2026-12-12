@@ -1,0 +1,6900 @@
+{
+ "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+ "script": "continuo.py 473acf4601b8",
+ "canonico": "risultati/valutazione_fp32.json (sha256 b582f400aed4)",
+ "cancello": {
+  "E0": 1e-06,
+  "v2": 1e-09
+ },
+ "limite": 0,
+ "metriche": [
+  {
+   "checkpoint": "fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019327160166928662,
+     0.004684362495933803,
+     0.0036481279059642283
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018412324294724185,
+    0.0019387331650650406,
+    0.002220985610788781
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.npz",
+    "sha256": "e97e3eea831e"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s1_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0020098642397015907,
+     0.004816280357930935,
+     0.0036648234379649245
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018998717208764469,
+    0.0021321928940083606,
+    0.002231856364458573
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s1_n2455_e400_fp32_finale.npz",
+    "sha256": "2933e01553de"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s2_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018932601950928565,
+     0.004749897334024819,
+     0.003444325031654964
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018065376804289718,
+    0.001931493724092554,
+    0.0020494892972281247
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s2_n2455_e400_fp32_finale.npz",
+    "sha256": "c091b8478f0e"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s3_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018610864084432446,
+     0.004562575647529849,
+     0.003310916175343159
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0017481418049525232,
+    0.0015357034000306623,
+    0.0017428854161922864
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s3_n2455_e400_fp32_finale.npz",
+    "sha256": "af6b7d62be4a"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s4_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018660483300280055,
+     0.004534656302148158,
+     0.0032361181786749395
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0017628049086504177,
+    0.001482341192001515,
+    0.0017698516555896724
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s4_n2455_e400_fp32_finale.npz",
+    "sha256": "eee60e3701d1"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s5_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019383519122469948,
+     0.004774096365720807,
+     0.003689550854344719
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018487883239518116,
+    0.002015529785041923,
+    0.0023302493811195963
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s5_n2455_e400_fp32_finale.npz",
+    "sha256": "06e4240eff85"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s6_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019625489190506326,
+     0.004828417501734883,
+     0.0035179761907054
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018676193028265263,
+    0.0020241878141907046,
+    0.002002844475301503
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s6_n2455_e400_fp32_finale.npz",
+    "sha256": "70f52ba6282f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s7_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019735401578324188,
+     0.00469584019943283,
+     0.003472052767002084
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0018825785792987236,
+    0.001842219266652488,
+    0.0020736494202561583
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s7_n2455_e400_fp32_finale.npz",
+    "sha256": "9b38e4a43b58"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s8_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018876240676140629,
+     0.004624886723483211,
+     0.0034992187391974677
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0017877154610040134,
+    0.0017115813112419948,
+    0.0019821980964893162
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s8_n2455_e400_fp32_finale.npz",
+    "sha256": "92fe719b4562"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s9_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019325753528324579,
+     0.004742152237962832,
+     0.0034629586946837085
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.00183251824726798,
+    0.00192032732147377,
+    0.002010422142551348
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s9_n2455_e400_fp32_finale.npz",
+    "sha256": "69392a89c326"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s10_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0019181040441891718,
+     0.004564790242053374,
+     0.00345064943932639
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001793054187608792,
+    0.001546115360453431,
+    0.0018753458207313965
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_dati_s10_n2455_e400_fp32_finale.npz",
+    "sha256": "419f21b8baf5"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0017505608270803154,
+     0.0048755089245384586,
+     0.003788695396210905
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0016522777826023802,
+    0.002344713614856618,
+    0.002343379165296782
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "6a87a9d833ce"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001744591013824514,
+     0.004858614964706282,
+     0.003780757849163777
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0016361079550193626,
+    0.0022823922885068988,
+    0.002410764575433668
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "3953c52d9ce9"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018797108512557342,
+     0.005341070223776094,
+     0.0036041605299668386
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0017783446572105651,
+    0.0030464410724644407,
+    0.00219591640945984
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "140ef56b9dec"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0018562993820893014,
+     0.005223027316630758,
+     0.003712797764088142
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0017526051842894866,
+    0.0027947671920173244,
+    0.0023224688748511605
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "f2f17f395b58"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001695902387497684,
+     0.0047776327255453785,
+     0.0035022327091706403
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0015898848961067964,
+    0.0022379354319203913,
+    0.0019798283223399224
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "2a7efcdc9148"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016812382154483302,
+     0.005148167745464494,
+     0.0038325970578307854
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0015837490514362166,
+    0.002870901984578187,
+    0.0025221554938170366
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "c63bf22622ec"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016082045575930377,
+     0.004936819906526833,
+     0.003617499639609382
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0015086621424860887,
+    0.0023107012742561235,
+    0.0020903944777364188
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "a07b969cde4e"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0017263521962837263,
+     0.004977106017574099,
+     0.003673354419861156
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0016296872047821907,
+    0.002454887693945909,
+    0.002277489979678403
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "a25c3aebd2d1"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0017573641731294277,
+     0.0048462837946955445,
+     0.0035009388754343802
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0016590605202363065,
+    0.0022489184321161167,
+    0.0021802376073549127
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "f9c06889d1f5"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016596293446483118,
+     0.005051334782941166,
+     0.003610064859938417
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.00155736146153819,
+    0.0025361863704909415,
+    0.0021170549619224247
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "465750ad608c"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016496004605141598,
+     0.005116518244110284,
+     0.003806578946579714
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001545181278171488,
+    0.0026304335472948728,
+    0.0024884904323817392
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "e5dae4ce9026"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014132125398026807,
+     0.005171826865904589,
+     0.003949451530462266
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013086242838191322,
+    0.0028098070782459194,
+    0.002584852687756189
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "f6702a50fc19"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013236350550099056,
+     0.005222461930838575,
+     0.0037550805593050437
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001196389457495904,
+    0.0029072374705139403,
+    0.0024683823148640687
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "dd05f017c279"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001363588104924166,
+     0.004988945567661851,
+     0.00389949784477682
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012375944312468697,
+    0.0023596769772291906,
+    0.002395825080899734
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "e9227ada176f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013806182789149863,
+     0.0053698866038590755,
+     0.003919904267724624
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001256851280548422,
+    0.0031534099253807506,
+    0.0027569665581900988
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "c7cf90930704"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001446556748041063,
+     0.00494854162790495,
+     0.0036103406249031614
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013433631995765606,
+    0.0023984123225108006,
+    0.0023194321405767397
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "7c5678123594"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001494746365867284,
+     0.005414597552828923,
+     0.003938743265234875
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013874778845308744,
+    0.003224357045442987,
+    0.002765481044082791
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "71844ed56b9f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015232338433074063,
+     0.005089820247808587,
+     0.0037653719108486122
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014286785104880594,
+    0.0026699281880350426,
+    0.0024990006274864226
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "b264dc4a6504"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015777631940109916,
+     0.00542348711092197,
+     0.004176896745245058
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001482588353833058,
+    0.0031573512553113394,
+    0.002809016655625519
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "add126d532e3"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013824085085936565,
+     0.00508963090449483,
+     0.003961144959017974
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001272720114676688,
+    0.002669901794626764,
+    0.0025435199782044057
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "8464df26eba0"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001485641282693616,
+     0.005333468961103058,
+     0.0039719319371317495
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013630076245190904,
+    0.0030993718518383725,
+    0.002652233639691661
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "7dfb9bc97e65"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001492774448012537,
+     0.005496963498716078,
+     0.0040175356235586076
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014090136875973313,
+    0.003367061507805655,
+    0.0028666801077761603
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "0ae69483bfa6"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013777846451440137,
+     0.004801049101393484,
+     0.0036773451930502475
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012614262110737563,
+    0.0022192793343771442,
+    0.0022632744465084322
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s0_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "f050b3f2125f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014035302913186576,
+     0.004964853791191095,
+     0.0037821522244042022
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012926308356261136,
+    0.002382039659553196,
+    0.0024392082667056302
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s1_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "156da40e17d3"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014340091025325525,
+     0.00475768511131171,
+     0.0037394046144690824
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013256357667822101,
+    0.0020416211161748536,
+    0.0022400910874750056
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s2_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "eb467cac4633"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s3_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014191269169325736,
+     0.0051069223241277766,
+     0.003835256776550151
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001310801780902075,
+    0.0026961064075360966,
+    0.0024607704689356587
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s3_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "9b5dbb8554bd"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s4_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014986903099303598,
+     0.004905398634656067,
+     0.0035574444956151473
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001401910822001345,
+    0.0023118285886781576,
+    0.002166696694283689
+   ],
+   "cancello": {
+    "E0_dati_relativo": 4.440892098500626e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s4_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "e3419f0bab1e"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s5_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014024305464217408,
+     0.004972910816065741,
+     0.0038136354067411747
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012785414368406392,
+    0.002480784275875403,
+    0.002488564393604562
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s5_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "e3164a28b820"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s6_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015092824046831022,
+     0.004918487609912932,
+     0.0038474669559324386
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014027859672966622,
+    0.0022930344335146667,
+    0.00251381170425446
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s6_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "7c2cf91c05c5"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s7_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001463702649884017,
+     0.004886474238987387,
+     0.003963819958538553
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013501200026870897,
+    0.0021909755212166067,
+    0.0024840126924757094
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s7_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "65fa315e1c6e"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s8_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014235913384700889,
+     0.004806069431059303,
+     0.003758247445800167
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012855605429816486,
+    0.0022597785993464727,
+    0.002343251062673446
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s8_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "1c714bedb750"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s9_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014373333010319518,
+     0.005097031414530314,
+     0.003628503917913659
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013091563394686885,
+    0.002605800479617087,
+    0.002291258478072104
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s9_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "1acb026c3e0c"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s10_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013401572867484993,
+     0.00485813125913808,
+     0.0038004017041701477
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012302827532133746,
+    0.0022408427913266703,
+    0.0024069846310823123
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s10_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.npz",
+    "sha256": "e9a224bde730"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014169881066726682,
+     0.004884843719652975,
+     0.003708491059232855
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001304661078959002,
+    0.002327672340976982,
+    0.002240904832532375
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "4f6fc9401142"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001444719062444104,
+     0.0048651496696877385,
+     0.0037249147843909374
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013288846672972587,
+    0.0022931598677213777,
+    0.002402722338848368
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "e1109200ca81"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014596302918535873,
+     0.004871519347412534,
+     0.0038187688049082227
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013496025897269618,
+    0.0023209533073936107,
+    0.0023639299073835917
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "5b1f812276ee"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014152818286993602,
+     0.0051162641840309265,
+     0.003722853179734729
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013028658576436087,
+    0.002680598104608376,
+    0.0023459147399619218
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "55127ae6a3c1"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015564908797677543,
+     0.0048342165183749225,
+     0.0035424668863667653
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014578306535546382,
+    0.002255397383452628,
+    0.0021937908424801023
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "e7cc70151996"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014567501764663278,
+     0.005018876992199653,
+     0.0037081014658382773
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013289785107635389,
+    0.0025682670281135657,
+    0.002394785540060013
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "ac1aef244754"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015273382695073876,
+     0.0049536544616451605,
+     0.0038748772927681163
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014347835181136347,
+    0.0024350900206313365,
+    0.00251951861106782
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "97a9938959d7"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001502075356991013,
+     0.004878394896840331,
+     0.0040265119269557925
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001390631282287137,
+    0.0021342386972480073,
+    0.002556933708066614
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "378af4cb8b90"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014541757563692006,
+     0.0047850032275247156,
+     0.0037031522063730934
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013157489395691383,
+    0.0022270564219330573,
+    0.0022965235069773056
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "f77161db9538"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014721702034717569,
+     0.005131777829113001,
+     0.003636920194787027
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013394237472273824,
+    0.0026793977289882006,
+    0.002297129351054934
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "2c7a247fe24d"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013640260764544152,
+     0.0049388247642971,
+     0.0036923308258369177
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012561789366580213,
+    0.002355219041581642,
+    0.002289127544817128
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "539194acaccc"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014280899526392386,
+     0.004736103851466861,
+     0.0035437011472249677
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013265596723515476,
+    0.0020538409214329524,
+    0.0021842793092775458
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "bd163112c73f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001420263843977329,
+     0.004732981861561963,
+     0.0035306039967165997
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013096119246301858,
+    0.0021041361208901013,
+    0.0022371712506838097
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "067704316e86"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015100318327603468,
+     0.004761433599962418,
+     0.0033981275567400303
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014111239344211548,
+    0.0019937278721113057,
+    0.0019991819836193032
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "1302069ed961"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001400419408434026,
+     0.004939613603229184,
+     0.003704585861791157
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001279162534047779,
+    0.0023505795306546823,
+    0.0022538161112794957
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "a30338a9ff96"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014591416698835336,
+     0.004826087980872024,
+     0.003651588483832696
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013362049808513916,
+    0.0020917492424803227,
+    0.00213153670257875
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "34f78177b03c"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013199525882983483,
+     0.0047710555837330235,
+     0.00373440369327624
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012001296591750566,
+    0.002106152498516533,
+    0.002451154817551234
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "c7471f4fa950"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014857892389306428,
+     0.004810493642465528,
+     0.003591190602577376
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013899850115684875,
+    0.0020644524396927284,
+    0.002070179426160211
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "803b1078f969"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014759214539681639,
+     0.0047935358015423445,
+     0.003679255901383501
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001366314549668908,
+    0.002083579037574658,
+    0.0022278401344914362
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "b7a594485a96"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001447273618341924,
+     0.0048611400701595925,
+     0.0036089947577461175
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013240043969629655,
+    0.0021928832895978852,
+    0.0021114759269623288
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "3153804edd50"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014683527005249233,
+     0.00486414995103571,
+     0.003532904261694934
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013427637045603136,
+    0.002126396046400565,
+    0.001985926312952558
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "274ce2921543"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_sodium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013714290962139962,
+     0.0048011245797065435,
+     0.003771171676574577
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001258192761387955,
+    0.0021679762555164572,
+    0.0023282100368709827
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "f588bf49ffdf"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015401748055210791,
+     0.0012620370557949593,
+     0.0015823099028695728
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012964004667379697,
+    0.0012588877511942416,
+    0.001560750788521212
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.npz",
+    "sha256": "887139659bd7"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s1_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016818977919315268,
+     0.0013888221057668786,
+     0.0017795174489802063
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001423037748256207,
+    0.0013873301245707033,
+    0.0017553290118774798
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s1_n2455_e400_fp32_finale.npz",
+    "sha256": "a4d78fa10668"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s2_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015449441455204578,
+     0.0015824248000260448,
+     0.001829835893524443
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001305823574441269,
+    0.0015979806322528826,
+    0.001808661497059923
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s2_n2455_e400_fp32_finale.npz",
+    "sha256": "194af4189db3"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s3_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016378045837396496,
+     0.0012803675462264674,
+     0.0017155178897724367
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014466205497376571,
+    0.0012939032772163205,
+    0.001691338721586474
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s3_n2455_e400_fp32_finale.npz",
+    "sha256": "a6e0df924945"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s4_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015366065295671695,
+     0.001516261319323085,
+     0.0017712343536574917
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012939067200304268,
+    0.0015136889588379882,
+    0.0017453128965685468
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s4_n2455_e400_fp32_finale.npz",
+    "sha256": "d194cfeef679"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s5_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001658027835648411,
+     0.0010879377580016998,
+     0.0018202429682300893
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014677728859969852,
+    0.0010990632661025748,
+    0.0017964278878184487
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s5_n2455_e400_fp32_finale.npz",
+    "sha256": "d4448a6bc3cf"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s6_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015365317065530214,
+     0.0014868322131078103,
+     0.0018605657150185507
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013333251494741395,
+    0.0014870926744563785,
+    0.0018380115470605545
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s6_n2455_e400_fp32_finale.npz",
+    "sha256": "7ab1bb3705e1"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s7_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001627903925557034,
+     0.0013423547207994805,
+     0.0018257177661929996
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0014162485620614791,
+    0.0013463332608375292,
+    0.0018025403139734725
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s7_n2455_e400_fp32_finale.npz",
+    "sha256": "0d34c7a3a0db"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s8_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001586878179052894,
+     0.0008179075485170078,
+     0.0013388616182926708
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013066701803207976,
+    0.0008279871306401653,
+    0.0013174237452973521
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s8_n2455_e400_fp32_finale.npz",
+    "sha256": "e962ead97043"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s9_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015415157883210543,
+     0.0010118280490514656,
+     0.001537854241065999
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001343006025824159,
+    0.0010239470235291611,
+    0.0015116555827375526
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s9_n2455_e400_fp32_finale.npz",
+    "sha256": "a8da78bf7777"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s10_n2455_e400_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016894468006222083,
+     0.001935870424072347,
+     0.0019850372223628914
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0015021203073232433,
+    0.0019428964823416392,
+    0.0019650128278398296
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_dati_s10_n2455_e400_fp32_finale.npz",
+    "sha256": "a8e5853521c3"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014365650467275128,
+     0.001563850534521444,
+     0.0014585828736297655
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011741337991763206,
+    0.0015758536131902743,
+    0.0014417187120807752
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "ada994c5a73e"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014573603310822582,
+     0.0013329374588712634,
+     0.0015168396814483783
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012452239855302043,
+    0.0013413702048248718,
+    0.0015263739358432414
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "622a24e244c8"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015993360417315735,
+     0.0012362970224430777,
+     0.0016592338921407061
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013254900366142127,
+    0.001233685315478508,
+    0.001654391866281177
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "13be95db4ab6"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015327160875907022,
+     0.0013769216897561315,
+     0.0019522249658836897
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013248899811058488,
+    0.0013758168580014839,
+    0.0019444224996787555
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "a3e09950ee66"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014585087877552459,
+     0.00125826632626556,
+     0.0014175022570562532
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011530889763686344,
+    0.0012678266236344044,
+    0.001415186834196121
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "7ebdd1ffa7f9"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015351149245107268,
+     0.0015799422746321044,
+     0.0015413847568175776
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013367928913355475,
+    0.0015741636534493423,
+    0.0015326450356130698
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "940009626668"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014869636443678533,
+     0.0013520648385783585,
+     0.0015923911713190979
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001262564599944822,
+    0.0013509212566698839,
+    0.0015960353539485076
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "5139418fa626"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013979732818608516,
+     0.0014614349388508369,
+     0.001579810686429514
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001216708239148384,
+    0.0014618179632197496,
+    0.0015771863821340782
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "89046cafc9b8"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014304594328959134,
+     0.0012040360991465845,
+     0.0016756758393693687
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001183862717365365,
+    0.0012107482574163985,
+    0.0016804149322448435
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "2770a69a3a73"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0016336930916333583,
+     0.001728513383363304,
+     0.0014992385821214192
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001413034617601905,
+    0.0017343028755335242,
+    0.001513086010951404
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "4542b2bd0f04"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015859807531948002,
+     0.0013639869081761447,
+     0.001785915564136056
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001377205865152779,
+    0.001362073797277764,
+    0.0017853758332818722
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.npz",
+    "sha256": "56634d893453"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013186944121527863,
+     0.0012071762413157555,
+     0.0015442064048320934
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010393922416849844,
+    0.0012161174628078444,
+    0.0015299612102824946
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "db81976ac879"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013663127375183885,
+     0.0016864898303725299,
+     0.0012928784412327375
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011629259869956538,
+    0.0016808020782467376,
+    0.0012971517877480212
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "7e8839ed2284"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001309137978638253,
+     0.0016238278968309316,
+     0.0014709779430523492
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010264836681811997,
+    0.0016173918631122697,
+    0.0014557669586895883
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "d11a443b18fd"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014507035148816256,
+     0.0014919001734341871,
+     0.0018247104514081945
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001267087982512303,
+    0.0014931683130895437,
+    0.0018245945742974788
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "540d04f89020"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013613081890595285,
+     0.0013196437869191563,
+     0.001343257103858776
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010737300803776591,
+    0.001317426184043187,
+    0.001344640829030794
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "6c41f8417796"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013208323617063826,
+     0.001726897125329687,
+     0.0016691609448031535
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010747050883442612,
+    0.0017209111256419139,
+    0.0016574814528240499
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "8ab74ea7294a"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001370770030484237,
+     0.0014620772630147098,
+     0.001577540826320338
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011338692621820062,
+    0.001461138808664056,
+    0.0015850430145084376
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "5c8319b4cbcf"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001346122992773452,
+     0.0017311888589953775,
+     0.0016133290744134248
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010744760351571066,
+    0.0017235108320320933,
+    0.0016126365841568086
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "0020a29e9c58"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001374643453212636,
+     0.0017207297920397693,
+     0.0016308594488149046
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010574607181905945,
+    0.0017161680824903623,
+    0.0016254261257586068
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "37138bdba816"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013808856776107723,
+     0.0015381396615269858,
+     0.0014266513269700102
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001133231726818475,
+    0.0015357156398843638,
+    0.0014245699139515927
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "579fcec3ad28"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015404914563544644,
+     0.0014680303090935838,
+     0.0014707124059164672
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0013216043056543136,
+    0.0014663890528701545,
+    0.0014754521015396282
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.npz",
+    "sha256": "0636670a9bca"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013370733945558063,
+     0.0018457186803211942,
+     0.0013576502334955985
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010635336037718758,
+    0.001837473333851163,
+    0.0013499167639377582
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s0_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "770dd1d03ca3"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013452945437367257,
+     0.0019116154270386232,
+     0.0016138952027281662
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001127282635055635,
+    0.0019035231240096815,
+    0.0016074951035747887
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s1_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "c8c7c21b33c5"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013653701527284806,
+     0.001282416028793194,
+     0.001432596264152002
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.00107984900828133,
+    0.0012963703115002328,
+    0.0014150504778552106
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s2_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "cc86600ca4b7"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s3_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014860162697746932,
+     0.0017759032161603833,
+     0.0017335109295537412
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001285640883530323,
+    0.0017673498432225804,
+    0.0017308248346215732
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s3_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "acf4209dd6c2"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s4_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013336157975055133,
+     0.0018669557159325212,
+     0.0019093607476727897
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001031233423289647,
+    0.0018587816363723922,
+    0.0018948797352593917
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s4_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "3666481e6474"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s5_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013660788916772227,
+     0.0016550269653277038,
+     0.001710324297599361
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011232299044905,
+    0.001648368495385314,
+    0.0017023964805801932
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s5_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "7270983b8a71"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s6_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001380410057096961,
+     0.0016614094506480145,
+     0.001744953673612889
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001133689879256596,
+    0.001655956755935745,
+    0.00175076501604361
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s6_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "c4579d6ab025"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s7_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013179758942193766,
+     0.0019174132140523184,
+     0.0015972701128826449
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010545827277711262,
+    0.0019083435444392683,
+    0.0015808478387458488
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s7_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "a6b6213e2b58"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s8_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013731154661966072,
+     0.0018416901497373506,
+     0.0014645270445978436
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010899034848005024,
+    0.0018336301347384111,
+    0.0014543732653122443
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s8_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "f14261df563e"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s9_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013678020658049147,
+     0.002164676769600156,
+     0.0015159787780729041
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010790582644331153,
+    0.002154521169582846,
+    0.0015099417924345699
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s9_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "a3c27fdd8be6"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s10_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014396155446856121,
+     0.0014326096493017784,
+     0.001937368126065502
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011890031832459318,
+    0.0014351239057943087,
+    0.001920078510278746
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s10_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.npz",
+    "sha256": "e7f7299f6e2e"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013533927177539187,
+     0.0014214179272615806,
+     0.0013227855868237163
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010861857795526322,
+    0.0014171894943895513,
+    0.0013181116585019258
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "70d847d2c782"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013496631624484328,
+     0.0018788552214723613,
+     0.001562852303839144
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011429339274276532,
+    0.0018710527697096923,
+    0.0015553318086857315
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "c3b97b353838"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013658908090635501,
+     0.0013172397764167508,
+     0.001431929183472055
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010764179737689252,
+    0.0013311078954376283,
+    0.0014143873656958948
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "55df722e7c49"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001474366607249227,
+     0.001703044978893486,
+     0.0016853558651302634
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001275860968531561,
+    0.001695581203440408,
+    0.0016830428481724767
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "71c46bc00001"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013305101652193105,
+     0.0017864299309073403,
+     0.0017722891957019655
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010275037510047923,
+    0.0017792000578532752,
+    0.0017577486012065476
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "b43acf08db38"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013507651248916978,
+     0.0016752513121902877,
+     0.0017311940017117305
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011050113303179153,
+    0.001668760153427273,
+    0.0017245425137455772
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "d7834c1cf3ac"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014215506220232423,
+     0.0015829694007676496,
+     0.0016365244897402036
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001166210222918425,
+    0.0015787246464681604,
+    0.0016402516159713689
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "570d3a2ab6c1"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001320945607881722,
+     0.0018691757826032503,
+     0.00153252437182821
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010521093731724615,
+    0.0018602282808370427,
+    0.0015163271559967353
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "84aaf1268dd4"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001380803294970372,
+     0.0018001219412638022,
+     0.0014225631577018416
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010971570724660408,
+    0.0017921753543764882,
+    0.0014139394763445267
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "4a1b96fee83c"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013849113199703353,
+     0.0021007608759107607,
+     0.0014408230500956949
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001108289069185626,
+    0.0020909997975434537,
+    0.0014322603398866144
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "ae01bb991602"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014579004102482326,
+     0.0013567198064089723,
+     0.0017319938095593094
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012105977914223672,
+    0.0013588208515883042,
+    0.0017212792625389218
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.npz",
+    "sha256": "210e533b5584"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0012904195814994834,
+     0.0017864802328206868,
+     0.0015339619259623308
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.001047561300503445,
+    0.0017784845133812035,
+    0.0015239006820331276
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "41cfdd4be6da"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013953344125108944,
+     0.0016159278705492094,
+     0.0016829462569168206
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012003610224179788,
+    0.0016100389605897593,
+    0.0016698570011485806
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "f30971f5423d"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001356095652441638,
+     0.0012037594729568143,
+     0.001247707581017922
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010943425139701946,
+    0.001218558168415042,
+    0.0012265211930376383
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "ed3a85644d5a"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 3,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014792744205654777,
+     0.0015696045883719573,
+     0.0017678669925032995
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012676065332845304,
+    0.001566265428497937,
+    0.0017590631217790844
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "7042e9eb320b"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 4,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013120541136404477,
+     0.0017255818763018457,
+     0.0013321114852293953
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010077830279131255,
+    0.0017193954021280375,
+    0.0013284498104758433
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "31eb35e66280"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 5,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.001319359683119494,
+     0.0014140424788017703,
+     0.0018042080785958083
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010552398150269551,
+    0.0014109179048309383,
+    0.0017933228981210228
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "efc349cbf9a5"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 6,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013727763630299679,
+     0.0017346748109020051,
+     0.0016918849995656432
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011091446945517163,
+    0.0017265596803858285,
+    0.0016866306947115703
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "1efc7a1c2478"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 7,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0013285099119122292,
+     0.0018776426840659652,
+     0.0014355596573589703
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0010722871321612302,
+    0.001870054210489935,
+    0.0014285704296588579
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "fb16a5c09f6d"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 8,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014314281262602982,
+     0.001719992277404588,
+     0.0015588537706073523
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0011438006399856827,
+    0.0017138004244009618,
+    0.001545227378144018
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "b550ce945548"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 9,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0014478763407643172,
+     0.001449299054493751,
+     0.0019040951340743796
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012147469652797485,
+    0.0014548764711803603,
+    0.001893706610994957
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "7a1056e739cf"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth",
+   "dataset": "dataset_lithium_constant_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 10,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208227,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0015120335073014904,
+     0.0014232417207533181,
+     0.0018775282302775766
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0012955382847687927,
+    0.0014274848110317063,
+    0.0018638142418243092
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.npz",
+    "sha256": "98725115ee2f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.017199270115267715,
+     0.021422545192462932,
+     0.013518994322005918
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004960369877117414,
+    0.004947914756171152,
+    0.006184665387227552
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "435ea89cb0fc"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_dati_s1_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.017170357831131033,
+     0.02144718546443255,
+     0.013861422076447368
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004898052850470024,
+    0.004678096524521072,
+    0.006220705607018096
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_dati_s1_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "3d69e665a825"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_dati_s2_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.017373216538402597,
+     0.021356478578935734,
+     0.013608122489442395
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0045407773275715135,
+    0.004805894289356443,
+    0.006000629054978312
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_dati_s2_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "75029f7ab54d"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.01705108567588241,
+     0.021313712913523845,
+     0.013394149846733847
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004375082288204453,
+    0.0051044356239915096,
+    0.005739195669025647
+   ],
+   "cancello": {
+    "E0_dati_relativo": 3.3306690738754696e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "d9e8c46cea5d"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016941952007940148,
+     0.021693241330093527,
+     0.013426073114342246
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004018226258571596,
+    0.005903577052655853,
+    0.00604571474605015
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "47be2da65359"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016941949049453113,
+     0.021508969876678094,
+     0.013712561269206976
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004040167228345015,
+    0.005386435789666137,
+    0.006392798286142143
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "e31c789bd59f"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016949709375412188,
+     0.021600019839949962,
+     0.014290673415660746
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0033240095368846606,
+    0.006668793798130424,
+    0.007024606810197105
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "f36c3090fe35"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016800822402008263,
+     0.02157418908497529,
+     0.014045350454087084
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032592679274566377,
+    0.006408036534280787,
+    0.006798269087336628
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "6e0a9e2d6ac6"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.01691662350731805,
+     0.021501415908309642,
+     0.013571557818847196
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0031572851130668355,
+    0.005604368762761007,
+    0.00644054977997209
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "ff63930fd25d"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016833552987764903,
+     0.021362706795669248,
+     0.013953884506659667
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0031199766388059404,
+    0.005343171650936818,
+    0.006593060119636593
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.npz",
+    "sha256": "7e1a12bdde6a"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016825026861016983,
+     0.021418642309895174,
+     0.013750286557649904
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.003097098248919624,
+    0.005509224976223997,
+    0.006347083507806175
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.npz",
+    "sha256": "acbb226400ad"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016889142453396126,
+     0.02141579302987078,
+     0.013181869896850254
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.003099704570944116,
+    0.00533618089092709,
+    0.006094031423158043
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.npz",
+    "sha256": "5e628f4972dc"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0168843672520383,
+     0.021266869028811596,
+     0.013817750603495164
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032729810537931977,
+    0.005070835320130042,
+    0.006398517457984856
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "5a316ecd01f0"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.01679491021172633,
+     0.021459453783484867,
+     0.013822991385779684
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032048742461887395,
+    0.005526262605425834,
+    0.0062086749163572765
+   ],
+   "cancello": {
+    "E0_dati_relativo": 3.3306690738754696e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "649064f7f2d3"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016930175676456195,
+     0.02149002338577523,
+     0.013154375987369479
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0031693185522691254,
+    0.005327675880243601,
+    0.00605201690699756
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "d5812981cd80"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.01686447922662437,
+     0.021273778706804344,
+     0.01351795166126752
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0033327700731099964,
+    0.005334662058753106,
+    0.00581937402112295
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "5d619baf09e4"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.01674426260518944,
+     0.02133340556653448,
+     0.01313665467160557
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032562300570859347,
+    0.004649251316297165,
+    0.005471872217421899
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "db34bbffdafe"
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_modulated_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_sodium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.016937573364512626,
+     0.021448708900390842,
+     0.013282437766209375
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032538662075380963,
+    0.004606003350861236,
+    0.005267508115868259
+   ],
+   "cancello": {
+    "E0_dati_relativo": 3.3306690738754696e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_sodium_modulated_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "4efa613fd5e1"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0041147451262987505,
+     0.0032379855381472404,
+     0.0028747949297510474
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.003925157372534547,
+    0.0032226952287017843,
+    0.0028412773043587215
+   ],
+   "cancello": {
+    "E0_dati_relativo": 4.440892098500626e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_dati_s0_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "c6e207a12aae"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_dati_s1_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.004446974843365528,
+     0.0029656529232161876,
+     0.0029916808925475502
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.004305861121300691,
+    0.002955015100671844,
+    0.002963449699765504
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_dati_s1_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "986809f0979a"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_dati_s2_n2455_e400_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "dati",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0042405153108165065,
+     0.002995053454138322,
+     0.0029557572115190816
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.00409145472356771,
+    0.002982058947912616,
+    0.0029143971683619494
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_dati_s2_n2455_e400_ic_fp32_finale.npz",
+    "sha256": "4f4be746b67d"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0035930145023035033,
+     0.002608232928311909,
+     0.0030766948693062486
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0033564864627516843,
+    0.0025901542609622673,
+    0.003059923887076359
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "244ac7bfab79"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0035323782466302254,
+     0.0025396830147355106,
+     0.0029702056430715527
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0033506064209678048,
+    0.002518453194325709,
+    0.002953685261353679
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "9759e6416044"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0034347880926290575,
+     0.0022411356245307414,
+     0.002506657583733401
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.003188267813237211,
+    0.0022180099434621118,
+    0.0024874972508061844
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.npz",
+    "sha256": "8a63f0aa21f6"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0030780889668274064,
+     0.0029254908835572545,
+     0.0030400817043944673
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0027964471160722183,
+    0.0029050192639440958,
+    0.0030267817051125197
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "adffe3189686"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0033100763853500903,
+     0.003547516449756053,
+     0.003434195263172918
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0031265546659455853,
+    0.0035448789221184294,
+    0.003404079562397817
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "3340455e8e82"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0031185779755560244,
+     0.00270401913575729,
+     0.0030093212369161574
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.002858850318702396,
+    0.0026815625270611232,
+    0.0029690669013921855
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.npz",
+    "sha256": "7693dd8f4c01"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0029481224054602527,
+     0.0029889786205359874,
+     0.0032027417593800704
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0026638792978519394,
+    0.002967805581830973,
+    0.0031720236022947834
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.npz",
+    "sha256": "7510b80f4bd8"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0031986263391682113,
+     0.0031342361319542616,
+     0.0033763428784007988
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0029810311212740115,
+    0.003114111663677884,
+    0.0033435204820543305
+   ],
+   "cancello": {
+    "E0_dati_relativo": 3.3306690738754696e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.npz",
+    "sha256": "1ac8c390f80c"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0029911600366754813,
+     0.0028984663296052204,
+     0.0030670634075608723
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.002735923389317161,
+    0.0028746764984129403,
+    0.003027041059372964
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.npz",
+    "sha256": "3a4962565644"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0029911186649938873,
+     0.0029525925857996583,
+     0.0029793765342210495
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0027066165172839125,
+    0.0029307480419017862,
+    0.002958878285803946
+   ],
+   "cancello": {
+    "E0_dati_relativo": 2.220446049250313e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "354666a9e608"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0032225502386972957,
+     0.0030667017953996934,
+     0.003174302709778482
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0030142295429836023,
+    0.003047937492225134,
+    0.0031398047180760777
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "ec5aa35d564b"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0030624047783096276,
+     0.0028043160371794295,
+     0.003002979306436358
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0028063068096129645,
+    0.002781394819109678,
+    0.002964410479399742
+   ],
+   "cancello": {
+    "E0_dati_relativo": 3.3306690738754696e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.npz",
+    "sha256": "acb4cd9a7812"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 0,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.0031871963846802098,
+     0.0026698624271065297,
+     0.0029108192111614467
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.002881100454111028,
+    0.0026478319154589333,
+    0.002889264754733145
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "1fb150bf0f2d"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 1,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.003400159085726964,
+     0.0029379901565820044,
+     0.003073022058443603
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.0032280202065138415,
+    0.002915794783138746,
+    0.003035111266427967
+   ],
+   "cancello": {
+    "E0_dati_relativo": 1.1102230246251565e-16,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "2139f6065032"
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_modulated_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.pth",
+   "dataset": "dataset_lithium_modulated_normalized.npz",
+   "valutazione": {
+    "dispositivo": "cuda",
+    "tf32": false
+   },
+   "selezione": "finale",
+   "modi": [
+    32,
+    62
+   ],
+   "perdita": "h1",
+   "n_addestramento": 2455,
+   "seme": 2,
+   "epoche": 400,
+   "n_test": 308,
+   "parametri": 4208419,
+   "bersaglio": "livello 'fine' di pavimento_dati.py: x80 r240, rtol 1e-6, atol 1e-8, valutato sulle 62 posizioni e sui 100 istanti normalizzati della propria scarica",
+   "derivate": {
+    "l2_rel_0": [
+     0.00313605631823355,
+     0.0026238231502519727,
+     0.00306015928623567
+    ]
+   },
+   "l2_rel_0_dati": [
+    0.002905226886860303,
+    0.0026059834498034524,
+    0.00303054891840265
+   ],
+   "cancello": {
+    "E0_dati_relativo": 0.0,
+    "v2_relativo": 0.0,
+    "e2_per_campione_max": 0.0
+   },
+   "per_campione": {
+    "file": "valutazione_continuo_per_campione/fno_lithium_modulated_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_ic_fp32_finale.npz",
+    "sha256": "9987057800b5"
+   }
+  }
+ ]
+}

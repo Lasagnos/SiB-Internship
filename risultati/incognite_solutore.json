@@ -1,0 +1,151 @@
+{
+ "pybamm": "26.4.3",
+ "incognite": {
+  "sodium DFN:x20:r60": {
+   "differenziali": 2462,
+   "algebriche": 100
+  },
+  "sodium DFN:x20:r10": {
+   "differenziali": 462,
+   "algebriche": 100
+  },
+  "sodium DFN:x20:r20": {
+   "differenziali": 862,
+   "algebriche": 100
+  },
+  "sodium DFN:x20:r30": {
+   "differenziali": 1262,
+   "algebriche": 100
+  },
+  "sodium DFN:x20:r120": {
+   "differenziali": 4862,
+   "algebriche": 100
+  },
+  "sodium DFN:x40:r60": {
+   "differenziali": 4922,
+   "algebriche": 200
+  },
+  "sodium DFN:x80:r60": {
+   "differenziali": 9842,
+   "algebriche": 400
+  },
+  "sodium SPMe:x20:r60": {
+   "differenziali": 182,
+   "algebriche": 0
+  },
+  "sodium SPM:x20:r60": {
+   "differenziali": 122,
+   "algebriche": 0
+  },
+  "lithium DFN:x20:r60": {
+   "differenziali": 2462,
+   "algebriche": 100
+  },
+  "lithium DFN:x20:r10": {
+   "differenziali": 462,
+   "algebriche": 100
+  },
+  "lithium DFN:x20:r20": {
+   "differenziali": 862,
+   "algebriche": 100
+  },
+  "lithium DFN:x20:r30": {
+   "differenziali": 1262,
+   "algebriche": 100
+  },
+  "lithium DFN:x20:r120": {
+   "differenziali": 4862,
+   "algebriche": 100
+  },
+  "lithium DFN:x40:r60": {
+   "differenziali": 4922,
+   "algebriche": 200
+  },
+  "lithium DFN:x80:r60": {
+   "differenziali": 9842,
+   "algebriche": 400
+  },
+  "lithium SPMe:x20:r60": {
+   "differenziali": 182,
+   "algebriche": 0
+  },
+  "lithium SPM:x20:r60": {
+   "differenziali": 122,
+   "algebriche": 0
+  }
+ },
+ "passi": {
+  "sodium_constant": {
+   "mediana": 353.5,
+   "min": 329,
+   "max": 397,
+   "ms_per_passo": 0.804321695078301,
+   "campioni": [
+    6,
+    62,
+    112,
+    279,
+    432,
+    528,
+    542,
+    552,
+    601,
+    614
+   ]
+  },
+  "lithium_constant": {
+   "mediana": 150.5,
+   "min": 135,
+   "max": 180,
+   "ms_per_passo": 0.42226955314930664,
+   "campioni": [
+    6,
+    58,
+    104,
+    259,
+    398,
+    484,
+    496,
+    506,
+    550,
+    559
+   ]
+  },
+  "sodium_modulated": {
+   "mediana": 463.5,
+   "min": 366,
+   "max": 925,
+   "ms_per_passo": 0.7613041280222065,
+   "campioni": [
+    6,
+    61,
+    110,
+    273,
+    418,
+    513,
+    526,
+    536,
+    582,
+    592
+   ]
+  },
+  "lithium_modulated": {
+   "mediana": 240.5,
+   "min": 151,
+   "max": 717,
+   "ms_per_passo": 0.3730894383062853,
+   "campioni": [
+    5,
+    52,
+    89,
+    228,
+    351,
+    430,
+    442,
+    452,
+    492,
+    501
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+pavimento_dati.py sha256 5c3e7c381ff3
+sodium_constant: 308 campioni di test, c_e (308, 62, 100), c_s_n (308, 20, 100), c_s_p (308, 20, 100) -> risultati/pavimento_dati/test_sodium_constant.npz (10.4 MB, sha256 3f63f63fb3c1; dataset sha256 243fa1228cec)
+lithium_constant: 308 campioni di test, c_e (308, 62, 100), c_s_n (308, 20, 100), c_s_p (308, 20, 100) -> risultati/pavimento_dati/test_lithium_constant.npz (10.8 MB, sha256 4bfd47eb7aca; dataset sha256 bb347c489319)
+sodium_modulated: 308 campioni di test, c_e (308, 62, 100), c_s_n (308, 20, 100), c_s_p (308, 20, 100) -> risultati/pavimento_dati/test_sodium_modulated.npz (10.8 MB, sha256 883d3dfcf2d0; dataset sha256 c0fc17b9c287)
+lithium_modulated: 308 campioni di test, c_e (308, 62, 100), c_s_n (308, 20, 100), c_s_p (308, 20, 100) -> risultati/pavimento_dati/test_lithium_modulated.npz (11.0 MB, sha256 b1694364f27e; dataset sha256 157c24eab332)

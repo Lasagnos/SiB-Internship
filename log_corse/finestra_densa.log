@@ -1,0 +1,44 @@
+=== lithium/constant: 3437 accettati; tutti i 3437 accettati
+  3437 risimulati in 62 s con 14 processi (0 errori del solutore)
+  RIPRODUZIONE delle 100 istantanee salvate: scarto massimo 6.1e-05 mol/m3 (mediana 6.1e-05)
+  SFORAMENTO dell'estremo denso oltre quello salvato, tutti    : mediana 0.0709, p95 0.517, massimo 1.87 mol/m3; istante dell'estremo, t/t_max: mediana 0.68, quartili 0.32-0.69
+  VIOLAZIONI sulla traiettoria densa: 0 su 3437 (0.00%)
+
+=== lithium/modulated: 3084 accettati; tutti i 3084 accettati
+  3084 risimulati in 67 s con 14 processi (0 errori del solutore)
+  RIPRODUZIONE delle 100 istantanee salvate: scarto massimo 6.1e-05 mol/m3 (mediana 6.1e-05)
+  SFORAMENTO dell'estremo denso oltre quello salvato, tutti    : mediana 0.492, p95 9.7, massimo 57.8 mol/m3; istante dell'estremo, t/t_max: mediana 0.66, quartili 0.33-0.70
+  VIOLAZIONI sulla traiettoria densa: 6 su 3084 (0.19%): concentrazione_irreale 6
+    di quanto superano il limite: mediana 13.1, massimo 40 mol/m3
+    campione    63 (tutti): concentrazione_irreale, salvato [503.09, 1991.78], denso [490.56, 2039.99], t/t_max 0.86
+    campione   719 (tutti): concentrazione_irreale, salvato [580.20, 1994.37], denso [574.61, 2012.18], t/t_max 0.83
+    campione   768 (tutti): concentrazione_irreale, salvato [470.71, 1995.46], denso [470.67, 2001.41], t/t_max 0.69
+    campione  1484 (tutti): concentrazione_irreale, salvato [447.67, 1984.86], denso [441.34, 2014.07], t/t_max 0.87
+    campione  2540 (tutti): concentrazione_irreale, salvato [741.25, 1999.89], denso [740.53, 2009.29], t/t_max 0.70
+    campione  2954 (tutti): concentrazione_irreale, salvato [448.33, 1997.04], denso [445.53, 2027.82], t/t_max 0.67
+
+=== sodium/constant: 3743 accettati; tutti i 3743 accettati
+  3743 risimulati in 149 s con 14 processi (0 errori del solutore)
+  RIPRODUZIONE delle 100 istantanee salvate: scarto massimo 6.1e-05 mol/m3 (mediana 6.1e-05)
+  SFORAMENTO dell'estremo denso oltre quello salvato, tutti    : mediana 0.662, p95 3.42, massimo 6.46 mol/m3; istante dell'estremo, t/t_max: mediana 0.51, quartili 0.48-0.56
+  VIOLAZIONI sulla traiettoria densa: 3 su 3743 (0.08%): elettrolita_esaurito 3
+    di quanto superano il limite: mediana 1.42, massimo 4.49 mol/m3
+    campione    10 (tutti): elettrolita_esaurito, salvato [151.49, 1135.63], denso [148.58, 1135.67], t/t_max 0.65
+    campione   763 (tutti): elettrolita_esaurito, salvato [152.53, 1157.37], denso [149.52, 1157.52], t/t_max 0.72
+    campione  3350 (tutti): elettrolita_esaurito, salvato [150.35, 1181.51], denso [145.51, 1181.51], t/t_max 0.56
+
+=== sodium/modulated: 3621 accettati; tutti i 3621 accettati
+  3621 risimulati in 200 s con 14 processi (0 errori del solutore)
+  RIPRODUZIONE delle 100 istantanee salvate: scarto massimo 6.1e-05 mol/m3 (mediana 6.1e-05)
+  SFORAMENTO dell'estremo denso oltre quello salvato, tutti    : mediana 0.602, p95 5.09, massimo 17.5 mol/m3; istante dell'estremo, t/t_max: mediana 0.52, quartili 0.47-0.59
+  VIOLAZIONI sulla traiettoria densa: 2 su 3621 (0.06%): elettrolita_esaurito 2
+    di quanto superano il limite: mediana 1.32, massimo 2.41 mol/m3
+    campione   186 (tutti): elettrolita_esaurito, salvato [150.20, 1374.48], denso [147.59, 1374.84], t/t_max 0.39
+    campione  1687 (tutti): elettrolita_esaurito, salvato [150.96, 1171.16], denso [149.76, 1173.05], t/t_max 0.65
+
+=== RIEPILOGO
+  lithium_constant     risimulati  3437  violazioni    0 (0.00%)  sforamento max 1.87  riproduzione 6.1e-05  errori 0
+  lithium_modulated    risimulati  3084  violazioni    6 (0.19%)  sforamento max 57.8  riproduzione 6.1e-05  errori 0
+  sodium_constant      risimulati  3743  violazioni    3 (0.08%)  sforamento max 6.46  riproduzione 6.1e-05  errori 0
+  sodium_modulated     risimulati  3621  violazioni    2 (0.06%)  sforamento max 17.5  riproduzione 6.1e-05  errori 0
+  salvato in risultati/finestra_densa.json

@@ -1,0 +1,11 @@
+# Ambiente con cui i dataset di questo progetto sono stati generati.
+#
+# pybamm 26.4.3 NON e' una scelta di comodo: in quella versione la diffusivita' del
+# catodo del parameter set Chayambuka2022 e' ancorata alla concentrazione
+# nell'elettrolita invece che a quella del solido, e battery_setup.py la corregge.
+# Dalla 26.10 in poi la libreria lo corregge da se' (issue #5885, PR #5889) e la
+# correzione locale diventa idempotente: i campi generati sono gli stessi, ma la
+# versione va dichiarata perche' il comportamento della libreria e' cambiato.
+pybamm==26.4.3
+numpy==1.26.4
+scipy==1.12.0

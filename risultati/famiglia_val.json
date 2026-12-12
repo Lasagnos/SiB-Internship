@@ -1,0 +1,2744 @@
+{
+ "B": 10000,
+ "alfa": 0.05,
+ "famiglia": [
+  {
+   "sigla": "S1",
+   "paragrafo": "sec:segno",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -35.07830870917851,
+    -33.42315547598128,
+    -35.52264350484114
+   ],
+   "media": -34.674702563333646,
+   "concorde": true,
+   "p_t_semi": 0.0005226465366619632,
+   "bootstrap": {
+    "stima": -34.67470256333362,
+    "ic": [
+     -44.203636985501475,
+     -26.371088979215802
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.12263012270251457,
+    "acc": -0.15294406322237408,
+    "B": 10000
+   },
+   "senza_peggiore": -27.70121477034819,
+   "senza_peggiore_semi": [
+    -24.328244614878823,
+    -31.130901826396627,
+    -27.644497869769125
+   ],
+   "mediana": -33.053153699936736,
+   "mediana_semi": [
+    -32.85654804830499,
+    -35.51675534244111,
+    -30.78615770906411
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.14281224965747646,
+     "quota_B": 0.36906010466659633
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.32392883604736394,
+     "quota_B": 0.36818484982694333
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.18712166077576023,
+     "quota_B": 0.3544990666049615
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S2",
+   "paragrafo": "sec:segno",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -13.957398066082638,
+    -13.561700868719239,
+    -19.022903904951903
+   ],
+   "media": -15.514000946584593,
+   "concorde": true,
+   "p_t_semi": 0.01513264615938321,
+   "bootstrap": {
+    "stima": -15.514000946584613,
+    "ic": [
+     -18.58929464267774,
+     -11.68534606450585
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.03058563299422953,
+    "acc": 0.01470474039650383,
+    "B": 10000
+   },
+   "senza_peggiore": -15.139247324709066,
+   "senza_peggiore_semi": [
+    -14.335530595019573,
+    -12.612585391818854,
+    -18.469625987288772
+   ],
+   "mediana": -21.040914469779718,
+   "mediana_semi": [
+    -21.881529318181737,
+    -16.591635911569014,
+    -24.649578179588406
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 655,
+     "quota_A": 0.09042068750077724,
+     "quota_B": 0.08237299570418628
+    },
+    {
+     "seme": 1,
+     "campione": 655,
+     "quota_A": 0.06724719404181946,
+     "quota_B": 0.08739843793205058
+    },
+    {
+     "seme": 2,
+     "campione": 655,
+     "quota_A": 0.07638489078297439,
+     "quota_B": 0.08887795079022606
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S3",
+   "paragrafo": "sec:modulato",
+   "dataset": "sodium_modulated",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32",
+   "B": "dati_ic_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e, sodio modulato",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -39.63916692881278,
+    -34.314603976194704,
+    -33.41351123189348
+   ],
+   "media": -35.789094045633654,
+   "concorde": true,
+   "p_t_semi": 0.004749155100559087,
+   "bootstrap": {
+    "stima": -35.78909404563366,
+    "ic": [
+     -38.340507356773855,
+     -32.278934350631104
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.03810997272868065,
+    "acc": 0.05481894454258255,
+    "B": 10000
+   },
+   "senza_peggiore": -35.75938059978008,
+   "senza_peggiore_semi": [
+    -38.598999746153325,
+    -34.53440037682059,
+    -34.14474167636632
+   ],
+   "mediana": -39.51598767256133,
+   "mediana_semi": [
+    -40.79849376361528,
+    -38.12737515661008,
+    -39.622094097458636
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 694,
+     "quota_A": 0.0924117006735708,
+     "quota_B": 0.12290134247931012
+    },
+    {
+     "seme": 1,
+     "campione": 694,
+     "quota_A": 0.11949522974072678,
+     "quota_B": 0.11357283185856644
+    },
+    {
+     "seme": 2,
+     "campione": 694,
+     "quota_A": 0.13271838682279694,
+     "quota_B": 0.11335156353995601
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S4",
+   "paragrafo": "sec:modulato",
+   "dataset": "lithium_modulated",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32",
+   "B": "dati_ic_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e, litio modulato",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -28.139577679167303,
+    -28.465138543457435,
+    -32.592863930092776
+   ],
+   "media": -29.7325267175725,
+   "concorde": true,
+   "p_t_semi": 0.0033860565628109547,
+   "bootstrap": {
+    "stima": -29.732526717572494,
+    "ic": [
+     -32.12759152847245,
+     -26.538168194475492
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.03183955786801164,
+    "acc": 0.030149700342085816,
+    "B": 10000
+   },
+   "senza_peggiore": -29.59238998624673,
+   "senza_peggiore_semi": [
+    -27.94181041184165,
+    -29.2032770924884,
+    -31.63208245441014
+   ],
+   "mediana": -29.723304799482705,
+   "mediana_semi": [
+    -29.95735068626637,
+    -25.045975716299406,
+    -34.16658799588234
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1725,
+     "quota_A": 0.08390577288255943,
+     "quota_B": 0.08892740423887185
+    },
+    {
+     "seme": 1,
+     "campione": 1725,
+     "quota_A": 0.08842869891943246,
+     "quota_B": 0.06932121494576039
+    },
+    {
+     "seme": 2,
+     "campione": 1725,
+     "quota_A": 0.07681592098740203,
+     "quota_B": 0.10258080589459376
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S5",
+   "paragrafo": "sec:segno",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "h1_dcanale_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione batte uniforme su c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -23.29082730333041,
+    -19.815022078664125,
+    -30.899473355130947
+   ],
+   "media": -24.66844091237516,
+   "concorde": true,
+   "p_t_semi": 0.023087306197393038,
+   "bootstrap": {
+    "stima": -24.668440912375154,
+    "ic": [
+     -28.42687437288717,
+     -20.528956096971417
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.06974075868817967,
+    "acc": -0.04953164685001121,
+    "B": 10000
+   },
+   "senza_peggiore": -23.204002117371044,
+   "senza_peggiore_semi": [
+    -14.353694128677697,
+    -25.292437181362416,
+    -29.96587504207302
+   ],
+   "mediana": -23.022614123059395,
+   "mediana_semi": [
+    -19.640233444235577,
+    -26.040919957970054,
+    -23.386688966972557
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.14281224965747646,
+     "quota_B": 0.31237242722523145
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.32392883604736394,
+     "quota_B": 0.22115810782914316
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.18712166077576023,
+     "quota_B": 0.20864955251641243
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S6",
+   "paragrafo": "sec:segno",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "h1_dcanale_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione batte uniforme su c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -8.191791647752888,
+    -1.1001027680667463,
+    -22.460029126172742
+   ],
+   "media": -10.58397451399746,
+   "concorde": true,
+   "p_t_semi": 0.24567341995042427,
+   "bootstrap": {
+    "stima": -10.583974513997452,
+    "ic": [
+     -15.207820039459722,
+     -6.216477378261856
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.0725050333246956,
+    "acc": -0.028546366046512173,
+    "B": 10000
+   },
+   "senza_peggiore": -9.373560374457156,
+   "senza_peggiore_semi": [
+    -10.22824694651937,
+    0.2986493549405278,
+    -18.19108353179263
+   ],
+   "mediana": -7.114415784175399,
+   "mediana_semi": [
+    0.016012631184247894,
+    -0.18974272458704977,
+    -21.169517259123396
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 655,
+     "quota_A": 0.09042068750077724,
+     "quota_B": 0.048685346821473734
+    },
+    {
+     "seme": 1,
+     "campione": 1554,
+     "quota_A": 0.04977549530132703,
+     "quota_B": 0.07609410723715983
+    },
+    {
+     "seme": 2,
+     "campione": 1186,
+     "quota_A": 0.016426033479982474,
+     "quota_B": 0.11639734722218682
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "S7",
+   "paragrafo": "sec:segno",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "uniforme migliora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -15.36645617657647,
+    -16.970926163585386,
+    -6.690499152734741
+   ],
+   "media": -13.009293830965532,
+   "concorde": true,
+   "p_t_semi": 0.06011511712904534,
+   "bootstrap": {
+    "stima": -13.009293830965508,
+    "ic": [
+     -23.296280173331578,
+     -3.0716353274335555
+    ],
+    "p": 0.0016295144665345873,
+    "p_limite": false,
+    "z0": -0.10471746889621177,
+    "acc": -0.13761832734072227,
+    "B": 10000
+   },
+   "senza_peggiore": -5.382222258742039,
+   "senza_peggiore_semi": [
+    -11.646212156759228,
+    -7.815091839105848,
+    3.3146372196389606
+   ],
+   "mediana": -12.9723008702178,
+   "mediana_semi": [
+    -16.446432301291168,
+    -12.812267782517129,
+    -9.658202526845105
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.31237242722523145,
+     "quota_B": 0.36906010466659633
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.22115810782914316,
+     "quota_B": 0.36818484982694333
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.20864955251641243,
+     "quota_B": 0.3544990666049615
+    }
+   ],
+   "p_holm": 0.011406601265742111,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "A1",
+   "paragrafo": "sec:aritmetica",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale",
+   "B": "dati",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "in TF32 uniforme peggiora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    0.26918313363120117,
+    3.5626210803959335,
+    11.723574853082908
+   ],
+   "media": 5.185126355703347,
+   "concorde": true,
+   "p_t_semi": 0.262441398474823,
+   "bootstrap": {
+    "stima": 5.185126355703326,
+    "ic": [
+     -9.005073127412611,
+     17.869385746246266
+    ],
+    "p": 0.5703568515888633,
+    "p_limite": false,
+    "z0": -0.12313524773483651,
+    "acc": -0.15039763532850972,
+    "B": 10000
+   },
+   "senza_peggiore": 15.538279926078458,
+   "senza_peggiore_semi": [
+    8.386505111593978,
+    14.682130145417837,
+    23.546204521223558
+   ],
+   "mediana": 9.935869769563089,
+   "mediana_semi": [
+    3.3043730678921746,
+    17.502351782261492,
+    9.000884458535596
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.26084373425582486,
+     "quota_B": 0.3674122307360758
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.22403426900914852,
+     "quota_B": 0.36721364348059876
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.21106641097492226,
+     "quota_B": 0.35483428875352846
+    }
+   ],
+   "p_holm": 0.5703568515888633,
+   "verso_giusto": true,
+   "regge_sul_test": false,
+   "regge": false
+  },
+  {
+   "sigla": "A2",
+   "paragrafo": "sec:aritmetica",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale",
+   "B": "dati",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "in TF32 uniforme peggiora c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    31.546777289786654,
+    14.100168662076062,
+    36.88090918427713
+   ],
+   "media": 27.50928504537995,
+   "concorde": true,
+   "p_t_semi": 0.049131550410739036,
+   "bootstrap": {
+    "stima": 27.509285045379972,
+    "ic": [
+     20.88996732208821,
+     33.80980874547166
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.013285520672133335,
+    "acc": -0.018381560525396107,
+    "B": 10000
+   },
+   "senza_peggiore": 26.996953436272907,
+   "senza_peggiore_semi": [
+    27.68427974455532,
+    14.653636695054528,
+    38.652943869208876
+   ],
+   "mediana": 22.3067045303886,
+   "mediana_semi": [
+    21.31015346602647,
+    13.332826370020069,
+    32.277133755119266
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1554,
+     "quota_A": 0.09922343483768206,
+     "quota_B": 0.043901486843857085
+    },
+    {
+     "seme": 1,
+     "campione": 655,
+     "quota_A": 0.0804067952615294,
+     "quota_B": 0.08926367919789975
+    },
+    {
+     "seme": 2,
+     "campione": 655,
+     "quota_A": 0.06567180548755909,
+     "quota_B": 0.08940129788788176
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "B1",
+   "paragrafo": "sec:libreria",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1lib_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "H1 della libreria peggiora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    23.0245156584439,
+    14.925202764678724,
+    44.01896741717739
+   ],
+   "media": 27.32289528010001,
+   "concorde": true,
+   "p_t_semi": 0.07111265258022943,
+   "bootstrap": {
+    "stima": 27.322895280099996,
+    "ic": [
+     -5.44608349834464,
+     55.25502967937743
+    ],
+    "p": 0.12740369769681775,
+    "p_limite": false,
+    "z0": -0.13577393130211152,
+    "acc": -0.15807901545293554,
+    "B": 10000
+   },
+   "senza_peggiore": 50.7437192908331,
+   "senza_peggiore_semi": [
+    43.06916420043125,
+    39.04193040197568,
+    70.12006327009237
+   ],
+   "mediana": 32.27247639528591,
+   "mediana_semi": [
+    15.522762483844543,
+    30.175051702436882,
+    51.119614999576314
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.1467098317127649,
+     "quota_B": 0.36906010466659633
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.07519311212190972,
+     "quota_B": 0.36818484982694333
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.09932406282905366,
+     "quota_B": 0.3544990666049615
+    }
+   ],
+   "p_holm": 0.3690974446199171,
+   "verso_giusto": true,
+   "regge_sul_test": false,
+   "regge": false
+  },
+  {
+   "sigla": "B2",
+   "paragrafo": "sec:libreria",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1lib_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "H1 della libreria peggiora c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    206.35727905828372,
+    243.65574410324814,
+    182.2742658798243
+   ],
+   "media": 210.76242968045207,
+   "concorde": true,
+   "p_t_semi": 0.0025379960603769697,
+   "bootstrap": {
+    "stima": 210.76242968045204,
+    "ic": [
+     176.6079472393203,
+     265.51130713009485
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.07200239734488478,
+    "acc": 0.07407502825335582,
+    "B": 10000
+   },
+   "senza_peggiore": 194.54944721244263,
+   "senza_peggiore_semi": [
+    190.80874908648028,
+    220.0399206453317,
+    172.7996719055159
+   ],
+   "mediana": 91.60819635223903,
+   "mediana_semi": [
+    89.3169035587184,
+    99.82578150485317,
+    85.68190399314557
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1554,
+     "quota_A": 0.13781460758381212,
+     "quota_B": 0.043153811496809365
+    },
+    {
+     "seme": 1,
+     "campione": 1554,
+     "quota_A": 0.15539784432556575,
+     "quota_B": 0.026152189327470265
+    },
+    {
+     "seme": 2,
+     "campione": 655,
+     "quota_A": 0.14901545880166847,
+     "quota_B": 0.08887795079022606
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C1",
+   "paragrafo": "sec:isocompito",
+   "dataset": "sodium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=153, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -16.516469248314348,
+    -24.64519292233164,
+    -16.040236341748216
+   ],
+   "media": -19.067299504131398,
+   "concorde": true,
+   "p_t_semi": 0.02619903343337887,
+   "bootstrap": {
+    "stima": -19.067299504131388,
+    "ic": [
+     -22.676187727138707,
+     -13.592545607407052
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.07853813066019404,
+    "acc": 0.10678971009232245,
+    "B": 10000
+   },
+   "senza_peggiore": -19.846062710421066,
+   "senza_peggiore_semi": [
+    -14.503737424249874,
+    -25.737895880211315,
+    -19.296554826802005
+   ],
+   "mediana": -27.41200071024147,
+   "mediana_semi": [
+    -15.271352715919628,
+    -31.307640445038963,
+    -35.65700896976581
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1290,
+     "quota_A": 0.07870716104283162,
+     "quota_B": 0.1215742629269953
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.13360421579088308,
+     "quota_B": 0.107920099168983
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.23826556344445096,
+     "quota_B": 0.1755546843417121
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C2",
+   "paragrafo": "sec:isocompito",
+   "dataset": "sodium_constant",
+   "n": 307,
+   "epoche": 3199,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=307, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -25.01896983624272,
+    -26.819758739751755,
+    -20.519856201585153
+   ],
+   "media": -24.119528259193213,
+   "concorde": true,
+   "p_t_semi": 0.0077550094583570366,
+   "bootstrap": {
+    "stima": -24.119528259193203,
+    "ic": [
+     -27.383400712811063,
+     -21.046596962267426
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.03810997272868065,
+    "acc": 0.039279979206687625,
+    "B": 10000
+   },
+   "senza_peggiore": -25.462307444597524,
+   "senza_peggiore_semi": [
+    -28.53881765761226,
+    -27.615582197216103,
+    -20.23252247896421
+   ],
+   "mediana": -30.374668311332215,
+   "mediana_semi": [
+    -27.578537530675295,
+    -31.0271165766823,
+    -32.51835082663905
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.26417143218835315,
+     "quota_B": 0.18989920979834157
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.2690341167549334,
+     "quota_B": 0.25287269292438186
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.21137650279224007,
+     "quota_B": 0.21704773655816642
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C3",
+   "paragrafo": "sec:isocompito",
+   "dataset": "sodium_constant",
+   "n": 614,
+   "epoche": 1599,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=614, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -34.48828891511686,
+    -17.387558028168094,
+    -20.68346134171799
+   ],
+   "media": -24.186436095000982,
+   "concorde": true,
+   "p_t_semi": 0.058721314884269196,
+   "bootstrap": {
+    "stima": -24.186436095000982,
+    "ic": [
+     -29.865172216712136,
+     -18.35834711995114
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.0433782692742585,
+    "acc": -0.09565549490584196,
+    "B": 10000
+   },
+   "senza_peggiore": -21.658894511302023,
+   "senza_peggiore_semi": [
+    -24.327976628606663,
+    -18.027598522639565,
+    -22.621108382659838
+   ],
+   "mediana": -29.191526051445734,
+   "mediana_semi": [
+    -26.054561711539414,
+    -27.648085027356274,
+    -33.871931415441516
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.15695503632355096,
+     "quota_B": 0.3681442664143846
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.2639895565780344,
+     "quota_B": 0.2524511470113083
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.36853042754008675,
+     "quota_B": 0.3365091672819148
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C4",
+   "paragrafo": "sec:isocompito",
+   "dataset": "sodium_constant",
+   "n": 1228,
+   "epoche": 800,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=1228, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -29.246338415426866,
+    -19.818275490967487,
+    -35.48972233425477
+   ],
+   "media": -28.18477874688304,
+   "concorde": true,
+   "p_t_semi": 0.033597578456924494,
+   "bootstrap": {
+    "stima": -28.184778746883048,
+    "ic": [
+     -33.06377512926565,
+     -23.044466330553355
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.11152505312308657,
+    "acc": -0.12995934471511447,
+    "B": 10000
+   },
+   "senza_peggiore": -24.377226098996356,
+   "senza_peggiore_semi": [
+    -22.600988919368213,
+    -23.786472468337937,
+    -26.744216909282905
+   ],
+   "mediana": -29.41720710107732,
+   "mediana_semi": [
+    -26.66040254335613,
+    -35.06567604512566,
+    -26.52554271475016
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.21888550658287642,
+     "quota_B": 0.347257767349315
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.32833387789313107,
+     "quota_B": 0.2565699661830487
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.2335779851389736,
+     "quota_B": 0.40565041621057935
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C5",
+   "paragrafo": "sec:isocompito",
+   "dataset": "lithium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=153, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -13.965190426421048,
+    -34.09835752181966,
+    -27.149794770014545
+   ],
+   "media": -25.071114239418417,
+   "concorde": true,
+   "p_t_semi": 0.06306631383150695,
+   "bootstrap": {
+    "stima": -25.071114239418428,
+    "ic": [
+     -28.968228064817843,
+     -21.002876585430712
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.15528073834142708,
+    "acc": -0.049922938583794166,
+    "B": 10000
+   },
+   "senza_peggiore": -22.126442603479045,
+   "senza_peggiore_semi": [
+    -12.842736779310693,
+    -30.329950371252924,
+    -23.20664065987351
+   ],
+   "mediana": -17.479740970636765,
+   "mediana_semi": [
+    3.842941465993266,
+    -27.190767782154445,
+    -29.09139659574912
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.2707800254797271,
+     "quota_B": 0.28944157974772095
+    },
+    {
+     "seme": 1,
+     "campione": 1186,
+     "quota_A": 0.13149990658764812,
+     "quota_B": 0.2229121706535077
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.18641968829811997,
+     "quota_B": 0.26782540296202645
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C6",
+   "paragrafo": "sec:isocompito",
+   "dataset": "lithium_constant",
+   "n": 307,
+   "epoche": 3199,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=307, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -8.972727409870673,
+    -33.98338324317124,
+    -18.23020805649457
+   ],
+   "media": -20.395439569845493,
+   "concorde": true,
+   "p_t_semi": 0.12892299895439469,
+   "bootstrap": {
+    "stima": -20.395439569845507,
+    "ic": [
+     -24.784896228832185,
+     -16.432318303696345
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.11783297660947303,
+    "acc": -0.06099912959907588,
+    "B": 10000
+   },
+   "senza_peggiore": -18.08242868453531,
+   "senza_peggiore_semi": [
+    -9.369695429549086,
+    -28.771047410761653,
+    -16.10654321329519
+   ],
+   "mediana": -22.724598513471978,
+   "mediana_semi": [
+    -12.922160478904555,
+    -31.459929787004725,
+    -23.791705274506658
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.14094898032014566,
+     "quota_B": 0.13340707428828283
+    },
+    {
+     "seme": 1,
+     "campione": 1186,
+     "quota_A": 0.1619021685932159,
+     "quota_B": 0.280073553000529
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.21162152895169262,
+     "quota_B": 0.2510301036676888
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C7",
+   "paragrafo": "sec:isocompito",
+   "dataset": "lithium_constant",
+   "n": 614,
+   "epoche": 1599,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=614, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -9.665916460655055,
+    -29.29608989378778,
+    -17.185523258137625
+   ],
+   "media": -18.715843204193487,
+   "concorde": true,
+   "p_t_semi": 0.09768500094385803,
+   "bootstrap": {
+    "stima": -18.715843204193472,
+    "ic": [
+     -23.728397204598267,
+     -14.92037726662443
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.11606629617269626,
+    "acc": -0.05598171135297656,
+    "B": 10000
+   },
+   "senza_peggiore": -16.175857332528413,
+   "senza_peggiore_semi": [
+    -6.450046850761582,
+    -26.166091257269443,
+    -15.911433889554216
+   ],
+   "mediana": -18.62991989594056,
+   "mediana_semi": [
+    -7.878235050644189,
+    -26.578524994346086,
+    -21.43299964283141
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.03596602827913341,
+     "quota_B": 0.10110601268084826
+    },
+    {
+     "seme": 1,
+     "campione": 208,
+     "quota_A": 0.0709470757610924,
+     "quota_B": 0.14804707589684873
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.15222952358400393,
+     "quota_B": 0.1777253175397124
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "C8",
+   "paragrafo": "sec:isocompito",
+   "dataset": "lithium_constant",
+   "n": 1228,
+   "epoche": 800,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora c_e a n=1228, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -5.65510610837735,
+    -18.675639229561003,
+    -18.18346536343184
+   ],
+   "media": -14.171403567123397,
+   "concorde": true,
+   "p_t_semi": 0.0854226318583371,
+   "bootstrap": {
+    "stima": -14.171403567123406,
+    "ic": [
+     -18.511857244780213,
+     -10.666181542792671
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.053918622045273985,
+    "acc": -0.030405640496942863,
+    "B": 10000
+   },
+   "senza_peggiore": -14.163095931546641,
+   "senza_peggiore_semi": [
+    -4.433819532418215,
+    -18.35199999266417,
+    -19.703468269557533
+   ],
+   "mediana": -16.103951942576526,
+   "mediana_semi": [
+    -7.60002284554896,
+    -13.771388768065485,
+    -26.940444214115132
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 655,
+     "quota_A": 0.07919126748033599,
+     "quota_B": 0.10257580827159621
+    },
+    {
+     "seme": 1,
+     "campione": 1554,
+     "quota_A": 0.11561331836025905,
+     "quota_B": 0.12261054944563567
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.1198172187718925,
+     "quota_B": 0.0861783228654137
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "D1",
+   "paragrafo": "sec:anodo",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_fp32",
+   "B": "dati_fp32",
+   "canale": "c_s_n",
+   "verso_atteso": 1,
+   "descrizione": "uniforme peggiora l'anodo, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    30.23649257666261,
+    11.837865671757552,
+    36.635581042273
+   ],
+   "media": 26.23664643023106,
+   "concorde": true,
+   "p_t_semi": 0.06280216869925782,
+   "bootstrap": {
+    "stima": 26.23664643023103,
+    "ic": [
+     18.37061504913922,
+     35.5470355942996
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.010528033237178323,
+    "acc": 0.026968855090242834,
+    "B": 10000
+   },
+   "senza_peggiore": 26.560760675829375,
+   "senza_peggiore_semi": [
+    31.71769194783518,
+    14.003134752598289,
+    33.96145532705466
+   ],
+   "mediana": 3.7289225303971527,
+   "mediana_semi": [
+    19.151678798489268,
+    -8.315703714128976,
+    0.3507925068311657
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 143,
+     "quota_A": 0.07568094655203812,
+     "quota_B": 0.09635247267783978
+    },
+    {
+     "seme": 1,
+     "campione": 143,
+     "quota_A": 0.07352580318247189,
+     "quota_B": 0.10838476149775397
+    },
+    {
+     "seme": 2,
+     "campione": 143,
+     "quota_A": 0.08993557703175359,
+     "quota_B": 0.05323969938483549
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "D2",
+   "paragrafo": "sec:anodo",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32",
+   "B": "dati_fp32",
+   "canale": "c_s_n",
+   "verso_atteso": 1,
+   "descrizione": "per direzione peggiora l'anodo, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    33.69938234062286,
+    18.196119713370894,
+    6.266412039840552
+   ],
+   "media": 19.387304697944767,
+   "concorde": true,
+   "p_t_semi": 0.12121998180033468,
+   "bootstrap": {
+    "stima": 19.38730469794477,
+    "ic": [
+     13.070293435150328,
+     27.549399815646954
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": 0.017045897714989287,
+    "acc": 0.030090467029419702,
+    "B": 10000
+   },
+   "senza_peggiore": 17.822257722127095,
+   "senza_peggiore_semi": [
+    27.339498952361918,
+    20.64448252057465,
+    5.482791693444722
+   ],
+   "mediana": 4.7269564054222375,
+   "mediana_semi": [
+    11.299952444114748,
+    1.4059709414935728,
+    1.4749458306583918
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 2106,
+     "quota_A": 0.10880834648884774,
+     "quota_B": 0.017565423545743017
+    },
+    {
+     "seme": 1,
+     "campione": 143,
+     "quota_A": 0.0710636151443973,
+     "quota_B": 0.10838476149775397
+    },
+    {
+     "seme": 2,
+     "campione": 480,
+     "quota_A": 0.0644777507114715,
+     "quota_B": 0.050526331781701773
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "D3",
+   "paragrafo": "sec:senzax",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "senza x migliora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -39.78452314484109,
+    -36.59376298879303,
+    -37.66171641032236
+   ],
+   "media": -38.01333418131883,
+   "concorde": true,
+   "p_t_semi": 0.0010066950591655216,
+   "bootstrap": {
+    "stima": -38.01333418131883,
+    "ic": [
+     -44.90836656770725,
+     -31.41693163597175
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.12263012270251457,
+    "acc": -0.15415913918503854,
+    "B": 10000
+   },
+   "senza_peggiore": -32.59946227090244,
+   "senza_peggiore_semi": [
+    -33.49453480545386,
+    -34.23747836609281,
+    -30.06637364116065
+   ],
+   "mediana": -36.7391525994481,
+   "mediana_semi": [
+    -36.018866615296915,
+    -37.244626538322514,
+    -36.95396464472485
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.23036218003493422,
+     "quota_B": 0.36906010466659633
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.3203536460519537,
+     "quota_B": 0.36818484982694333
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.18761987149086506,
+     "quota_B": 0.3544990666049615
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "D4",
+   "paragrafo": "sec:segno",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "B": "dati_fp32",
+   "canale": "c_s_p",
+   "verso_atteso": -1,
+   "descrizione": "per direzione migliora il catodo, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    10.305847564423942,
+    16.03360484281826,
+    4.103076849988452
+   ],
+   "media": 10.147509752410217,
+   "concorde": true,
+   "p_t_semi": 0.09266295692589047,
+   "bootstrap": {
+    "stima": 10.147509752410205,
+    "ic": [
+     0.45446578762367973,
+     18.94434166878042
+    ],
+    "p": 0.033888547468503984,
+    "p_limite": false,
+    "z0": -0.14514042710477992,
+    "acc": -0.11796855049566041,
+    "B": 10000
+   },
+   "senza_peggiore": 12.874701380659856,
+   "senza_peggiore_semi": [
+    18.886201106635923,
+    18.341218689622018,
+    1.3966843457216216
+   ],
+   "mediana": 24.67068225987639,
+   "mediana_semi": [
+    27.86107756062739,
+    13.973245030662419,
+    32.177724188339376
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1721,
+     "quota_A": 0.17014169130641868,
+     "quota_B": 0.28560547269273656
+    },
+    {
+     "seme": 1,
+     "campione": 1935,
+     "quota_A": 0.22637508099242024,
+     "quota_B": 0.2562517702328558
+    },
+    {
+     "seme": 2,
+     "campione": 1721,
+     "quota_A": 0.269559403267165,
+     "quota_B": 0.2300464493174566
+    }
+   ],
+   "p_holm": 0.13555418987401593,
+   "verso_giusto": false,
+   "regge_sul_test": false,
+   "regge": false
+  },
+  {
+   "sigla": "R1",
+   "paragrafo": "sec:residuo",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "residuo_w1.6_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "il residuo al peso piu' alto peggiora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    105.05143677284123,
+    100.41781786130018,
+    121.65429968380627
+   ],
+   "media": 109.04118477264922,
+   "concorde": true,
+   "p_t_semi": 0.0017092048289843002,
+   "bootstrap": {
+    "stima": 109.04118477264919,
+    "ic": [
+     58.00672143751503,
+     151.44749449622972
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.11783297660947303,
+    "acc": -0.13623215414799253,
+    "B": 10000
+   },
+   "senza_peggiore": 143.2167801208861,
+   "senza_peggiore_semi": [
+    139.02304335887433,
+    131.95890195286717,
+    158.66839505091684
+   ],
+   "mediana": 113.77475319004994,
+   "mediana_semi": [
+    113.16531745527416,
+    105.60417541026284,
+    122.55476670461279
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.142682084128981,
+     "quota_B": 0.36906010466659633
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.1536705264629225,
+     "quota_B": 0.36818484982694333
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.12091414711016855,
+     "quota_B": 0.3544990666049615
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "R2",
+   "paragrafo": "sec:residuo",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "residuo_w1.3_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": 1,
+   "descrizione": "il residuo al peso piu' alto peggiora c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    186.44204637743783,
+    177.00075146682232,
+    191.2970214666986
+   ],
+   "media": 184.91327310365293,
+   "concorde": true,
+   "p_t_semi": 0.0001996063033426485,
+   "bootstrap": {
+    "stima": 184.91327310365278,
+    "ic": [
+     156.5298093632845,
+     205.5199659766752
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.0830648183849625,
+    "acc": -0.07622704511522621,
+    "B": 10000
+   },
+   "senza_peggiore": 193.6029232965225,
+   "senza_peggiore_semi": [
+    193.81158396828587,
+    185.7163793146766,
+    201.28080660660507
+   ],
+   "mediana": 257.6477357791107,
+   "mediana_semi": [
+    241.08556557731998,
+    258.20092057894755,
+    273.65672118106454
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 655,
+     "quota_A": 0.03454846082147655,
+     "quota_B": 0.08237299570418628
+    },
+    {
+     "seme": 1,
+     "campione": 655,
+     "quota_A": 0.029066268614537753,
+     "quota_B": 0.08739843793205058
+    },
+    {
+     "seme": 2,
+     "campione": 655,
+     "quota_A": 0.02535288950680096,
+     "quota_B": 0.08887795079022606
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "R3",
+   "paragrafo": "sec:residuo-pochi",
+   "dataset": "sodium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w1.6_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "a 153 campioni il residuo migliora c_e, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -17.420986942811812,
+    -10.08739528535364,
+    -1.6977841116470271
+   ],
+   "media": -9.735388779937493,
+   "concorde": true,
+   "p_t_semi": 0.1723044045432847,
+   "bootstrap": {
+    "stima": -9.735388779937452,
+    "ic": [
+     -17.138907431265917,
+     3.286732567561094
+    ],
+    "p": 0.12303248153997237,
+    "p_limite": false,
+    "z0": 0.10018179346565421,
+    "acc": 0.1209003970853881,
+    "B": 10000
+   },
+   "senza_peggiore": -14.536134153761298,
+   "senza_peggiore_semi": [
+    -18.83808475597103,
+    -18.361605355441924,
+    -6.408712349870949
+   ],
+   "mediana": -6.911736695180456,
+   "mediana_semi": [
+    -7.986322364937282,
+    -14.623674224823924,
+    1.8747865042198386
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 511,
+     "quota_A": 0.13103572894198864,
+     "quota_B": 0.10042635673718343
+    },
+    {
+     "seme": 1,
+     "campione": 200,
+     "quota_A": 0.20623355587751327,
+     "quota_B": 0.03718026923119984
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.25268089607696576,
+     "quota_B": 0.1755546843417121
+    }
+   ],
+   "p_holm": 0.3690974446199171,
+   "verso_giusto": true,
+   "regge_sul_test": false,
+   "regge": false
+  },
+  {
+   "sigla": "R4",
+   "paragrafo": "sec:residuo-pochi",
+   "dataset": "lithium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w0.084_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "a 153 campioni il residuo migliora c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -26.950248631426255,
+    -38.92103920317895,
+    -27.636895857679445
+   ],
+   "media": -31.169394564094883,
+   "concorde": true,
+   "p_t_semi": 0.022992136761487758,
+   "bootstrap": {
+    "stima": -31.169394564094894,
+    "ic": [
+     -40.412278722370836,
+     -25.341509143425878
+    ],
+    "p": 0.00019998000199980003,
+    "p_limite": true,
+    "z0": -0.17153895842934236,
+    "acc": -0.14885473336943705,
+    "B": 10000
+   },
+   "senza_peggiore": -25.898390344563328,
+   "senza_peggiore_semi": [
+    -18.734958916799414,
+    -32.6710796105398,
+    -26.289132506350775
+   ],
+   "mediana": -14.335501193723493,
+   "mediana_semi": [
+    -3.78459045987265,
+    -19.115109672297436,
+    -20.106803449000388
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.1206336869446424,
+     "quota_B": 0.28944157974772095
+    },
+    {
+     "seme": 1,
+     "campione": 1186,
+     "quota_A": 0.05574318088854251,
+     "quota_B": 0.2229121706535077
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.2402979036562284,
+     "quota_B": 0.26782540296202645
+    }
+   ],
+   "p_holm": 0.005999400059994001,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  },
+  {
+   "sigla": "R5",
+   "paragrafo": "sec:residuo-pochi",
+   "dataset": "lithium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w0.084_fp32",
+   "B": "h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "a 153 campioni il residuo batte per direzione su c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -15.092795891993093,
+    -7.31799921823807,
+    -0.668633789194073
+   ],
+   "media": -7.693142966475079,
+   "concorde": true,
+   "p_t_semi": 0.21223586247835838,
+   "bootstrap": {
+    "stima": -7.693142966475075,
+    "ic": [
+     -17.77333973510386,
+     -1.0331508720713256
+    ],
+    "p": 0.01855901755522904,
+    "p_limite": false,
+    "z0": -0.09942605041158502,
+    "acc": -0.0898386251894607,
+    "B": 10000
+   },
+   "senza_peggiore": -4.7115888449448695,
+   "senza_peggiore_semi": [
+    -6.7604487793164525,
+    -3.3603094181246185,
+    -4.014008337393538
+   ],
+   "mediana": 5.472313202390004,
+   "mediana_semi": [
+    -7.345257961865226,
+    11.091530378585235,
+    12.670667190450002
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.1206336869446424,
+     "quota_B": 0.2707800254797271
+    },
+    {
+     "seme": 1,
+     "campione": 1186,
+     "quota_A": 0.05574318088854251,
+     "quota_B": 0.13149990658764812
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.2402979036562284,
+     "quota_B": 0.18641968829811997
+    }
+   ],
+   "p_holm": 0.0927950877761452,
+   "verso_giusto": true,
+   "regge_sul_test": false,
+   "regge": false
+  },
+  {
+   "sigla": "R6",
+   "paragrafo": "sec:ablazione",
+   "dataset": "lithium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w0.084_fp32",
+   "B": "residuo_w0.084_opscambiato_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "l'operatore vero batte lo scambiato su c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -2.9134357219767204,
+    0.2966338080853559,
+    -13.689619244259232
+   ],
+   "media": -5.435473719383531,
+   "concorde": false,
+   "p_t_semi": 0.3317882049021972,
+   "bootstrap": {
+    "stima": -5.435473719383536,
+    "ic": [
+     -7.610374725174829,
+     -2.1518727121784864
+    ],
+    "p": 0.0026549293325333068,
+    "p_limite": false,
+    "z0": 0.06672579327973197,
+    "acc": 0.05173845059139655,
+    "B": 10000
+   },
+   "senza_peggiore": -5.667698000829457,
+   "senza_peggiore_semi": [
+    -3.852552178563029,
+    1.0101151620320215,
+    -14.160656985957365
+   ],
+   "mediana": -1.4258748775899646,
+   "mediana_semi": [
+    5.370475377126227,
+    1.5446687690625183,
+    -11.192768778958639
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.1206336869446424,
+     "quota_B": 0.10337143998651935
+    },
+    {
+     "seme": 1,
+     "campione": 655,
+     "quota_A": 0.10144183667351422,
+     "quota_B": 0.11409087255575581
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.2402979036562284,
+     "quota_B": 0.23193739711273517
+    }
+   ],
+   "p_holm": 0.01592957599519984,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": false
+  },
+  {
+   "sigla": "R7",
+   "paragrafo": "sec:ablazione",
+   "dataset": "lithium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w0.084_fp32",
+   "B": "residuo_w0.084_oplineare_fp32",
+   "canale": "c_e",
+   "verso_atteso": -1,
+   "descrizione": "l'operatore vero batte il lineare su c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -2.401348370141787,
+    -6.960746643263316,
+    -10.185162496060018
+   ],
+   "media": -6.515752503155039,
+   "concorde": true,
+   "p_t_semi": 0.10599871833171645,
+   "bootstrap": {
+    "stima": -6.515752503155037,
+    "ic": [
+     -9.521277704219113,
+     -3.1648737701759333
+    ],
+    "p": 0.0010318331842280593,
+    "p_limite": false,
+    "z0": 0.026824139006667302,
+    "acc": 0.03140777562978284,
+    "B": 10000
+   },
+   "senza_peggiore": -7.451503176233139,
+   "senza_peggiore_semi": [
+    -2.599914531598213,
+    -6.103901583964255,
+    -13.650693413136949
+   ],
+   "mediana": -2.9322524898969586,
+   "mediana_semi": [
+    6.618726107963568,
+    -2.9585337632636155,
+    -12.456949814390828
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1186,
+     "quota_A": 0.1206336869446424,
+     "quota_B": 0.11704456521936171
+    },
+    {
+     "seme": 1,
+     "campione": 1554,
+     "quota_A": 0.1031904300226072,
+     "quota_B": 0.11948334821537764
+    },
+    {
+     "seme": 2,
+     "campione": 1554,
+     "quota_A": 0.2402979036562284,
+     "quota_B": 0.17809467722072048
+    }
+   ],
+   "p_holm": 0.008254665473824474,
+   "verso_giusto": true,
+   "regge_sul_test": true,
+   "regge": true
+  }
+ ],
+ "assenze": [
+  {
+   "sigla": "Z1",
+   "paragrafo": "sec:senzax",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32",
+   "B": "dati_fp32",
+   "canale": "c_s_n",
+   "descrizione": "senza x non paga sull'anodo, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    20.676714653999404,
+    4.45137308479604,
+    -1.8521497242186657
+   ],
+   "media": 7.758646004858925,
+   "concorde": false,
+   "p_t_semi": 0.3661367867756474,
+   "bootstrap": {
+    "stima": 7.758646004858905,
+    "ic": [
+     3.503600496096571,
+     12.445621130009783
+    ],
+    "p": 0.00027907067570094775,
+    "p_limite": false,
+    "z0": 0.012533469508069276,
+    "acc": 0.014215660490935467,
+    "B": 10000
+   },
+   "senza_peggiore": 8.35831422233521,
+   "senza_peggiore_semi": [
+    19.39304293636681,
+    7.720621888596835,
+    -2.0387221579580173
+   ],
+   "mediana": 0.5776375880370462,
+   "mediana_semi": [
+    2.8582511762144103,
+    3.20309255663751,
+    -4.328430968740782
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 143,
+     "quota_A": 0.11547492270740602,
+     "quota_B": 0.09635247267783978
+    },
+    {
+     "seme": 1,
+     "campione": 143,
+     "quota_A": 0.051697535023728466,
+     "quota_B": 0.10838476149775397
+    },
+    {
+     "seme": 2,
+     "campione": 480,
+     "quota_A": 0.054132671434201494,
+     "quota_B": 0.050526331781701773
+    }
+   ]
+  },
+  {
+   "sigla": "Z2",
+   "paragrafo": "sec:senzax",
+   "dataset": "sodium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32",
+   "B": "dati_fp32",
+   "canale": "c_s_p",
+   "descrizione": "senza x non paga sul catodo, sodio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -8.680541355466199,
+    -13.069151986224913,
+    -15.414310163883439
+   ],
+   "media": -12.388001168524852,
+   "concorde": true,
+   "p_t_semi": 0.027335927142985026,
+   "bootstrap": {
+    "stima": -12.38800116852488,
+    "ic": [
+     -24.91682996895573,
+     -3.811502879924764
+    ],
+    "p": 2.8434743448713107e-10,
+    "p_limite": false,
+    "z0": -0.13223300008838254,
+    "acc": -0.15615053857807518,
+    "B": 10000
+   },
+   "senza_peggiore": -4.959080553316942,
+   "senza_peggiore_semi": [
+    -2.684065748050235,
+    -2.2633437262843614,
+    -9.929832185616227
+   ],
+   "mediana": -10.005915449791543,
+   "mediana_semi": [
+    -10.343906041568962,
+    -10.238175869414833,
+    -9.435664438390834
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.1396735502023494,
+     "quota_B": 0.24243130692829862
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.16352782508941316,
+     "quota_B": 0.33826458630585465
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.1343395549778885,
+     "quota_B": 0.2365520718553072
+    }
+   ]
+  },
+  {
+   "sigla": "Z3",
+   "paragrafo": "sec:segno",
+   "dataset": "lithium_constant",
+   "n": 2455,
+   "epoche": 400,
+   "A": "h1_dcanale_fp32",
+   "B": "dati_fp32",
+   "canale": "c_e",
+   "descrizione": "uniforme non si separa dal rumore su c_e, litio",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -6.280055478491009,
+    -12.60021339701538,
+    4.432714098917723
+   ],
+   "media": -4.815851592196222,
+   "concorde": false,
+   "p_t_semi": 0.42073196173151073,
+   "bootstrap": {
+    "stima": -4.815851592196255,
+    "ic": [
+     -11.1624056711084,
+     3.281828815466425
+    ],
+    "p": 0.22893244775577948,
+    "p_limite": false,
+    "z0": 0.027827164763901593,
+    "acc": 0.03317251383480477,
+    "B": 10000
+   },
+   "senza_peggiore": -6.6984082334662345,
+   "senza_peggiore_semi": [
+    -8.50288771734855,
+    -11.219024973084956,
+    -0.37331200996519875
+   ],
+   "mediana": -14.247241039032701,
+   "mediana_semi": [
+    -21.89403613810783,
+    -16.433073748846418,
+    -4.4146132301438605
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 1554,
+     "quota_A": 0.08800415269376156,
+     "quota_B": 0.043153811496809365
+    },
+    {
+     "seme": 1,
+     "campione": 655,
+     "quota_A": 0.058326641015553224,
+     "quota_B": 0.08739843793205058
+    },
+    {
+     "seme": 2,
+     "campione": 1186,
+     "quota_A": 0.11639734722218682,
+     "quota_B": 0.029090488826158244
+    }
+   ]
+  },
+  {
+   "sigla": "Z4",
+   "paragrafo": "sec:ablazione",
+   "dataset": "sodium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w1.6_fp32",
+   "B": "residuo_w1.6_opscambiato_fp32",
+   "canale": "c_e",
+   "descrizione": "al sodio l'operatore vero non aggiunge niente su c_e (contro lo scambiato)",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -0.8643015052589686,
+    -1.3036567576326985,
+    4.280841228251542
+   ],
+   "media": 0.7042943217866249,
+   "concorde": false,
+   "p_t_semi": 0.7406211486953747,
+   "bootstrap": {
+    "stima": 0.7042943217866582,
+    "ic": [
+     -1.449580702664451,
+     2.3908527036395637
+    ],
+    "p": 0.47812489128170943,
+    "p_limite": false,
+    "z0": 0.015040336678635672,
+    "acc": 0.005302956176324163,
+    "B": 10000
+   },
+   "senza_peggiore": 0.40689554180619963,
+   "senza_peggiore_semi": [
+    -0.8213067223255544,
+    -1.4731491423497056,
+    3.515142490093859
+   ],
+   "mediana": -0.9277956108264799,
+   "mediana_semi": [
+    2.419243868927534,
+    -2.803197351320308,
+    -2.399433350086666
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 511,
+     "quota_A": 0.13103572894198864,
+     "quota_B": 0.13178897201952114
+    },
+    {
+     "seme": 1,
+     "campione": 200,
+     "quota_A": 0.20623355587751327,
+     "quota_B": 0.20350022813232788
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.25268089607696576,
+     "quota_B": 0.2415842075373043
+    }
+   ]
+  },
+  {
+   "sigla": "Z5",
+   "paragrafo": "sec:ablazione",
+   "dataset": "sodium_constant",
+   "n": 153,
+   "epoche": 6418,
+   "A": "residuo_w1.6_fp32",
+   "B": "residuo_w1.6_oplineare_fp32",
+   "canale": "c_e",
+   "descrizione": "al sodio l'operatore vero non aggiunge niente su c_e (contro il lineare)",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    0.7630056006914243,
+    1.7985351991123277,
+    1.7885120695489753
+   ],
+   "media": 1.4500176231175759,
+   "concorde": true,
+   "p_t_semi": 0.05135529986506876,
+   "bootstrap": {
+    "stima": 1.4500176231175756,
+    "ic": [
+     -2.7113251748216816,
+     4.475327615957867
+    ],
+    "p": 0.4888574150878373,
+    "p_limite": false,
+    "z0": -0.051659510595032654,
+    "acc": 0.027901770036355335,
+    "B": 10000
+   },
+   "senza_peggiore": 0.30912413550831336,
+   "senza_peggiore_semi": [
+    0.7235080695972451,
+    -3.4119229194279566,
+    3.6157872563556515
+   ],
+   "mediana": -2.289199620450514,
+   "mediana_semi": [
+    0.23887745746906663,
+    -9.543198768719686,
+    2.436722449899076
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 511,
+     "quota_A": 0.13103572894198864,
+     "quota_B": 0.13035408721910563
+    },
+    {
+     "seme": 1,
+     "campione": 200,
+     "quota_A": 0.20623355587751327,
+     "quota_B": 0.11828393611865763
+    },
+    {
+     "seme": 2,
+     "campione": 200,
+     "quota_A": 0.25268089607696576,
+     "quota_B": 0.27880658243064876
+    }
+   ]
+  }
+ ],
+ "peggiore": [
+  {
+   "sigla": "W1",
+   "dataset": "lithium_constant",
+   "confronto": "dati_fp32 e1600 contro e400",
+   "canale": "c_s_n",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -14.757095787298368,
+    -38.534620131982024,
+    -31.20244200742569
+   ],
+   "media": -28.164719308902026,
+   "concorde": true,
+   "p_t_semi": 0.07114125229071018,
+   "senza_peggiore": -50.226917812537,
+   "senza_peggiore_semi": [
+    -48.5050024576719,
+    -55.632235688816735,
+    -46.54351529112236
+   ],
+   "mediana": -57.15732511109159,
+   "mediana_semi": [
+    -59.37272069476425,
+    -62.99473701890206,
+    -49.104517619608444
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 2002,
+     "quota_A": 0.6592810068439204,
+     "quota_B": 0.06635293678168917
+    },
+    {
+     "seme": 1,
+     "campione": 2002,
+     "quota_A": 0.5024129084997334,
+     "quota_B": 0.04501806813572811
+    },
+    {
+     "seme": 2,
+     "campione": 2002,
+     "quota_A": 0.5514728677657486,
+     "quota_B": 0.25709381679649546
+    }
+   ]
+  },
+  {
+   "sigla": "W2",
+   "dataset": "lithium_constant",
+   "confronto": "dati_fp32 e1600 contro e400",
+   "canale": "c_s_p",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -30.506268433950545,
+    -53.028843655763325,
+    -40.45105147590695
+   ],
+   "media": -41.32872118854027,
+   "concorde": true,
+   "p_t_semi": 0.04088060744896002,
+   "senza_peggiore": -50.38285069595895,
+   "senza_peggiore_semi": [
+    -46.52039866018364,
+    -59.40657962840768,
+    -45.221573799285544
+   ],
+   "mediana": -55.8790441231119,
+   "mediana_semi": [
+    -54.286862238278076,
+    -63.53548898420345,
+    -49.814781146854195
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 2002,
+     "quota_A": 0.4810547444822706,
+     "quota_B": 0.12373293633795557
+    },
+    {
+     "seme": 1,
+     "campione": 2002,
+     "quota_A": 0.36256389717818827,
+     "quota_B": 0.14653076929696957
+    },
+    {
+     "seme": 2,
+     "campione": 2002,
+     "quota_A": 0.2919764455171366,
+     "quota_B": 0.1632864552426935
+    }
+   ]
+  },
+  {
+   "sigla": "W3",
+   "dataset": "sodium_constant",
+   "confronto": "dati_fp32 e1600 contro e400",
+   "canale": "c_s_n",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -55.44951048177037,
+    -53.76877203978956,
+    -53.75734707247156
+   ],
+   "media": -54.32520986467716,
+   "concorde": true,
+   "p_t_semi": 0.00024962067559757255,
+   "senza_peggiore": -53.40193260459722,
+   "senza_peggiore_semi": [
+    -53.36775755406082,
+    -51.29346565757656,
+    -55.5445746021543
+   ],
+   "mediana": -55.8457675253552,
+   "mediana_semi": [
+    -55.23958744721025,
+    -55.9874320842922,
+    -56.310283044563135
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 143,
+     "quota_A": 0.009928169220381606,
+     "quota_B": 0.09635247267783978
+    },
+    {
+     "seme": 1,
+     "campione": 143,
+     "quota_A": 0.010351245938523119,
+     "quota_B": 0.10838476149775397
+    },
+    {
+     "seme": 2,
+     "campione": 2615,
+     "quota_A": 0.0797893152303052,
+     "quota_B": 0.0043121358755412705
+    }
+   ]
+  },
+  {
+   "sigla": "W4",
+   "dataset": "sodium_constant",
+   "confronto": "dati_fp32 e1600 contro e400",
+   "canale": "c_s_p",
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "variazioni": [
+    -42.12620214199379,
+    -37.0943554371188,
+    -40.30282654733098
+   ],
+   "media": -39.84112804214785,
+   "concorde": true,
+   "p_t_semi": 0.0022787007862072116,
+   "senza_peggiore": -47.937310901599034,
+   "senza_peggiore_semi": [
+    -47.58866549909222,
+    -46.35359535136099,
+    -49.86967185434389
+   ],
+   "mediana": -50.142329351104955,
+   "mediana_semi": [
+    -48.74613948455552,
+    -50.042995543088864,
+    -51.63785302567045
+   ],
+   "peggiori": [
+    {
+     "seme": 0,
+     "campione": 721,
+     "quota_A": 0.3786897926664957,
+     "quota_B": 0.24243130692829862
+    },
+    {
+     "seme": 1,
+     "campione": 721,
+     "quota_A": 0.5187326649112898,
+     "quota_B": 0.33826458630585465
+    },
+    {
+     "seme": 2,
+     "campione": 721,
+     "quota_A": 0.46163975940836366,
+     "quota_B": 0.2365520718553072
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+% Generato da fig_efficienza.py --latex-h80 (tab:eff-larga); non modificare a mano.
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Sodio, costante} & \multicolumn{2}{c}{Litio, costante} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Canali nascosti & \num{32} & \num{80} & \num{32} & \num{80} \\
+\midrule
+GPU, lotto 1 (ms) & \num{3.10} & \num{7.20} & \num{3.10} & \num{7.20} \\
+GPU, lotto 32 (ms) & \num{1.33} & \num{3.13} & \num{1.33} & \num{3.13} \\
+GPU, lotto 308 (ms) & \num{1.16} & \num{12.1} & \num{1.16} & \num{12.1} \\
+CPU, lotto 1 (ms) & \num{49.3} & \num{376} & \num{49.3} & \num{376} \\
+$E_0$ su $c_e$ ($10^{-3}$) & \num{1.75} & \num{1.06} & \num{1.10} & \num{0.63} \\
+$E_0$ su $c_{s,n}$ ($10^{-3}$) & \num{1.94} & \num{0.81} & \num{0.63} & \num{0.32} \\
+$E_0$ su $c_{s,p}$ ($10^{-3}$) & \num{2.01} & \num{1.11} & \num{0.73} & \num{0.37} \\
+\midrule
+Solutore a pari accuratezza & 20/60 (dati) & 20/60 (dati) & 20/30 & 20/60 (dati) \\
+Accelerazione, GPU, lotto 1 & \num{77}$\times$ & \num{33}$\times$ & \num{12}$\times$ & \num{8.3}$\times$ \\
+Pareggio, GPU, lotto 1 & \num{8000} & \num{19800} & \num{33700} & \num{73300} \\
+\bottomrule
+\end{tabular}

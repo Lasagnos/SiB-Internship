@@ -1,0 +1,470 @@
+{
+ "soglia_coppie": 30,
+ "conteggi": {
+  "sodium c_s_n tutti": {
+   "coppie": 44,
+   "lunga_sale": 44,
+   "corta_scende": 44
+  },
+  "sodium c_s_n fascia": {
+   "coppie": 44,
+   "lunga_sale": 40,
+   "corta_scende": 44
+  },
+  "sodium c_s_n resto": {
+   "coppie": 44,
+   "lunga_sale": 44,
+   "corta_scende": 44
+  },
+  "sodium c_s_p tutti": {
+   "coppie": 44,
+   "lunga_sale": 44,
+   "corta_scende": 44
+  },
+  "sodium c_s_p fascia": {
+   "coppie": 44,
+   "lunga_sale": 33,
+   "corta_scende": 44
+  },
+  "sodium c_s_p resto": {
+   "coppie": 44,
+   "lunga_sale": 44,
+   "corta_scende": 44
+  },
+  "lithium c_s_n tutti": {
+   "coppie": 44,
+   "lunga_sale": 31,
+   "corta_scende": 44
+  },
+  "lithium c_s_n fascia": {
+   "coppie": 44,
+   "lunga_sale": 31,
+   "corta_scende": 44
+  },
+  "lithium c_s_n resto": {
+   "coppie": 44,
+   "lunga_sale": 14,
+   "corta_scende": 44
+  },
+  "lithium c_s_p tutti": {
+   "coppie": 44,
+   "lunga_sale": 11,
+   "corta_scende": 44
+  },
+  "lithium c_s_p fascia": {
+   "coppie": 44,
+   "lunga_sale": 5,
+   "corta_scende": 44
+  },
+  "lithium c_s_p resto": {
+   "coppie": 44,
+   "lunga_sale": 38,
+   "corta_scende": 44
+  }
+ },
+ "per_braccio": {
+  "sodium c_s_n tutti": {
+   "uniforme": {
+    "onda_lunga_media_pct": 103.09114025432467,
+    "campo_medio_pct": 40.19234424594798,
+    "sale": 11,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 168.55660955920925,
+    "campo_medio_pct": 60.819661562617675,
+    "sale": 11,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 74.91084473334652,
+    "campo_medio_pct": 30.12402380114139,
+    "sale": 11,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 81.2490700292893,
+    "campo_medio_pct": 32.729895867497014,
+    "sale": 11,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 43.69319801890026,
+    "campo_medio_pct": 18.2432546149064,
+    "sale": 10,
+    "coppie": 11
+   }
+  },
+  "sodium c_s_n fascia": {
+   "uniforme": {
+    "onda_lunga_media_pct": 124.40197378512536,
+    "campo_medio_pct": 45.466268402350494,
+    "sale": 9,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 200.91419372068736,
+    "campo_medio_pct": 68.91889158212577,
+    "sale": 11,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 71.61753031133813,
+    "campo_medio_pct": 27.693600532728187,
+    "sale": 10,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 78.81185253861179,
+    "campo_medio_pct": 31.42335142714249,
+    "sale": 10,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 41.862783550144314,
+    "campo_medio_pct": 17.35087970027601,
+    "sale": 8,
+    "coppie": 11
+   }
+  },
+  "sodium c_s_n resto": {
+   "uniforme": {
+    "onda_lunga_media_pct": 95.7534552101949,
+    "campo_medio_pct": 38.015507285216756,
+    "sale": 11,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 155.49353316332167,
+    "campo_medio_pct": 57.0982509287506,
+    "sale": 11,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 79.37095490551918,
+    "campo_medio_pct": 31.888542316909906,
+    "sale": 11,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 84.83938407053945,
+    "campo_medio_pct": 33.96832531463815,
+    "sale": 11,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 45.501171201201025,
+    "campo_medio_pct": 18.4883720187826,
+    "sale": 9,
+    "coppie": 11
+   }
+  },
+  "sodium c_s_p tutti": {
+   "uniforme": {
+    "onda_lunga_media_pct": 28.419281740002468,
+    "campo_medio_pct": 12.383315231535263,
+    "sale": 11,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 71.4767965591228,
+    "campo_medio_pct": 29.557470652669714,
+    "sale": 11,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 41.38364358936348,
+    "campo_medio_pct": 17.884962899384107,
+    "sale": 11,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 38.98961270832503,
+    "campo_medio_pct": 16.954829925992573,
+    "sale": 11,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 18.90105187388367,
+    "campo_medio_pct": 8.301811973694297,
+    "sale": 8,
+    "coppie": 11
+   }
+  },
+  "sodium c_s_p fascia": {
+   "uniforme": {
+    "onda_lunga_media_pct": 9.05063553851104,
+    "campo_medio_pct": 3.573094632933968,
+    "sale": 6,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 35.42145236484967,
+    "campo_medio_pct": 15.231933873895755,
+    "sale": 9,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 22.46656233049053,
+    "campo_medio_pct": 10.207061283642625,
+    "sale": 10,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 15.903787898455302,
+    "campo_medio_pct": 7.090776977359392,
+    "sale": 8,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 17.563627480511446,
+    "campo_medio_pct": 8.137211889138326,
+    "sale": 11,
+    "coppie": 11
+   }
+  },
+  "sodium c_s_p resto": {
+   "uniforme": {
+    "onda_lunga_media_pct": 38.112327251737796,
+    "campo_medio_pct": 16.186964316708572,
+    "sale": 11,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 89.62875388657267,
+    "campo_medio_pct": 36.06102342304025,
+    "sale": 11,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 51.06125898913631,
+    "campo_medio_pct": 21.534928925857084,
+    "sale": 11,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 50.660122996148935,
+    "campo_medio_pct": 21.553514575496838,
+    "sale": 11,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 19.87947117694692,
+    "campo_medio_pct": 8.23577505397223,
+    "sale": 6,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_n tutti": {
+   "uniforme": {
+    "onda_lunga_media_pct": 32.575759205736766,
+    "campo_medio_pct": 10.682947232697284,
+    "sale": 6,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 61.91261161208238,
+    "campo_medio_pct": 21.54358212963713,
+    "sale": 7,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 114.40262164058402,
+    "campo_medio_pct": 39.3177551307876,
+    "sale": 9,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 97.42737436123569,
+    "campo_medio_pct": 33.280882018755094,
+    "sale": 9,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 68.29190264875339,
+    "campo_medio_pct": 24.92193985111547,
+    "sale": 9,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_n fascia": {
+   "uniforme": {
+    "onda_lunga_media_pct": 81.34398573270688,
+    "campo_medio_pct": 24.489415258477358,
+    "sale": 6,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 130.74571119689375,
+    "campo_medio_pct": 37.32484327489913,
+    "sale": 7,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 231.62510306903496,
+    "campo_medio_pct": 64.45662048926538,
+    "sale": 9,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 202.78256870040443,
+    "campo_medio_pct": 55.811941064985405,
+    "sale": 9,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 137.66561168191518,
+    "campo_medio_pct": 41.493788852174426,
+    "sale": 9,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_n resto": {
+   "uniforme": {
+    "onda_lunga_media_pct": -12.281998828247408,
+    "campo_medio_pct": -7.236474026241452,
+    "sale": 1,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 8.092897379091122,
+    "campo_medio_pct": 2.6224504840280867,
+    "sale": 6,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": -5.975934306217193,
+    "campo_medio_pct": -5.235323890485854,
+    "sale": 4,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 0.44479148375571015,
+    "campo_medio_pct": -2.063403698609335,
+    "sale": 3,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 2.259093844032574,
+    "campo_medio_pct": 0.611589705267806,
+    "sale": 6,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_p tutti": {
+   "uniforme": {
+    "onda_lunga_media_pct": -7.636823047026511,
+    "campo_medio_pct": -4.999627843544214,
+    "sale": 3,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": -15.347637136447704,
+    "campo_medio_pct": -9.272114607585454,
+    "sale": 2,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": -7.270865330640534,
+    "campo_medio_pct": -4.279427465126996,
+    "sale": 4,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": -14.673122301087293,
+    "campo_medio_pct": -8.135121258838671,
+    "sale": 2,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": -6.4120474638869345,
+    "campo_medio_pct": -4.639785963747933,
+    "sale": 3,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_p fascia": {
+   "uniforme": {
+    "onda_lunga_media_pct": -16.83338185485304,
+    "campo_medio_pct": -10.28513955704047,
+    "sale": 2,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": -28.072723933149206,
+    "campo_medio_pct": -16.49526556640337,
+    "sale": 2,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": -22.057395575421772,
+    "campo_medio_pct": -12.319981811656385,
+    "sale": 1,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": -27.70230397261763,
+    "campo_medio_pct": -15.447465466838414,
+    "sale": 0,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": -11.67513843466006,
+    "campo_medio_pct": -7.924691470945391,
+    "sale": 3,
+    "coppie": 11
+   }
+  },
+  "lithium c_s_p resto": {
+   "uniforme": {
+    "onda_lunga_media_pct": 49.615276717815334,
+    "campo_medio_pct": 19.61234730345484,
+    "sale": 8,
+    "coppie": 11
+   },
+   "vettore unico": {
+    "onda_lunga_media_pct": 48.60100187088033,
+    "campo_medio_pct": 19.69026382336228,
+    "sale": 9,
+    "coppie": 11
+   },
+   "per direzione": {
+    "onda_lunga_media_pct": 68.77599365649208,
+    "campo_medio_pct": 28.418772583548062,
+    "sale": 11,
+    "coppie": 11
+   },
+   "globale": {
+    "onda_lunga_media_pct": 51.56338125415577,
+    "campo_medio_pct": 21.72082502996855,
+    "sale": 10,
+    "coppie": 11
+   },
+   "senza x": {
+    "onda_lunga_media_pct": 26.690917206976483,
+    "campo_medio_pct": 11.396434791716601,
+    "sale": 8,
+    "coppie": 11
+   }
+  }
+ },
+ "previsioni": {
+  "F1": {
+   "testo": "fuori dalla fascia la parte a onda lunga sul catodo del litio SALE",
+   "regge": true
+  },
+  "F2": {
+   "testo": "nella fascia la parte a onda lunga sul catodo del litio SCENDE",
+   "regge": true
+  },
+  "F3": {
+   "testo": "fuori dalla fascia la parte a onda lunga sull'anodo del sodio SALE",
+   "regge": true
+  },
+  "F4": {
+   "testo": "l'increspatura scende in almeno 42 coppie su 44 sull'anodo del sodio e sul catodo del litio, in entrambe le zone",
+   "regge": true
+  }
+ },
+ "lettura": "sul campione tipico la supervisione peggiora la parte a onda lunga in entrambe le chimiche: la differenza fra chimiche nell'errore aggregato e' della fascia"
+}

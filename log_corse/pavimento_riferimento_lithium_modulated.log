@@ -1,0 +1,79 @@
+pavimento_dati.py sha256 1513216d13f7
+
+===== lithium_modulated: 308 campioni di test, capacita' 5.077 Ah
+    dati: 25/308 campioni, 5 s
+    dati: 50/308 campioni, 9 s
+    dati: 75/308 campioni, 15 s
+    dati: 100/308 campioni, 22 s
+    dati: 125/308 campioni, 29 s
+    dati: 150/308 campioni, 35 s
+    dati: 175/308 campioni, 41 s
+    dati: 200/308 campioni, 48 s
+    dati: 225/308 campioni, 53 s
+    dati: 250/308 campioni, 60 s
+    dati: 275/308 campioni, 67 s
+    dati: 300/308 campioni, 74 s
+    dati: 308/308 campioni, 76 s
+  dati          x20 r60 dei dati      76 s,   0.25 s per campione
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3
+  durata della scarica contro il dataset, relativa: mediana 6.6e-08, 95-esimo percentile 1.5e-04, massimo 1.1e-03 (campione 3077); oltre 1e-03: 3077 (1.1e-03)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 2e-07/4e-03  c_e.max 5e-07/4e-03  c_s_n.min 1e-07/2e-04  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 7e-08/8e-04
+   il peggiore: c_e.max del campione 2646, 4.4e-03 dell'escursione
+    dati_stretta: 25/308 campioni, 13 s
+    dati_stretta: 50/308 campioni, 25 s
+    dati_stretta: 75/308 campioni, 36 s
+    dati_stretta: 100/308 campioni, 47 s
+    dati_stretta: 125/308 campioni, 60 s
+    dati_stretta: 150/308 campioni, 71 s
+    dati_stretta: 175/308 campioni, 84 s
+    dati_stretta: 200/308 campioni, 95 s
+    dati_stretta: 225/308 campioni, 105 s
+    dati_stretta: 250/308 campioni, 118 s
+    dati_stretta: 275/308 campioni, 131 s
+    dati_stretta: 300/308 campioni, 143 s
+    dati_stretta: 308/308 campioni, 147 s
+  dati_stretta  x20 r60 stretta      147 s,   0.48 s per campione
+    x80: 25/308 campioni, 44 s
+    x80: 50/308 campioni, 87 s
+    x80: 75/308 campioni, 127 s
+    x80: 100/308 campioni, 167 s
+    x80: 125/308 campioni, 209 s
+    x80: 150/308 campioni, 245 s
+    x80: 175/308 campioni, 292 s
+    x80: 200/308 campioni, 331 s
+    x80: 225/308 campioni, 370 s
+    x80: 250/308 campioni, 428 s
+    x80: 275/308 campioni, 494 s
+    x80: 300/308 campioni, 558 s
+    x80: 308/308 campioni, 579 s
+  x80           x80 r60 stretta      579 s,   1.88 s per campione
+    r240: 25/308 campioni, 57 s
+    r240: 50/308 campioni, 114 s
+    r240: 75/308 campioni, 165 s
+    r240: 100/308 campioni, 218 s
+    r240: 125/308 campioni, 280 s
+    r240: 150/308 campioni, 326 s
+    r240: 175/308 campioni, 388 s
+    r240: 200/308 campioni, 439 s
+    r240: 225/308 campioni, 489 s
+    r240: 250/308 campioni, 551 s
+    r240: 275/308 campioni, 614 s
+    r240: 300/308 campioni, 671 s
+    r240: 308/308 campioni, 690 s
+  r240          x20 r240 stretta      690 s,   2.24 s per campione
+    fine: 25/308 campioni, 268 s
+    fine: 50/308 campioni, 559 s
+    fine: 75/308 campioni, 830 s
+    fine: 100/308 campioni, 1101 s
+    fine: 125/308 campioni, 1384 s
+    fine: 150/308 campioni, 1571 s
+    fine: 175/308 campioni, 1806 s
+    fine: 200/308 campioni, 2009 s
+    fine: 225/308 campioni, 2203 s
+    fine: 250/308 campioni, 2450 s
+    fine: 275/308 campioni, 2703 s
+    fine: 300/308 campioni, 2932 s
+    fine: 308/308 campioni, 3005 s
+  fine          x80 r240 stretta     3005 s,   9.76 s per campione
+  -> risultati\pavimento_dati\riferimento_lithium_modulated.npz (113.9 MB, sha256 2e3b2df16387)

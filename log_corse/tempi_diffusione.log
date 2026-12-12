@@ -1,0 +1,35 @@
+=== 2026-12-05 19:19:46 sul portatile, ambiente da requisiti_generazione.txt (venv), tempi_diffusione.py sha256 25e3d48f
+PyBaMM 26.4.3; VAR_PTS {'x_n': 20, 'x_s': 20, 'x_p': 20, 'r_n': 60, 'r_p': 60}; T_REF 298.15 K
+
+===== lithium (Chen2020)
+  spessori [85.2, 12.0, 75.6] um, L = 172.8 um
+  elettrolita: D_e = 1.769e-10 m2/s, L^2/D_e = 2.8 min
+  tortuosita' eps^(1-b): Negative 2.000, Separator 1.459, Positive 1.728
+  anodo: R = 5.86 um, D_s = 3.30e-14 m2/s costante, R^2/D_s = 17.3 min = 0.29 h
+  catodo: R = 5.22 um, D_s = 4.00e-15 m2/s costante, R^2/D_s = 113.5 min = 1.89 h
+  incognite: 2462 differenziali + 100 algebriche = 2562; nelle particelle 2400, il 93.7%
+    d     1  Discharge capacity [A.h]
+    d     1  Throughput capacity [A.h]
+    d  1200  Negative particle concentration [mol.m-3]
+    d  1200  Positive particle concentration [mol.m-3]
+    d    60  Porosity times concentration [mol.m-3]
+    a    20  Negative electrode potential [V]
+    a    20  Positive electrode potential [V]
+    a    60  Electrolyte potential [V]
+
+===== sodium (Chayambuka2022)
+  spessori [64.0, 25.0, 68.0] um, L = 157.0 um
+  elettrolita: D_e = 2.506e-11 m2/s, L^2/D_e = 16.4 min
+  tortuosita' eps^(1-b): Negative 1.400, Separator 1.348, Positive 2.085
+  anodo: R = 3.48 um, D_s da 3.04e-16 a 2.01e-15 m2/s (stechiometria da 0.02 a 0.98); R^2/D_s da 100.4 min a 663.6 min (1.67-11.06 h)
+  catodo: R = 0.59 um, D_s da 1.95e-17 a 2.51e-15 m2/s (nodi della tabella corretta, stechiometria da 0.0086 a 0.9920); R^2/D_s da 2.3 min a 297.5 min (0.04-4.96 h)
+  incognite: 2462 differenziali + 100 algebriche = 2562; nelle particelle 2400, il 93.7%
+    d     1  Discharge capacity [A.h]
+    d     1  Throughput capacity [A.h]
+    d  1200  Negative particle concentration [mol.m-3]
+    d  1200  Positive particle concentration [mol.m-3]
+    d    60  Porosity times concentration [mol.m-3]
+    a    20  Negative electrode potential [V]
+    a    20  Positive electrode potential [V]
+    a    60  Electrolyte potential [V]
+

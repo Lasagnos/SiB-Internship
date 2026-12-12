@@ -1,0 +1,30 @@
+
+===== lithium_constant: 21 campioni di test con alpha_p < 0.25 su 308
+  c_e   quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.26, 0.21, 0.31; errore relativo per campione: i tre piu' alti 5.6, 5.5, 4.7 volte la mediana, mediana della fascia 1.9 volte; Spearman con alpha_p -0.12
+  c_s_n quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.73, 0.70, 0.85; errore relativo per campione: i tre piu' alti 36.9, 14.4, 10.0 volte la mediana, mediana della fascia 2.0 volte; Spearman con alpha_p -0.21
+  c_s_p quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.83, 0.79, 0.89; errore relativo per campione: i tre piu' alti 36.3, 25.5, 11.7 volte la mediana, mediana della fascia 2.1 volte; Spearman con alpha_p -0.52
+  variazione rispetto ai soli dati, nella fascia | fuori: E0 aggregato e mediana per campione, per seme
+   uniforme      c_s_n fascia E0  +34.8   -2.3  -25.2  med  -23.7  -28.7  +32.8 | resto E0   -5.6   -5.8  -10.2  med  -27.4  -31.7  -16.5
+   uniforme      c_s_p fascia E0   -8.9  -18.0  -20.0  med  +61.5  +95.6 +143.3 | resto E0   -1.4   +3.3  +58.6  med   -0.6   +2.0  +32.7
+   per direzione c_s_n fascia E0  +63.0  +54.4  -34.9  med  -26.2  -32.0  +32.7 | resto E0  -16.2  -14.6  +41.2  med  -11.6   -8.4  +15.2
+   per direzione c_s_p fascia E0  -24.4  -12.5  -30.1  med  +39.0  +19.1  +31.0 | resto E0  +26.9   +5.5  +29.1  med  +27.6  +16.3  +32.2
+   globale       c_s_n fascia E0  +17.7  +51.2  -33.7  med  -29.6  -30.9  +29.8 | resto E0   -2.7  -13.6  +46.4  med   -9.7   -7.4  +19.1
+   globale       c_s_p fascia E0  -24.8  -14.2  -28.5  med  +25.6  -16.8  +29.2 | resto E0  +20.0   -1.7  +21.1  med  +12.3   +9.6  +19.8
+   senza x       c_s_n fascia E0  +55.2  +21.7  -33.1  med  -20.6  -15.4   +8.9 | resto E0   -6.5   +1.9  +16.1  med   -7.0   -0.6   +8.3
+   senza x       c_s_p fascia E0   -9.7   -4.5  -38.8  med  +54.4  +10.6  +61.5 | resto E0  +27.4   -6.1   +9.1  med  +14.3   -8.0  +10.7
+
+===== sodium_constant: 21 campioni di test con alpha_p < 0.25 su 308
+  c_e   quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.24, 0.30, 0.23; errore relativo per campione: i tre piu' alti 7.8, 6.4, 4.6 volte la mediana, mediana della fascia 1.7 volte; Spearman con alpha_p -0.21
+  c_s_n quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.35, 0.37, 0.31; errore relativo per campione: i tre piu' alti 10.3, 9.9, 9.2 volte la mediana, mediana della fascia 3.3 volte; Spearman con alpha_p -0.56
+  c_s_p quota dell'errore quadratico nella fascia, braccio sui soli dati: 0.34, 0.33, 0.32; errore relativo per campione: i tre piu' alti 11.5, 8.7, 7.3 volte la mediana, mediana della fascia 2.5 volte; Spearman con alpha_p -0.60
+  variazione rispetto ai soli dati, nella fascia | fuori: E0 aggregato e mediana per campione, per seme
+   uniforme      c_s_n fascia E0   +0.5   -3.4  +83.4  med   +0.6   +0.9   +9.9 | resto E0  +30.7  +12.8  +44.8  med  +14.3   -1.6   +9.7
+   uniforme      c_s_p fascia E0   -3.2  +20.2  -12.9  med   -6.0   +2.6   -2.7 | resto E0   +9.8   +1.4  +15.2  med   -9.5   -6.7   +8.1
+   per direzione c_s_n fascia E0   +3.0   +3.3   +6.2  med   +4.2   -0.2  +21.6 | resto E0  +20.3  +16.5   +5.5  med  +11.1   +3.0   +4.1
+   per direzione c_s_p fascia E0   -1.4   +4.4   +4.7  med   -0.3  -18.1  +15.2 | resto E0   +3.6  +11.7  +11.4  med   -0.0   +9.3   +9.3
+   globale       c_s_n fascia E0  +14.9   -5.1  +27.8  med  -14.3   +3.4  +41.6 | resto E0  +22.8  +14.5  +16.6  med  +14.2   +8.3   +9.5
+   globale       c_s_p fascia E0   -7.5   -1.1   +4.9  med  -15.9  -12.6  +26.4 | resto E0   +5.0  +11.7  +19.8  med   -8.8   -2.2   +3.2
+   senza x       c_s_n fascia E0   -4.4   -7.3   +9.2  med   -4.1  -18.4  +21.8 | resto E0  +11.1   +2.1   +0.5  med   +2.1   +3.1   -3.1
+   senza x       c_s_p fascia E0   +3.5   +2.8   +6.2  med   -6.3  -17.8   -2.4 | resto E0   -4.5   -1.1   -6.7  med  -16.2   -3.0  -12.8
+
+scritto risultati/fascia_alpha_p.json

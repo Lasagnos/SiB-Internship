@@ -1,0 +1,110 @@
+# .gitignore del tirocinio
+#
+# IL CRITERIO: si esclude per ESTENSIONE, non per cartella.
+#
+# Il .gitignore precedente diceva /OLD, /Figures, /figure: tre regole legate a tre nomi di
+# cartella. Due di quelle cartelle stasera non esistono piu' e la terza ha cambiato
+# contenuto, quindi nessuna delle tre proteggeva piu' niente - mentre 2 GB di dataset e
+# 2.6 GB di checkpoint non erano coperti da nessuna regola, perche' stavano in cartelle che
+# il file non nominava. Una regola su '*.pth' invece vale anche nelle cartelle che non
+# esistono ancora, corse/fase3 compresa. E' la stessa lezione del riordino: quel che si
+# riconosce dalla cosa sopravvive, quel che si riconosce dal percorso no.
+#
+# COSA SI VERSIONA, e perche':
+#   il codice            e' il progetto, 0.5 MB
+#   i .log               sono la PROVA di un risultato: un numero senza il suo log non si
+#                        difende
+#   i _storia.json       la curva di addestramento epoca per epoca, cioe' il dato grezzo
+#                        delle figure. Pesano (19 MB in tutto, le corse a 6385 epoche
+#                        dominano) ma sono testo e sono irriproducibili senza rifare la corsa
+#   split_prima.npz      era l'eccezione: il riferimento degli split di ottobre. Dal 10
+#                        dicembre 2026 sta in archivio/ con verifica_split.py (ARCHIVIO.md)
+#   i .pdf di figure/    sono le figure dei risultati, vettoriali, 0.6 MB in tutto
+#
+# COSA NO:
+#   i .pth               2.6 GB, e si rifanno con lo stesso comando e lo stesso seme. Il log
+#                        e' la prova, i pesi no
+#   i .npz               2 GB di dataset, rigenerabili da Dataset_Generator.py
+#   archivio/            3.4 GB di materiale superato, tenuto sul disco e non nella storia
+#   i .png di figure/    5.5 MB di anteprime da schermo, rigenerate a ogni passata di
+#                        figure.py: in venti rigenerazioni sono 110 MB di storia per immagini
+#                        che nessuno rileggera'. I .pdf restano
+
+# ------------------------------------------------------------------ binari pesanti
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+
+# tracce di TensorBoard: binarie, di corse a un canale, e rigenerabili
+events.out.tfevents.*
+
+# ------------------------------------------------------------------ cartelle di lavoro
+# tutto il materiale superato: sta sul disco, non nella storia del repo.
+#
+# 'archivio/*' e non '/archivio/': con la seconda forma git non entra nemmeno nella
+# cartella, quindi nessuna riammissione al suo interno puo' funzionare. ARCHIVIO.md invece
+# va versionato - e' il documento che spiega 3.4 GB che nel repo NON ci sono, cioe' l'unica
+# traccia di cosa sia stato messo da parte e perche'.
+archivio/*
+!archivio/ARCHIVIO.md
+# la generazione dei dati precedente (gia' OLD/, dentro archivio/ dal 10 dicembre 2026) e'
+# l'eccezione: i suoi log e risultati restano versionati, perche' alcune misure attuali si
+# confrontano con quelle fatte su quei dati. Checkpoint, dataset e storie per epoca no, con le regole di sopra e di sotto.
+!archivio/generazione-precedente/
+
+# le anteprime, non le figure. L'ordine conta: prima si esclude, poi si riammette
+figure/*.png
+!figure/*.pdf
+
+# ------------------------------------------------------------------ Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------------ editor e sistema
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------------ LaTeX
+# i prodotti della compilazione: si versiona il sorgente, mai i .aux e i .synctex.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# archivi di trasferimento e storie per epoca
+*.tar
+corse/**/*_storia.json
+
+# ------------------------------------------------------------------ riordino del 18 novembre 2026
+# archivio/generazione-precedente/ (prima OLD/) e' la generazione dei dati precedente al
+# 1° novembre. I suoi log e i suoi risultati erano versionati sotto corse/ e risultati/, e si
+# versionano dove sono finiti: un log e' la prova di un risultato, anche di uno superato. Le storie per epoca no, con la stessa regola di corse/.
+archivio/generazione-precedente/**/*_storia.json
+# le sentinelle delle code e la cartella di lavoro della rivalutazione: stato di icarus, non
+# risultati. I pezzi per campione (risultati/*_per_campione/) sono .npz, gia' esclusi sopra:
+# si rifanno rivalutando i checkpoint, che a loro volta non sono versionati.
+coda/
+risultati/rivalutazione/

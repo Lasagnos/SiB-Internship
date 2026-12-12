@@ -1,0 +1,2 @@
+pavimento_dati.py sha256 ff93e1e21394
+dati/dataset_sodium_constant_normalized.npz: canali ['Y' 'Y_s_n' 'Y_s_p'], attesi ('c_e', 'c_s_n', 'c_s_p')

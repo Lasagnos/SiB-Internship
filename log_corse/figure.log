@@ -1,0 +1,240 @@
+=== 2026-12-05 19:15:11 sul portatile; python 3.10.12, matplotlib 3.10.9, numpy 2.2.6
+
+----- python3 fig_famiglia.py  (sha256 d68898cb)
+test        32 canali: 32 confermate su 39
+test        80 canali: 16 confermate su 39
+validazione 32 canali: 26 confermate su 39
+validazione 80 canali: 24 confermate su 39
+
+sigla   test 32            test 80            valid. 32          valid. 80
+E1     -28.0 C[-30.3,-25.7]  -32.7 C[-36.2,-29.4]  -35.0 C[-38.2,-31.9]  -26.5 C[-35.6,-18.3]
+E2     -26.2 C[-28.6,-23.8]  -31.3 C[-34.1,-28.6]  -34.6 C[-38.2,-31.2]  -25.9 C[-35.3,-17.5]
+E3     -26.8 C[-30.1,-23.6]  -30.9 C[-33.4,-28.6]  -34.7 C[-38.2,-31.4]  -28.0 C[-32.8,-23.3]
+E4     -27.5 C[-30.0,-25.1]  -28.9 C[-32.5,-25.4]  -35.5 C[-39.3,-31.9]  -25.3 C[-30.4,-20.5]
+E5     -10.8 C[-14.7, -7.0]  -15.1 C[-19.2,-11.1]  -16.1 C[-20.5,-11.9]  -14.7 C[-21.5, -8.3]
+E6     -19.0 C[-21.7,-16.3]  -27.8 C[-31.0,-24.7]  -13.2 C[-17.4, -9.3]  -26.1 C[-29.4,-22.9]
+E7     -18.3 C[-21.3,-15.4]  -27.0 C[-30.1,-24.1]  -12.8 C[-16.8, -9.0]  -27.0 C[-30.0,-24.2]
+E8     -18.3 C[-21.5,-15.2]  -30.0 C[-33.2,-26.8]  -13.2 C[-17.2, -9.3]  -27.0 C[-30.1,-24.0]
+E9     -17.3 C[-21.3,-13.5]  -24.2 C[-27.3,-21.1]  -13.1 C[-18.3, -8.2]  -23.1 C[-25.5,-20.7]
+U1     -17.0 C[-21.3,-12.9]  -19.0 C[-21.9,-16.1]  -21.8 C[-26.4,-17.5]  -13.4 C[-20.7, -6.5]
+U2     -19.0 C[-22.9,-15.4]  -20.6 C[-24.4,-17.0]  -22.4 C[-26.3,-18.6]  -14.0 C[-21.1, -7.2]
+U3     -11.7 C[-15.6, -8.0]   -6.5  [-10.5, -2.6]   -7.6  [-13.9, -1.7]  -12.2 C[-16.4, -8.2]
+U4     -12.3 C[-16.2, -8.6]   -7.5 C[-11.2, -3.9]   -8.1  [-14.6, -2.1]  -11.1 C[-15.6, -6.6]
+U5     -18.6 C[-22.0,-15.2]  -16.0 C[-21.7,-10.6]  -23.1 C[-26.8,-19.5]  -12.0 C[-18.0, -6.2]
+U6     -10.7 C[-14.7, -6.8]   -2.7  [ -8.1, +2.4]   -8.1  [-14.3, -2.4]   -7.5 C[-10.5, -4.5]
+K1      -2.4 C[ -3.2, -1.6]   -2.1  [ -4.4, +0.2]   -0.6 C[ -2.1, +0.9]   -0.6  [ -3.5, +2.3]
+K2      -0.7 C[ -1.7, +0.3]   -1.0  [ -3.7, +1.7]   -0.5 C[ -1.6, +0.4]   +1.3 C[ -0.5, +3.2]
+P1     +40.2 C[+24.0,+54.7]  +24.2  [ +7.9,+39.1]  +34.1 C[+21.1,+45.8]  +27.0 C[+11.3,+41.2]
+P2     +60.8 C[+40.9,+78.4]  +29.0  [+17.0,+40.2]  +53.4 C[+37.3,+67.8]  +50.0 C[+35.6,+63.4]
+P3     +30.1 C[+15.7,+43.0]  +16.6  [ +4.8,+27.6]  +31.7 C[+20.5,+41.9]  +30.7 C[+18.2,+42.3]
+P4     +32.7 C[+19.3,+44.8]  +18.8  [ +4.4,+31.9]  +34.1 C[+23.5,+44.0]  +33.9 C[+21.8,+45.2]
+P5     +12.4 C[ +5.6,+18.8]   +7.5  [ -4.1,+18.1]   +6.3  [ -0.2,+12.4]   +7.1  [ -4.4,+17.6]
+P6     +29.6 C[+19.5,+38.9]  +19.6 C[ +8.2,+30.1]  +21.3  [+12.4,+29.5]  +13.7  [ +4.9,+22.0]
+P7     +17.9 C[+10.2,+25.1]  +12.2  [ +1.5,+22.2]   +7.6  [ +0.9,+13.8]   +8.9  [ +0.3,+17.0]
+P8     +17.0 C[ +9.8,+23.7]   +9.0  [ -1.8,+19.0]   +5.6  [ -1.0,+11.7]   +6.1  [ -2.5,+14.2]
+N1     +18.2  [ +5.4,+29.7]   +8.9  [ -0.9,+18.2]  +18.9  [ +6.6,+30.1]  +16.3  [ +5.6,+26.1]
+N2      +8.3  [ +0.8,+15.3]   -3.7  [-11.5, +3.5]   -1.7  [ -9.2, +5.3]   -3.5  [ -9.6, +2.3]
+X1     -15.1 C[-21.8, -8.9]  -10.4  [-22.4, +0.5]  -10.9  [-17.9, -4.4]   -6.3  [-19.8, +5.7]
+X2      -3.6  [ -6.6, -0.7]   -9.0  [-19.6, +0.7]   -7.3  [-13.8, -1.2]   -8.7  [-16.8, -1.2]
+Q1     +26.6 C[+19.9,+33.0]  +27.7 C[+23.5,+31.8]  +38.6 C[+31.9,+44.9]  +32.1 C[+23.7,+40.2]
+Q2     +17.3 C[ +7.5,+26.4]   +9.6  [ +0.5,+18.2]  +17.7 C[+10.3,+24.6]  +14.5 C[ +7.9,+20.7]
+Q3     +12.4  [ +4.8,+19.6]   +3.8  [ -3.8,+10.9]  +11.9 C[ +6.7,+16.9]   +0.7  [ -6.2, +7.3]
+Q4     +12.7  [ +5.3,+19.7]   +4.2  [ -2.7,+10.8]  +13.6 C[ +8.0,+18.9]   +2.9  [ -3.4, +9.0]
+Q5     +34.1 C[+24.7,+42.8]  +11.5  [ +0.3,+21.9]  +35.2 C[+24.9,+44.9]  +16.5 C[+12.5,+20.4]
+Q6     +24.2 C[+15.6,+32.3]   -0.1  [ -8.0, +7.5]  +37.6 C[+23.1,+50.6]  +10.4  [ -0.1,+20.3]
+Q7     +26.0 C[+18.5,+33.0]   +6.3  [ -0.4,+12.7]  +36.5 C[+24.1,+48.0]  +14.7  [ +4.6,+24.2]
+Q8     +26.0 C[+17.7,+33.7]   +4.5  [ -1.4,+10.1]  +35.9 C[+23.6,+47.2]  +11.4  [ +2.4,+19.8]
+N3      -0.2  [ -5.7, +5.0]   +0.6  [ -6.7, +7.4]   -0.5  [ -5.2, +4.0]   -3.5 C[ -7.5, +0.3]
+N4     +12.7  [ +2.4,+22.1]   -4.0 C[-11.5, +3.2]  +19.5  [ +8.8,+29.3]   +4.6  [ -1.7,+10.7]
+scritte figure/famiglia.pdf e figure/famiglia.png
+
+----- python3 fig_larghezza.py  (sha256 40ac8421)
+
+Sodio: E0 e mediana per campione rispetto a 32 canali
+  c_e   E0 24: +28.1% 32:  +0.0% 45: -21.4% 55: -29.1% 64: -34.1% 80: -39.2%
+        med 24: +29.7% 32:  +0.0% 45: -20.0% 55: -27.4% 64: -33.3% 80: -39.7%
+  c_s_n E0 24: +28.2% 32:  +0.0% 45: -19.6% 55: -23.7% 64: -34.7% 80: -33.7%
+        med 24: +28.2% 32:  +0.0% 45: -23.8% 55: -33.2% 64: -41.2% 80: -47.0%
+  c_s_p E0 24: +18.7% 32:  +0.0% 45: -18.3% 55: -24.8% 64: -32.4% 80: -34.8%
+        med 24: +21.3% 32:  +0.0% 45: -17.0% 55: -27.3% 64: -33.1% 80: -40.7%
+
+Litio: E0 e mediana per campione rispetto a 32 canali
+  c_e   E0 24: +26.7% 32:  +0.0% 45: -15.7% 55: -20.9% 64: -25.1% 80: -31.6%
+        med 24: +33.6% 32:  +0.0% 45: -21.8% 55: -29.6% 64: -37.1% 80: -44.2%
+  c_s_n E0 24: +10.0% 32:  +0.0% 45:  +9.5% 55: +44.7% 64: +50.4% 80: +63.6%
+        med 24: +32.6% 32:  +0.0% 45: -27.6% 55: -36.3% 64: -43.3% 80: -47.9%
+  c_s_p E0 24:  +9.1% 32:  +0.0% 45:  +9.1% 55: +15.4% 64: +18.5% 80: +41.2%
+        med 24: +41.1% 32:  +0.0% 45: -28.4% 55: -39.2% 64: -46.7% 80: -52.2%
+
+scritte figure/larghezza.pdf e figure/larghezza.png
+
+----- python3 fig_fascia.py  (sha256 f7c3929d)
+
+Litio: 21 campioni di test su 308 con alpha_p < 0.25
+  anodo  quota della fascia: 74.8% sui semi insieme; per seme da 39.9% a 85.3%; i tre campioni piu' pesanti: alpha_p 0.201 (37.4%), alpha_p 0.215 (18.6%), alpha_p 0.211 (11.4%)
+  catodo quota della fascia: 82.5% sui semi insieme; per seme da 75.6% a 89.5%; i tre campioni piu' pesanti: alpha_p 0.211 (41.7%), alpha_p 0.215 (26.5%), alpha_p 0.201 (6.9%)
+
+Sodio: 21 campioni di test su 308 con alpha_p < 0.25
+  anodo  quota della fascia: 35.0% sui semi insieme; per seme da 28.4% a 45.7%; i tre campioni piu' pesanti: alpha_p 0.201 (10.5%), alpha_p 0.215 (5.9%), alpha_p 0.338 (5.3%)
+  catodo quota della fascia: 33.2% sui semi insieme; per seme da 30.5% a 35.0%; i tre campioni piu' pesanti: alpha_p 0.215 (13.4%), alpha_p 0.201 (4.8%), alpha_p 0.211 (4.6%)
+
+scritte figure/fascia.pdf e figure/fascia.png
+
+----- python3 fig_increspatura.py  (sha256 874529a0)
+soglia in indice DCT: 10.32; componenti sopra: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+braccio              rapporto  bordi   sotto la soglia  sopra la soglia  (rispetto ai dati)
+solo dati              3.00    0.59   x   1.00         x  1.000
+H1, uniforme           0.98    0.31   x   1.67         x  0.005
+    seme 0: componente 0 x1.73, componenti 1-19 x0.07
+    seme 1: componente 0 x1.31, componenti 1-19 x0.08
+    seme 2: componente 0 x2.92, componenti 1-19 x0.08
+H1, globale            1.02    0.43   x   1.34         x  0.014
+    seme 0: componente 0 x1.65, componenti 1-19 x0.38
+    seme 1: componente 0 x1.28, componenti 1-19 x0.39
+    seme 2: componente 0 x1.64, componenti 1-19 x0.38
+H1, per direzione      1.16    0.58   x   1.23         x  0.061
+    seme 0: componente 0 x1.38, componenti 1-19 x0.94
+    seme 1: componente 0 x1.31, componenti 1-19 x0.89
+    seme 2: componente 0 x1.16, componenti 1-19 x0.87
+H1, vettore unico      0.98    0.33   x   1.83         x  0.006
+    seme 0: componente 0 x2.48, componenti 1-19 x0.14
+    seme 1: componente 0 x2.13, componenti 1-19 x0.13
+    seme 2: componente 0 x1.74, componenti 1-19 x0.14
+
+la componente 0 contro le altre, seme per seme (variante su soli dati dello stesso seme)
+  c_s_n: la componente 0 porta il 84.9% dell'energia dei soli dati (media sui semi); su 15 coppie sale in 15 (x1.16-x2.92), le altre insieme scendono in 15 (x0.07-x0.94)
+  c_s_p: la componente 0 porta il 59.0% dell'energia dei soli dati (media sui semi); su 15 coppie sale in 15 (x1.45-x2.07), le altre insieme scendono in 15 (x0.29-x0.66)
+scritte figure/increspatura.pdf e figure/increspatura.png
+
+----- sha256 dei PDF scritti
+858d2dd0107ae45dca03c9e8115f00c39bee85151d09e71727612ad8cf66e6c0  figure/famiglia.pdf
+fdbaa68874460629ffb50ba86c01760dc4ca71ede9e4650899779252d0c16d4c  figure/larghezza.pdf
+29ba697a41c338cea8e3a507f71341cf0ca0f26fdb3b78f7d2697a26792dd3a1  figure/fascia.pdf
+49b3691059c41a522573e67fb3d5b334855fe2399b62135360a80d633d41b021  figure/increspatura.pdf
+
+
+
+=== 2026-12-06 13:09:29 (ora UTC della macchina) sul portatile; matplotlib 3.10.9
+----- python3 fig_campi.py  (sha256 095b6685; campi_figura.npz sha256 c588bf26)
+sodium_constant, campione 'mediano': posizione 228 nel test, indice 506 nel dataset
+  parametri: c_rate 0.4448, bruggeman 1.623, c_e_init 1051, t_plus_factor 0.7843, temperature 298.9, alpha_n 0.3141, alpha_p 0.5805, alpha_e 1.248
+  solo dati      errore relativo c_e 1.40e-03 (50-esimo percentile), c_s_n 1.54e-03 (74-esimo percentile), c_s_p 2.10e-03 (79-esimo percentile)
+  per direzione  errore relativo c_e 1.04e-03 (56-esimo percentile), c_s_n 1.64e-03 (70-esimo percentile), c_s_p 2.30e-03 (80-esimo percentile)
+  errore massimo nella scala normalizzata: 6.26e-03
+scritte figure/campi.pdf e figure/campi.png
+----- sha256 del PDF scritto
+3e0954c133cf552a2e497574dcd043364fd11d10cf7c736acbbdabd4cb1bbb4f  figure/campi.pdf
+
+=== 2026-12-06 17:41:31 sul portatile; python 3.10.12, matplotlib 3.10.9, numpy 2.2.6
+
+----- python3 fig_isocompito.py --affiancate --semi 0,1,2  (sha256 f752d1e7; valutazione_fp32.json sha256 b582f400)
+===== sodium_constant, semi [0, 1, 2]
+     n  epoche                     solo dati                  H1, uniforme                   H1, globale             H1, per direzione
+   153    6418  0.00788 [0.00724-0.01093] s=3  0.00874 [0.00819-0.00880] s=3  0.00657 [0.00576-0.00805] s=3  0.00648 [0.00567-0.00758] s=3
+   307    3199  0.00440 [0.00422-0.00507] s=3  0.00439 [0.00417-0.00449] s=3  0.00364 [0.00350-0.00409] s=3  0.00358 [0.00349-0.00385] s=3
+   614    1599  0.00273 [0.00264-0.00292] s=3  0.00286 [0.00265-0.00289] s=3  0.00224 [0.00187-0.00237] s=3  0.00225 [0.00183-0.00230] s=3
+  1228     800  0.00209 [0.00206-0.00209] s=3  0.00189 [0.00184-0.00206] s=3  0.00153 [0.00147-0.00161] s=3  0.00149 [0.00144-0.00158] s=3
+  2455     400  0.00184 [0.00181-0.00190] s=3  0.00165 [0.00164-0.00178] s=3  0.00133 [0.00130-0.00135] s=3  0.00129 [0.00126-0.00133] s=3
+
+variazione appaiata rispetto a 'solo dati' (~ = non concorde su tutti i semi)
+     n  epoche        H1, uniforme         H1, globale   H1, per direzione
+   153    6418     +1.8%~  (3 semi)    -20.8%   (3 semi)    -23.1%   (3 semi)
+   307    3199     -4.3%   (3 semi)    -17.8%   (3 semi)    -19.9%   (3 semi)
+   614    1599     +1.3%~  (3 semi)    -22.0%   (3 semi)    -23.1%   (3 semi)
+  1228     800     -7.1%~  (3 semi)    -26.1%   (3 semi)    -27.8%   (3 semi)
+  2455     400     -8.6%   (3 semi)    -28.2%   (3 semi)    -30.0%   (3 semi)
+
+===== lithium_constant, semi [0, 1, 2]
+     n  epoche                     solo dati                  H1, uniforme                   H1, globale             H1, per direzione
+   153    6418  0.00551 [0.00498-0.00643] s=3  0.00476 [0.00475-0.00482] s=3  0.00409 [0.00383-0.00422] s=3  0.00412 [0.00386-0.00427] s=3
+   307    3199  0.00294 [0.00232-0.00371] s=3  0.00255 [0.00212-0.00264] s=3  0.00220 [0.00178-0.00246] s=3  0.00212 [0.00181-0.00242] s=3
+   614    1599  0.00161 [0.00160-0.00218] s=3  0.00151 [0.00141-0.00178] s=3  0.00140 [0.00134-0.00162] s=3  0.00141 [0.00133-0.00163] s=3
+  1228     800  0.00146 [0.00140-0.00156] s=3  0.00136 [0.00124-0.00141] s=3  0.00120 [0.00120-0.00128] s=3  0.00124 [0.00121-0.00126] s=3
+  2455     400  0.00131 [0.00130-0.00142] s=3  0.00125 [0.00117-0.00133] s=3  0.00109 [0.00108-0.00114] s=3  0.00108 [0.00106-0.00113] s=3
+
+variazione appaiata rispetto a 'solo dati' (~ = non concorde su tutti i semi)
+     n  epoche        H1, uniforme         H1, globale   H1, per direzione
+   153    6418    -14.5%   (3 semi)    -27.4%   (3 semi)    -26.7%   (3 semi)
+   307    3199    -17.0%   (3 semi)    -27.4%   (3 semi)    -28.4%   (3 semi)
+   614    1599    -12.1%   (3 semi)    -18.4%   (3 semi)    -18.4%   (3 semi)
+  1228     800     -9.3%   (3 semi)    -16.5%   (3 semi)    -15.9%   (3 semi)
+  2455     400     -6.8%~  (3 semi)    -17.8%   (3 semi)    -18.7%   (3 semi)
+
+
+scritto figure/curva_isocompito_affiancate.png  e  figure/curva_isocompito_affiancate.pdf
+insiemi: sodio e litio   canale: c_e   budget: 982000
+
+=== 2026-12-06 17:42:16 sul portatile; python 3.10.12, matplotlib 3.10.9, numpy 2.2.6
+(sostituisce il blocco precedente: limiti dell'ascissa fissati sui punti, senza la scritta nel pannello)
+
+----- python3 fig_isocompito.py --affiancate --semi 0,1,2  (sha256 c349811f; valutazione_fp32.json sha256 b582f400; pdf sha256 9cc55d01)
+===== sodium_constant, semi [0, 1, 2]
+     n  epoche                     solo dati                  H1, uniforme                   H1, globale             H1, per direzione
+   153    6418  0.00788 [0.00724-0.01093] s=3  0.00874 [0.00819-0.00880] s=3  0.00657 [0.00576-0.00805] s=3  0.00648 [0.00567-0.00758] s=3
+   307    3199  0.00440 [0.00422-0.00507] s=3  0.00439 [0.00417-0.00449] s=3  0.00364 [0.00350-0.00409] s=3  0.00358 [0.00349-0.00385] s=3
+   614    1599  0.00273 [0.00264-0.00292] s=3  0.00286 [0.00265-0.00289] s=3  0.00224 [0.00187-0.00237] s=3  0.00225 [0.00183-0.00230] s=3
+  1228     800  0.00209 [0.00206-0.00209] s=3  0.00189 [0.00184-0.00206] s=3  0.00153 [0.00147-0.00161] s=3  0.00149 [0.00144-0.00158] s=3
+  2455     400  0.00184 [0.00181-0.00190] s=3  0.00165 [0.00164-0.00178] s=3  0.00133 [0.00130-0.00135] s=3  0.00129 [0.00126-0.00133] s=3
+
+variazione appaiata rispetto a 'solo dati' (~ = non concorde su tutti i semi)
+     n  epoche        H1, uniforme         H1, globale   H1, per direzione
+   153    6418     +1.8%~  (3 semi)    -20.8%   (3 semi)    -23.1%   (3 semi)
+   307    3199     -4.3%   (3 semi)    -17.8%   (3 semi)    -19.9%   (3 semi)
+   614    1599     +1.3%~  (3 semi)    -22.0%   (3 semi)    -23.1%   (3 semi)
+  1228     800     -7.1%~  (3 semi)    -26.1%   (3 semi)    -27.8%   (3 semi)
+  2455     400     -8.6%   (3 semi)    -28.2%   (3 semi)    -30.0%   (3 semi)
+
+===== lithium_constant, semi [0, 1, 2]
+     n  epoche                     solo dati                  H1, uniforme                   H1, globale             H1, per direzione
+   153    6418  0.00551 [0.00498-0.00643] s=3  0.00476 [0.00475-0.00482] s=3  0.00409 [0.00383-0.00422] s=3  0.00412 [0.00386-0.00427] s=3
+   307    3199  0.00294 [0.00232-0.00371] s=3  0.00255 [0.00212-0.00264] s=3  0.00220 [0.00178-0.00246] s=3  0.00212 [0.00181-0.00242] s=3
+   614    1599  0.00161 [0.00160-0.00218] s=3  0.00151 [0.00141-0.00178] s=3  0.00140 [0.00134-0.00162] s=3  0.00141 [0.00133-0.00163] s=3
+  1228     800  0.00146 [0.00140-0.00156] s=3  0.00136 [0.00124-0.00141] s=3  0.00120 [0.00120-0.00128] s=3  0.00124 [0.00121-0.00126] s=3
+  2455     400  0.00131 [0.00130-0.00142] s=3  0.00125 [0.00117-0.00133] s=3  0.00109 [0.00108-0.00114] s=3  0.00108 [0.00106-0.00113] s=3
+
+variazione appaiata rispetto a 'solo dati' (~ = non concorde su tutti i semi)
+     n  epoche        H1, uniforme         H1, globale   H1, per direzione
+   153    6418    -14.5%   (3 semi)    -27.4%   (3 semi)    -26.7%   (3 semi)
+   307    3199    -17.0%   (3 semi)    -27.4%   (3 semi)    -28.4%   (3 semi)
+   614    1599    -12.1%   (3 semi)    -18.4%   (3 semi)    -18.4%   (3 semi)
+  1228     800     -9.3%   (3 semi)    -16.5%   (3 semi)    -15.9%   (3 semi)
+  2455     400     -6.8%~  (3 semi)    -17.8%   (3 semi)    -18.7%   (3 semi)
+
+
+scritto figure/curva_isocompito_affiancate.png  e  figure/curva_isocompito_affiancate.pdf
+insiemi: sodio e litio   canale: c_e   budget: 982000
+
+=== 2026-12-09 21:18:32 sul portatile; python 3.10.12, matplotlib 3.10.9, numpy 2.2.6
+(fronte_residuo nello stile delle altre figure e senza data di creazione; la versione del 10 novembre aveva un altro stile e la data, sugli stessi punti)
+
+----- python3 fig_residuo.py  (sha256 b15f9eec; valutazione_fp32.json sha256 b582f400)
+
+sodium: residuo delle predizioni / pavimento, E0 su c_e (media dei semi; semi)
+  residuo lambda=0.0015     24.65  0.001794  semi (25.80, 0.001742)  (23.97, 0.001833)  (24.19, 0.001808)
+  residuo lambda=0.0062     12.45  0.001773  semi (13.12, 0.001749)  (12.10, 0.001844)  (12.11, 0.001725)
+  residuo lambda=0.025       7.01  0.001750  semi (7.30, 0.001786)  (6.88, 0.001759)  (6.86, 0.001706)
+  residuo lambda=0.1         4.43  0.002082  semi (4.41, 0.001963)  (4.48, 0.002078)  (4.41, 0.002206)
+  residuo lambda=0.4         3.44  0.002806  semi (3.27, 0.002610)  (3.52, 0.002820)  (3.54, 0.002989)
+  residuo lambda=1.6         2.87  0.003566  semi (2.83, 0.003539)  (2.91, 0.003620)  (2.86, 0.003538)
+  h1 globale                15.79  0.001328  semi (17.21, 0.001305)  (15.04, 0.001329)  (15.13, 0.001350)
+  h1 per direzione          14.08  0.001293  semi (15.10, 0.001261)  (13.53, 0.001293)  (13.60, 0.001326)
+  h1 uniforme               28.74  0.001689  semi (35.06, 0.001652)  (22.89, 0.001636)  (28.26, 0.001778)
+  h1 vettore unico          15.44  0.001248  semi (17.19, 0.001309)  (14.68, 0.001196)  (14.45, 0.001238)
+  dati                     207.44  0.001849  semi (222.81, 0.001841)  (202.53, 0.001900)  (196.98, 0.001807)
+
+lithium: residuo delle predizioni / pavimento, E0 su c_e (media dei semi; semi)
+  residuo lambda=0.0013     12.01  0.001288  semi (11.50, 0.001288)  (12.58, 0.001321)  (11.94, 0.001256)
+  residuo lambda=0.0051      6.53  0.001293  semi (6.32, 0.001279)  (6.59, 0.001324)  (6.69, 0.001275)
+  residuo lambda=0.021       3.64  0.001297  semi (3.55, 0.001256)  (3.65, 0.001311)  (3.71, 0.001324)
+  residuo lambda=0.084       2.28  0.001466  semi (2.25, 0.001463)  (2.26, 0.001414)  (2.31, 0.001521)
+  residuo lambda=0.34        1.66  0.002134  semi (1.65, 0.002026)  (1.63, 0.002184)  (1.69, 0.002191)
+  residuo lambda=1.3         1.34  0.003681  semi (1.33, 0.003511)  (1.37, 0.003818)  (1.32, 0.003715)
+  h1 globale                 8.99  0.001102  semi (9.02, 0.001086)  (9.13, 0.001143)  (8.83, 0.001076)
+  h1 per direzione           8.57  0.001090  semi (8.66, 0.001064)  (8.65, 0.001127)  (8.40, 0.001080)
+  h1 uniforme               14.58  0.001248  semi (14.69, 0.001174)  (15.99, 0.001245)  (13.05, 0.001325)
+  h1 vettore unico           9.39  0.001076  semi (9.28, 0.001039)  (9.89, 0.001163)  (9.01, 0.001026)
+  dati                     104.90  0.001342  semi (106.38, 0.001296)  (117.49, 0.001423)  (90.83, 0.001306)
+
+scritte figure/fronte_residuo.pdf e figure/fronte_residuo.png
+----- sha256 del PDF scritto
+456cba55d04ce04b19e52361d9b92e6be5fc57036b72200a10b361e8cc5ec403  figure/fronte_residuo.pdf

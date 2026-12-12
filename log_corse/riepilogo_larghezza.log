@@ -1,0 +1,77 @@
+E0 del braccio 'dati', media geometrica sui semi, x1e3 (fra parentesi rispetto a 32)
+  sodium
+    h24    2.4 M  c_e 2.3206 c_s_n 2.2896 c_s_p 2.3637   (+28.1%, +28.2%, +18.7%)
+    h32    4.2 M  c_e 1.8109 c_s_n 1.7861 c_s_p 1.9916   (+0.0%, +0.0%, +0.0%)
+    h45    8.3 M  c_e 1.4233 c_s_n 1.4361 c_s_p 1.6267   (-21.4%, -19.6%, -18.3%)
+    h55   12.4 M  c_e 1.2837 c_s_n 1.3628 c_s_p 1.4974   (-29.1%, -23.7%, -24.8%)
+    h64   16.8 M  c_e 1.1942 c_s_n 1.1663 c_s_p 1.3469   (-34.1%, -34.7%, -32.4%)
+    h80   26.3 M  c_e 1.1002 c_s_n 1.1833 c_s_p 1.2993   (-39.2%, -33.7%, -34.8%)
+  lithium
+    h24    2.4 M  c_e 1.7120 c_s_n 1.5446 c_s_p 1.8650   (+26.7%, +10.0%, +9.1%)
+    h32    4.2 M  c_e 1.3515 c_s_n 1.4045 c_s_p 1.7101   (+0.0%, +0.0%, +0.0%)
+    h45    8.3 M  c_e 1.1398 c_s_n 1.5378 c_s_p 1.8659   (-15.7%, +9.5%, +9.1%)
+    h55   12.4 M  c_e 1.0687 c_s_n 2.0318 c_s_p 1.9736   (-20.9%, +44.7%, +15.4%)
+    h64   16.8 M  c_e 1.0126 c_s_n 2.1125 c_s_p 2.0269   (-25.1%, +50.4%, +18.5%)
+    h80   26.3 M  c_e 0.9251 c_s_n 2.2973 c_s_p 2.4140   (-31.6%, +63.6%, +41.2%)
+
+PENDENZE -d log E0 / d log P fra larghezze vicine (lettura)
+  sodium   c_e    24-32 +0.43  32-45 +0.35  45-55 +0.26  55-64 +0.24  64-80 +0.18
+  sodium   c_s_n  24-32 +0.43  32-45 +0.32  45-55 +0.13  55-64 +0.51  64-80 -0.03
+  sodium   c_s_p  24-32 +0.30  32-45 +0.30  45-55 +0.21  55-64 +0.35  64-80 +0.08
+  lithium  c_e    24-32 +0.41  32-45 +0.25  45-55 +0.16  55-64 +0.18  64-80 +0.20
+  lithium  c_s_n  24-32 +0.17  32-45 -0.13  45-55 -0.69  55-64 -0.13  64-80 -0.19
+  lithium  c_s_p  24-32 +0.15  32-45 -0.13  45-55 -0.14  55-64 -0.09  64-80 -0.39
+
+VERDETTI (soglie della testata di coda_larghezza.sh)
+      sodium   c_e    ordinata 24>32>45>55: si; 55 sotto 24, Welch unilaterale p = 6.4e-06
+      sodium   c_s_n  ordinata 24>32>45>55: si; 55 sotto 24, Welch unilaterale p = 6.5e-06
+      sodium   c_s_p  ordinata 24>32>45>55: si; 55 sotto 24, Welch unilaterale p = 1.7e-06
+      lithium  c_e    ordinata 24>32>45>55: si; 55 sotto 24, Welch unilaterale p = 4.8e-06
+      lithium  c_s_n  ordinata 24>32>45>55: NO; 55 sotto 24, Welch unilaterale p = 0.97
+      lithium  c_s_p  ordinata 24>32>45>55: NO; 55 sotto 24, Welch unilaterale p = 0.77
+  W1 (fino a 55 la larghezza rende, su ogni canale e in ogni chimica) -> CADE
+      sodium   c_e    pendenza 32-55 +0.32, 55-80 +0.21 (soglia +0.16)
+      sodium   c_s_n  pendenza 32-55 +0.25, 55-80 +0.19 (soglia +0.12)
+      sodium   c_s_p  pendenza 32-55 +0.26, 55-80 +0.19 (soglia +0.13)
+      lithium  c_e    pendenza 32-55 +0.22, 55-80 +0.19 (soglia +0.11)
+      lithium  c_s_n  pendenza 32-55 -0.34, 55-80 -0.16 (soglia -0.17)
+      lithium  c_s_p  pendenza 32-55 -0.13, 55-80 -0.27 (soglia -0.07)
+  W2 (oltre 55 la larghezza rende meno della meta') -> CADE
+
+REGOLA S (registrata): per chimica, la piu' piccola larghezza entro il 5% della migliore su ogni canale; per il passo 2 la piu' grande delle due
+  sodium: h* = 80  (la piu' larga provata: la curva non satura entro 80)
+  lithium: NESSUNA larghezza sta entro il 5% della migliore su tutti e tre i canali (migliori: c_e h80, c_s_n h32, c_s_p h32): la regola non sceglie
+  -> larghezza del passo 2: 80: la regola prende la piu' grande delle due, e quella definita e' gia' la piu' larga provata, quindi l'esito non dipende dalla chimica per cui la regola non sceglie
+
+LETTURE (senza soglia)
+  sodium
+    h24   sale 2.66e-04  proiezione -7.9%  anodo bordi 5.72/5.15 incresp. 9.44
+    h32   sale 2.09e-04  proiezione -7.9%  anodo bordi 5.00/4.36 incresp. 8.10
+    h45   sale 1.60e-04  proiezione -7.5%  anodo bordi 3.77/3.28 incresp. 6.11
+    h55   sale 1.35e-04  proiezione -6.6%  anodo bordi 3.45/2.94 incresp. 5.49
+    h64   sale 1.24e-04  proiezione -6.4%  anodo bordi 3.01/2.57 incresp. 4.89
+    h80   sale 1.10e-04  proiezione -6.0%  anodo bordi 2.79/2.43 incresp. 4.54
+  lithium
+    h24   sale 2.26e-04  proiezione -8.8%  anodo bordi 0.57/0.50 incresp. 6.94
+    h32   sale 1.78e-04  proiezione -8.5%  anodo bordi 0.45/0.41 incresp. 5.59
+    h45   sale 1.40e-04  proiezione -7.3%  anodo bordi 0.38/0.34 incresp. 4.69
+    h55   sale 1.17e-04  proiezione -5.9%  anodo bordi 0.33/0.28 incresp. 3.98
+    h64   sale 1.19e-04  proiezione -6.5%  anodo bordi 0.32/0.27 incresp. 3.82
+    h80   sale 1.04e-04  proiezione -6.1%  anodo bordi 0.30/0.25 incresp. 3.60
+  E0 per campione, media geometrica sui semi, x1e3: mediana | 95-esimo percentile | quota media del campione peggiore nell'errore quadratico | E0 aggregato senza di lui | quali campioni (indici del dataset, sui cinque semi)
+    sodium   h24  1.787 1.241 1.300 | 5.016 4.853 4.480 | 0.10 0.07 0.11 | senza il peggiore 2.204 2.206 2.234 | campioni 924 937,1281,1443 924
+    sodium   h32  1.377 0.967 1.072 | 3.794 3.523 3.542 | 0.12 0.11 0.15 | senza il peggiore 1.699 1.687 1.844 | campioni 924 924,1443,1467 924
+    sodium   h45  1.102 0.737 0.889 | 2.976 2.728 2.801 | 0.10 0.21 0.18 | senza il peggiore 1.349 1.276 1.479 | campioni 924 1443 924
+    sodium   h55  1.001 0.646 0.779 | 2.694 2.365 2.615 | 0.13 0.20 0.20 | senza il peggiore 1.201 1.218 1.341 | campioni 924 924,1443 924
+    sodium   h64  0.919 0.569 0.717 | 2.393 1.989 2.319 | 0.16 0.23 0.24 | senza il peggiore 1.098 1.026 1.179 | campioni 924 924,1443 924
+    sodium   h80  0.831 0.512 0.636 | 2.251 1.924 2.203 | 0.14 0.25 0.22 | senza il peggiore 1.019 1.028 1.149 | campioni 924 924,1443 924
+    lithium  h24  1.266 0.652 0.733 | 3.885 1.679 2.099 | 0.09 0.48 0.36 | senza il peggiore 1.644 1.074 1.494 | campioni 843,1324,2992 843,1324,2522 843,2641
+    lithium  h32  0.948 0.492 0.520 | 2.797 1.290 1.494 | 0.11 0.53 0.44 | senza il peggiore 1.279 0.948 1.277 | campioni 843,2992 1324 843,2641
+    lithium  h45  0.741 0.356 0.372 | 2.383 0.890 1.023 | 0.14 0.71 0.59 | senza il peggiore 1.063 0.728 1.161 | campioni 843,1324 1324,2522 1324,2641
+    lithium  h55  0.667 0.313 0.316 | 2.180 0.786 0.925 | 0.16 0.90 0.69 | senza il peggiore 0.986 0.623 1.089 | campioni 843,1324 1324 1324
+    lithium  h64  0.596 0.279 0.277 | 1.853 0.658 0.837 | 0.21 0.94 0.79 | senza il peggiore 0.905 0.496 0.889 | campioni 843,1324 1324 1324
+    lithium  h80  0.529 0.256 0.248 | 1.773 0.639 0.733 | 0.20 0.94 0.82 | senza il peggiore 0.830 0.527 1.005 | campioni 843,1324 1324 1324
+  sodium h32 su undici semi contro i cinque della curva: c_e +0.7%, c_s_n +1.5%, c_s_p +1.3%
+  lithium h32 su undici semi contro i cinque della curva: c_e +1.7%, c_s_n -6.6%, c_s_p -0.6%
+
+misure e verdetti in 'risultati/riepilogo_larghezza.json'

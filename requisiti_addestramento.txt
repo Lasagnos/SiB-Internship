@@ -1,0 +1,9 @@
+# ambiente di addestramento, scritto da impronta.py --requisiti il 2026-11-18 su icarus
+# python 3.10.20, Linux 6.8.0-138-generic
+# cuda di torch 12.4, cudnn 90100
+# gpu NVIDIA GeForce RTX 4080, 15.7 GiB
+# driver nvidia 535.309.01
+torch==2.6.0+cu124
+neuraloperator==2.0.0
+numpy==2.2.6
+scipy==1.15.3

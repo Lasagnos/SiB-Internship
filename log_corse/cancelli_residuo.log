@@ -1,0 +1,212 @@
+
+============================================================================================
+dataset_lithium_constant.npz   3437 campioni, 400 esaminati   modello DFN
+============================================================================================
+
+  [1] CORRENTE: I_t contro l'integrale della sorgente sull'anodo
+      area ricavata dal rapporto: 0.102700 m2   (nominale 0.102700, scarto 0.0000%)
+      dispersione del rapporto: mediana 0.0076%  95mo 0.0953%  max 1.2437%
+      OK
+
+  [2] BILANCIO anodo-catodo: integrale della sorgente su tutta la cella
+      in frazione dell'integrale sull'anodo: mediana 0.0303%  95mo 0.3491%  max 5.2656%
+      OK
+
+  [3] RESIDUO LOCALE, per regione
+      regione         mediana       95mo        max     |R| mediana
+      anodo           0.0172%    0.2851%    13.804%      2.695e-04
+      separatore      6.0854%  100.0000%   199.981%      9.064e-05
+      catodo          0.0230%    1.0272%    91.502%      4.346e-04
+
+============================================================================================
+dataset_lithium_modulated.npz   3084 campioni, 400 esaminati   modello DFN
+============================================================================================
+
+  [1] CORRENTE: I_t contro l'integrale della sorgente sull'anodo
+      area ricavata dal rapporto: 0.102700 m2   (nominale 0.102700, scarto 0.0000%)
+      dispersione del rapporto: mediana 0.0100%  95mo 0.1243%  max 3.5931%
+      OK
+
+  [2] BILANCIO anodo-catodo: integrale della sorgente su tutta la cella
+      in frazione dell'integrale sull'anodo: mediana 0.0471%  95mo 0.6334%  max 13.3844%
+      OK
+
+  [3] RESIDUO LOCALE, per regione
+      regione         mediana       95mo        max     |R| mediana
+      anodo           0.0728%    2.2157%   255.234%      1.059e-03
+      separatore      7.1072%   61.6954%   199.996%      4.824e-04
+      catodo          0.1392%    3.5759%   195.968%      2.340e-03
+
+      Stratificato per oscillazioni (il separatore e' sempre dominato dalla
+      quadratura, quindi guarda gli elettrodi):
+          2.0-5.0   cicli ( 151 campioni,  28.6 punti/osc.): elettrodi mediana   0.0368%  95mo   1.4344%
+          5.0-10.0  cicli ( 108 campioni,  13.3 punti/osc.): elettrodi mediana   0.0772%  95mo   1.6611%
+         10.0-16.0  cicli (  77 campioni,   7.7 punti/osc.): elettrodi mediana   0.2120%  95mo   2.0682%
+         16.0-25.0  cicli (  64 campioni,   4.9 punti/osc.): elettrodi mediana   0.6546%  95mo   6.0022%
+
+============================================================================================
+dataset_sodium_constant.npz   3743 campioni, 400 esaminati   modello DFN
+============================================================================================
+
+  [1] CORRENTE: I_t contro l'integrale della sorgente sull'anodo
+      area ricavata dal rapporto: 0.000254 m2   (nominale 0.000254, scarto 0.0000%)
+      dispersione del rapporto: mediana 0.0026%  95mo 0.1329%  max 11.4230%
+      OK
+
+  [2] BILANCIO anodo-catodo: integrale della sorgente su tutta la cella
+      in frazione dell'integrale sull'anodo: mediana 0.0105%  95mo 0.2204%  max 12.8797%
+      OK
+
+  [3] RESIDUO LOCALE, per regione
+      regione         mediana       95mo        max     |R| mediana
+      anodo           0.0145%    0.3020%     8.416%      6.597e-05
+      separatore     13.4120%  112.1381%   200.000%      4.301e-05
+      catodo          0.0163%    0.7194%    54.242%      6.952e-05
+
+      Campioni con proprieta' extrapolate contro campioni puliti:
+        puliti       (  63): elettrodi mediana   0.0205%  95mo   0.6078%
+        extrapolati  ( 337): elettrodi mediana   0.0145%  95mo   0.4503%
+        proprieta': D_n lower, k_n lower
+
+============================================================================================
+dataset_sodium_modulated.npz   3621 campioni, 400 esaminati   modello DFN
+============================================================================================
+
+  [1] CORRENTE: I_t contro l'integrale della sorgente sull'anodo
+      area ricavata dal rapporto: 0.000254 m2   (nominale 0.000254, scarto 0.0000%)
+      dispersione del rapporto: mediana 0.0075%  95mo 0.1834%  max 5.9089%
+      OK
+
+  [2] BILANCIO anodo-catodo: integrale della sorgente su tutta la cella
+      in frazione dell'integrale sull'anodo: mediana 0.0143%  95mo 0.2948%  max 6.8266%
+      OK
+
+  [3] RESIDUO LOCALE, per regione
+      regione         mediana       95mo        max     |R| mediana
+      anodo           0.1453%    3.6146%    20.890%      6.451e-04
+      separatore      8.0659%   64.5267%   199.996%      1.982e-04
+      catodo          0.1660%    4.0262%   237.741%      6.968e-04
+
+      Stratificato per oscillazioni (il separatore e' sempre dominato dalla
+      quadratura, quindi guarda gli elettrodi):
+          2.0-5.0   cicli ( 146 campioni,  28.6 punti/osc.): elettrodi mediana   0.0370%  95mo   0.5221%
+          5.0-10.0  cicli ( 100 campioni,  13.3 punti/osc.): elettrodi mediana   0.1410%  95mo   0.9917%
+         10.0-16.0  cicli (  74 campioni,   7.7 punti/osc.): elettrodi mediana   0.5465%  95mo   3.1990%
+         16.0-25.0  cicli (  80 campioni,   4.9 punti/osc.): elettrodi mediana   1.5110%  95mo   7.9370%
+
+      Campioni con proprieta' extrapolate contro campioni puliti:
+        puliti       (  74): elettrodi mediana   0.2000%  95mo   4.9800%
+        extrapolati  ( 326): elettrodi mediana   0.1472%  95mo   3.4893%
+        proprieta': D_n lower, k_n lower
+
+============================================================================================
+VERDETTO
+============================================================================================
+  Il cancello guarda gli ELETTRODI, dove tutti e tre i termini sono dello stesso
+  ordine. Il separatore e' dominato dalla derivata temporale alle differenze
+  finite e non e' un criterio.
+
+  dataset_lithium_constant.npz             elettrodi   0.0230%   (separatore   6.085%)
+  dataset_lithium_modulated.npz            elettrodi   0.1392%   (separatore   7.107%)
+  dataset_sodium_constant.npz              elettrodi   0.0163%   (separatore  13.412%)
+  dataset_sodium_modulated.npz             elettrodi   0.1660%   (separatore   8.066%)
+
+  PASSATO. Il peggiore degli elettrodi sta al 0.1660%, DENTRO la
+  fascia dell'errore di discretizzazione del modello (0.084-0.202%). Il residuo
+  e' accurato quanto i dati su cui lo si misura, che e' tutto cio' che si puo'
+  pretendere. Due conseguenze operative: non pesare la perdita sul residuo come
+  se fosse esatta, e calcolare d/dt per autodiff sulla rete invece che per
+  differenze finite, perche' il limite sta nella quadratura temporale e la rete
+  e' derivabile esattamente.
+======================================================================================
+dataset_lithium_constant_normalized.npz: 128 campioni, 40 celle di elettrodo, nt 100, RMS(SRC) 1.55
+  |R|/RMS(SRC) sugli elettrodi:  media 8.2425e-03   mediana 2.0816e-04   rapporto 39.6
+                                 p90 2.6512e-03   p99 2.1211e-01   max 1.9102e+00
+
+  per ISTANTE (la derivata temporale e' a un lato solo ai due estremi)
+  t = 0                               78.81% della somma  su   1.00% delle celle   intensita'  78.81x
+  t = ultimo                           0.13% della somma  su   1.00% delle celle   intensita'   0.13x
+  t interni (differenze centrali)     21.06% della somma  su  98.00% delle celle   intensita'   0.21x
+
+  per POSIZIONE (le facce speciali: collettori imposti, interfacce ripide)
+  collettori (celle 0 e ultima)        5.17% della somma  su   5.00% delle celle   intensita'   1.03x
+  interfacce col separatore            7.20% della somma  su   5.00% delle celle   intensita'   1.44x
+  primi vicini interfacce (dentro vol.)   6.45% della somma  su   5.00% delle celle   intensita'   1.29x
+  volume (tutto il resto)             87.63% della somma  su  90.00% delle celle   intensita'   0.97x
+
+  per CAMPIONE: media mediana 7.6065e-03, max 1.7959e-02 (2.4x la mediana)
+  i 10% di campioni peggiori tengono il 16.4% della media (uniforme sarebbe 10%)
+
+  il PAVIMENTO, cioe' la media, al variare di cosa si esclude
+  termine su                                   media  contro tutto
+  tutto (come adesso)                     8.2425e-03         1.00x
+  senza t=0                               1.7641e-03         0.21x
+  senza t=0 e t=ultimo                    1.7710e-03         0.21x
+  senza le 4 celle speciali               8.0253e-03         0.97x
+  senza entrambi                          1.7075e-03         0.21x
+======================================================================================
+dataset_sodium_constant_normalized.npz: 128 campioni, 40 celle di elettrodo, nt 100, RMS(SRC) 0.4039
+  |R|/RMS(SRC) sugli elettrodi:  media 3.6426e-03   mediana 2.1116e-04   rapporto 17.3
+                                 p90 1.9842e-03   p99 6.5310e-02   max 1.0880e+00
+
+  per ISTANTE (la derivata temporale e' a un lato solo ai due estremi)
+  t = 0                               68.09% della somma  su   1.00% delle celle   intensita'  68.09x
+  t = ultimo                           0.48% della somma  su   1.00% delle celle   intensita'   0.48x
+  t interni (differenze centrali)     31.43% della somma  su  98.00% delle celle   intensita'   0.32x
+
+  per POSIZIONE (le facce speciali: collettori imposti, interfacce ripide)
+  collettori (celle 0 e ultima)        3.71% della somma  su   5.00% delle celle   intensita'   0.74x
+  interfacce col separatore            8.12% della somma  su   5.00% delle celle   intensita'   1.62x
+  primi vicini interfacce (dentro vol.)   7.63% della somma  su   5.00% delle celle   intensita'   1.53x
+  volume (tutto il resto)             88.17% della somma  su  90.00% delle celle   intensita'   0.98x
+
+  per CAMPIONE: media mediana 3.2937e-03, max 7.9949e-03 (2.4x la mediana)
+  i 10% di campioni peggiori tengono il 17.5% della media (uniforme sarebbe 10%)
+
+  il PAVIMENTO, cioe' la media, al variare di cosa si esclude
+  termine su                                   media  contro tutto
+  tutto (come adesso)                     3.6426e-03         1.00x
+  senza t=0                               1.1740e-03         0.32x
+  senza t=0 e t=ultimo                    1.1681e-03         0.32x
+  senza le 4 celle speciali               3.5686e-03         0.98x
+  senza entrambi                          1.1721e-03         0.32x
+======================================================================================
+Un gruppo con intensita' molto sopra 1x tiene la media. Se e' uno dei tre
+sospetti costruiti (t ai bordi, interfacce, collettori) va escluso dal termine
+e dichiarato; se l'intensita' e' vicina a 1x ovunque, il pavimento e' quello.
+==============================================================================
+dataset_lithium_constant_normalized.npz: 8 campioni, 40 celle di elettrodo su 60, RMS(SRC) 1.55
+
+1. GRADIENTE  perdita con peso 1 38.143845, con peso 0 0.042958
+   contributo del residuo, max |grad| per canale: c_e 2.864e-01  c_s_n 0.000e+00  c_s_p 0.000e+00
+   sui due nodi di bordo del canale 0: 0.000e+00 (il taglio [1:-1] li esclude)
+   il gradiente passa, sul solo canale 0 e sulle sole celle
+
+2. SCALA  residuo sul campo vero, nella perdita   9.095289792484e-03
+          lo stesso, calcolato a mano in numpy      9.095289792484e-03
+          scarto relativo 0.00e+00
+          le due strade coincidono: denormalizzazione, taglio, maschera e RMS
+          sono tutti e quattro al loro posto
+
+   c_e denormalizzato in [618.9, 1538.3] mol/m3 (scala del dataset [464, 1960])
+   il termine sul campo vero vale 0.009095: e' il PAVIMENTO del residuo, quello che
+   nemmeno la soluzione esatta batte. Il peso va letto sapendolo.
+==============================================================================
+dataset_sodium_constant_normalized.npz: 8 campioni, 40 celle di elettrodo su 60, RMS(SRC) 0.4039
+
+1. GRADIENTE  perdita con peso 1 36.554958, con peso 0 0.041145
+   contributo del residuo, max |grad| per canale: c_e 2.957e-01  c_s_n 0.000e+00  c_s_p 0.000e+00
+   sui due nodi di bordo del canale 0: 0.000e+00 (il taglio [1:-1] li esclude)
+   il gradiente passa, sul solo canale 0 e sulle sole celle
+
+2. SCALA  residuo sul campo vero, nella perdita   3.722470035638e-03
+          lo stesso, calcolato a mano in numpy      3.722470035638e-03
+          scarto relativo 5.83e-16
+          le due strade coincidono: denormalizzazione, taglio, maschera e RMS
+          sono tutti e quattro al loro posto
+
+   c_e denormalizzato in [386.6, 1194.0] mol/m3 (scala del dataset [160, 1340])
+   il termine sul campo vero vale 0.003722: e' il PAVIMENTO del residuo, quello che
+   nemmeno la soluzione esatta batte. Il peso va letto sapendolo.
+==============================================================================
+TUTTO A POSTO: il residuo entra nella perdita e deriva

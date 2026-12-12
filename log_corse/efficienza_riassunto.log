@@ -1,0 +1,118 @@
+macchina: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel, NVIDIA GeForce RTX 4060 Laptop GPU; PyBaMM 26.4.3, torch 2.6.0+cu124
+
+===== sodium_constant  (50 campioni di test; rete: fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth)
+  surrogato, E0 contro i dati sugli stessi campioni (media sui semi):
+   dati           c_e 1.8e-03  c_s_n 2.4e-03  c_s_p 2.3e-03
+   per_direzione  c_e 1.3e-03  c_s_n 2.6e-03  c_s_p 2.4e-03
+   senza_x        c_e 1.3e-03  c_s_n 2.4e-03  c_s_p 2.2e-03
+  surrogato, interrogazione per campione (mediana) e accelerazione sul livello dei dati:
+   gpu_lotto_1              3.096 ms  ->    76.8x
+   gpu_lotto_32             1.334 ms  ->   178.2x
+   gpu_lotto_308            1.165 ms  ->   204.1x
+   cpu_lotto_1             49.272 ms  ->     4.8x
+   cpu_lotto_32            14.260 ms  ->    16.7x
+   cpu_lotto_308           15.635 ms  ->    15.2x
+   cpu_1thread_lotto_1     49.906 ms  ->     4.8x
+   cpu_1thread_lotto_32    24.033 ms  ->     9.9x
+   cpu_1thread_lotto_308    36.638 ms  ->     6.5x
+  solutore ai livelli: tempo per campione, E0 contro i dati, e se e' accurato quanto il surrogato 'dati' su tutti e tre i canali
+   DFN:x20:r60       237.7 ms   1.00 volte i dati   E0 0.0e+00 0.0e+00 0.0e+00   accurato quanto il surrogato
+   DFN:x20:r10        78.7 ms   0.33 volte i dati   E0 2.5e-03 5.3e-02 2.3e-02
+   DFN:x20:r20       109.2 ms   0.46 volte i dati   E0 1.0e-03 1.9e-02 9.4e-03
+   DFN:x20:r30       142.2 ms   0.60 volte i dati   E0 5.4e-04 8.9e-03 4.7e-03
+   DFN:x20:r120      416.2 ms   1.75 volte i dati   E0 2.5e-04 3.0e-03 1.9e-03
+   DFN:x40:r60       469.0 ms   1.97 volte i dati   E0 3.5e-04 1.8e-04 1.8e-04   accurato quanto il surrogato
+   DFN:x80:r60       953.8 ms   4.01 volte i dati   E0 3.7e-04 1.9e-04 1.8e-04   accurato quanto il surrogato
+   SPMe:x20:r60       16.9 ms   0.07 volte i dati   E0 1.8e-02 9.8e-03 5.8e-02
+   SPM:x20:r60        12.5 ms   0.05 volte i dati   E0 4.7e-01 9.9e-03 5.8e-02
+  a parita' di accuratezza: il solutore piu' economico e' DFN:x20:r60, 237.7 ms; il surrogato e' gpu_lotto_1 76.8x, gpu_lotto_308 204.1x, cpu_lotto_1 4.8x, cpu_lotto_308 15.2x, cpu_1thread_lotto_1 4.8x, cpu_1thread_lotto_308 6.5x
+  debito: 4096 simulazioni (16.2 min) + 15 min di addestramento; pareggio dopo gpu_lotto_1 7986, gpu_lotto_308 7921, cpu_lotto_1 9942, cpu_lotto_308 8437, cpu_1thread_lotto_1 9976, cpu_1thread_lotto_308 9318 interrogazioni
+  a parita' di accuratezza il pareggio cade dopo gpu_lotto_1 7986, gpu_lotto_308 7921, cpu_lotto_1 9942, cpu_lotto_308 8437, cpu_1thread_lotto_1 9976, cpu_1thread_lotto_308 9318 interrogazioni
+
+===== lithium_constant  (50 campioni di test; rete: fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth)
+  surrogato, E0 contro i dati sugli stessi campioni (media sui semi):
+   dati           c_e 1.1e-03  c_s_n 6.4e-04  c_s_p 7.4e-04
+   per_direzione  c_e 9.5e-04  c_s_n 6.2e-04  c_s_p 8.8e-04
+   senza_x        c_e 9.1e-04  c_s_n 6.6e-04  c_s_p 8.9e-04
+  surrogato, interrogazione per campione (mediana) e accelerazione sul livello dei dati:
+   gpu_lotto_1              3.096 ms  ->    19.3x
+   gpu_lotto_32             1.334 ms  ->    44.7x
+   gpu_lotto_308            1.165 ms  ->    51.2x
+   cpu_lotto_1             49.272 ms  ->     1.2x
+   cpu_lotto_32            14.260 ms  ->     4.2x
+   cpu_lotto_308           15.635 ms  ->     3.8x
+   cpu_1thread_lotto_1     49.906 ms  ->     1.2x
+   cpu_1thread_lotto_32    24.033 ms  ->     2.5x
+   cpu_1thread_lotto_308    36.638 ms  ->     1.6x
+  solutore ai livelli: tempo per campione, E0 contro i dati, e se e' accurato quanto il surrogato 'dati' su tutti e tre i canali
+   DFN:x20:r60        59.7 ms   1.00 volte i dati   E0 0.0e+00 0.0e+00 0.0e+00   accurato quanto il surrogato
+   DFN:x20:r10        21.3 ms   0.36 volte i dati   E0 2.0e-04 3.4e-04 4.5e-03
+   DFN:x20:r20        29.4 ms   0.49 volte i dati   E0 1.4e-04 1.8e-04 1.1e-03
+   DFN:x20:r30        37.0 ms   0.62 volte i dati   E0 1.6e-04 1.8e-04 4.4e-04   accurato quanto il surrogato
+   DFN:x20:r120      105.8 ms   1.77 volte i dati   E0 1.7e-04 1.9e-04 1.7e-04   accurato quanto il surrogato
+   DFN:x40:r60       114.7 ms   1.92 volte i dati   E0 7.2e-04 1.8e-04 1.8e-04   accurato quanto il surrogato
+   DFN:x80:r60       224.5 ms   3.76 volte i dati   E0 8.2e-04 1.8e-04 1.3e-04   accurato quanto il surrogato
+   SPMe:x20:r60        8.7 ms   0.15 volte i dati   E0 3.2e-02 7.7e-02 1.1e-02
+   SPM:x20:r60         6.8 ms   0.11 volte i dati   E0 4.8e-01 7.7e-02 1.1e-02
+  a parita' di accuratezza: il solutore piu' economico e' DFN:x20:r30, 37.0 ms; il surrogato e' gpu_lotto_1 12.0x, gpu_lotto_308 31.8x, cpu_lotto_1 0.8x, cpu_lotto_308 2.4x, cpu_1thread_lotto_1 0.7x, cpu_1thread_lotto_308 1.0x
+  debito: 4096 simulazioni (4.1 min) + 15 min di addestramento; pareggio dopo gpu_lotto_1 20229, gpu_lotto_308 19561, cpu_lotto_1 110076, cpu_lotto_308 25990, cpu_1thread_lotto_1 117225, cpu_1thread_lotto_308 49692 interrogazioni
+  a parita' di accuratezza il pareggio cade dopo gpu_lotto_1 33707, gpu_lotto_308 31893, cpu_lotto_1 mai, cpu_lotto_308 53447, cpu_1thread_lotto_1 mai, cpu_1thread_lotto_308 2798981 interrogazioni
+
+===== sodium_modulated  (50 campioni di test; rete: fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth)
+  surrogato, E0 contro i dati sugli stessi campioni (media sui semi):
+   dati           c_e 4.6e-03  c_s_n 5.3e-03  c_s_p 5.9e-03
+   per_direzione  c_e 2.7e-03  c_s_n 5.2e-03  c_s_p 5.8e-03
+   senza_x        c_e 2.9e-03  c_s_n 4.9e-03  c_s_p 5.2e-03
+  surrogato, interrogazione per campione (mediana) e accelerazione sul livello dei dati:
+   gpu_lotto_1              3.364 ms  ->    96.1x
+   gpu_lotto_32             1.351 ms  ->   239.4x
+   gpu_lotto_308            1.169 ms  ->   276.6x
+   cpu_lotto_1             48.804 ms  ->     6.6x
+   cpu_lotto_32            14.380 ms  ->    22.5x
+   cpu_lotto_308           15.323 ms  ->    21.1x
+   cpu_1thread_lotto_1     48.362 ms  ->     6.7x
+   cpu_1thread_lotto_32    24.426 ms  ->    13.2x
+   cpu_1thread_lotto_308    36.828 ms  ->     8.8x
+  solutore ai livelli: tempo per campione, E0 contro i dati, e se e' accurato quanto il surrogato 'dati' su tutti e tre i canali
+   DFN:x20:r60       323.4 ms   1.00 volte i dati   E0 0.0e+00 0.0e+00 0.0e+00   accurato quanto il surrogato
+   DFN:x20:r10       100.1 ms   0.31 volte i dati   E0 5.6e-02 8.6e-02 5.1e-02
+   DFN:x20:r20       142.8 ms   0.44 volte i dati   E0 2.7e-02 4.2e-02 2.1e-02
+   DFN:x20:r30       186.4 ms   0.58 volte i dati   E0 9.1e-03 1.4e-02 6.1e-03
+   DFN:x20:r120      586.5 ms   1.81 volte i dati   E0 3.1e-03 4.7e-03 2.2e-03   accurato quanto il surrogato
+   DFN:x40:r60       646.8 ms   2.00 volte i dati   E0 5.6e-04 6.1e-04 4.7e-04   accurato quanto il surrogato
+   DFN:x80:r60      1325.6 ms   4.10 volte i dati   E0 5.3e-04 5.3e-04 4.1e-04   accurato quanto il surrogato
+   SPMe:x20:r60       27.4 ms   0.08 volte i dati   E0 1.9e-02 1.3e-02 6.2e-02
+   SPM:x20:r60        17.3 ms   0.05 volte i dati   E0 4.7e-01 1.3e-02 6.2e-02
+  a parita' di accuratezza: il solutore piu' economico e' DFN:x20:r60, 323.4 ms; il surrogato e' gpu_lotto_1 96.1x, gpu_lotto_308 276.6x, cpu_lotto_1 6.6x, cpu_lotto_308 21.1x, cpu_1thread_lotto_1 6.7x, cpu_1thread_lotto_308 8.8x
+  debito: 4096 simulazioni (22.1 min) + 15 min di addestramento; pareggio dopo gpu_lotto_1 6952, gpu_lotto_308 6904, cpu_lotto_1 8102, cpu_lotto_308 7221, cpu_1thread_lotto_1 8089, cpu_1thread_lotto_308 7763 interrogazioni
+  a parita' di accuratezza il pareggio cade dopo gpu_lotto_1 6952, gpu_lotto_308 6904, cpu_lotto_1 8102, cpu_lotto_308 7221, cpu_1thread_lotto_1 8089, cpu_1thread_lotto_308 7763 interrogazioni
+
+===== lithium_modulated  (50 campioni di test; rete: fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth)
+  surrogato, E0 contro i dati sugli stessi campioni (media sui semi):
+   dati           c_e 4.1e-03  c_s_n 2.4e-03  c_s_p 2.4e-03
+   per_direzione  c_e 2.7e-03  c_s_n 2.5e-03  c_s_p 2.8e-03
+   senza_x        c_e 3.0e-03  c_s_n 2.2e-03  c_s_p 2.2e-03
+  surrogato, interrogazione per campione (mediana) e accelerazione sul livello dei dati:
+   gpu_lotto_1              3.364 ms  ->    27.9x
+   gpu_lotto_32             1.351 ms  ->    69.6x
+   gpu_lotto_308            1.169 ms  ->    80.4x
+   cpu_lotto_1             48.804 ms  ->     1.9x
+   cpu_lotto_32            14.380 ms  ->     6.5x
+   cpu_lotto_308           15.323 ms  ->     6.1x
+   cpu_1thread_lotto_1     48.362 ms  ->     1.9x
+   cpu_1thread_lotto_32    24.426 ms  ->     3.8x
+   cpu_1thread_lotto_308    36.828 ms  ->     2.6x
+  solutore ai livelli: tempo per campione, E0 contro i dati, e se e' accurato quanto il surrogato 'dati' su tutti e tre i canali
+   DFN:x20:r60        94.0 ms   1.00 volte i dati   E0 0.0e+00 0.0e+00 0.0e+00   accurato quanto il surrogato
+   DFN:x20:r10        34.9 ms   0.37 volte i dati   E0 3.4e-03 9.3e-04 9.3e-03
+   DFN:x20:r20        44.3 ms   0.47 volte i dati   E0 1.0e-03 3.3e-04 2.8e-03
+   DFN:x20:r30        57.9 ms   0.62 volte i dati   E0 6.0e-04 2.2e-04 1.2e-03   accurato quanto il surrogato
+   DFN:x20:r120      164.7 ms   1.75 volte i dati   E0 1.2e-03 2.8e-04 5.8e-04   accurato quanto il surrogato
+   DFN:x40:r60       179.0 ms   1.90 volte i dati   E0 1.0e-03 2.2e-04 4.8e-04   accurato quanto il surrogato
+   DFN:x80:r60       366.5 ms   3.90 volte i dati   E0 1.2e-03 2.3e-04 5.0e-04   accurato quanto il surrogato
+   SPMe:x20:r60       16.0 ms   0.17 volte i dati   E0 3.7e-02 8.0e-02 1.2e-02
+   SPM:x20:r60         8.9 ms   0.09 volte i dati   E0 5.4e-01 8.0e-02 1.2e-02
+  a parita' di accuratezza: il solutore piu' economico e' DFN:x20:r30, 57.9 ms; il surrogato e' gpu_lotto_1 17.2x, gpu_lotto_308 49.5x, cpu_lotto_1 1.2x, cpu_lotto_308 3.8x, cpu_1thread_lotto_1 1.2x, cpu_1thread_lotto_308 1.6x
+  debito: 4096 simulazioni (6.4 min) + 15 min di addestramento; pareggio dopo gpu_lotto_1 14177, gpu_lotto_308 13842, cpu_lotto_1 28427, cpu_lotto_308 16331, cpu_1thread_lotto_1 28151, cpu_1thread_lotto_308 22473 interrogazioni
+  a parita' di accuratezza il pareggio cade dopo gpu_lotto_1 23567, gpu_lotto_308 22655, cpu_lotto_1 141397, cpu_lotto_308 30187, cpu_1thread_lotto_1 134829, cpu_1thread_lotto_308 61006 interrogazioni
+scritto risultati/efficienza_riassunto.json

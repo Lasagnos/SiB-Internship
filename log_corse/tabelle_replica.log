@@ -1,0 +1,94 @@
+scritto risultati/tab_allocazione.tex
+scritto risultati/tab_senzax.tex
+scritto risultati/tab_meccanismo.tex
+scritto risultati/tab_replica.tex
+
+LE CELLE (media su tutti i semi presenti; segno; t bilaterale sui semi nuovi)
+  allocazione sodium_constant uniforme c_e                                 -10.8%          n=11 p nuovi 0.001  E5
+  allocazione sodium_constant uniforme c_s_n                               +40.2%          n=11 p nuovi 0.000  P1
+  allocazione sodium_constant uniforme c_s_p                               +12.4%          n=11 p nuovi 0.007  P5
+  allocazione sodium_constant vettore unico c_e                            -26.8%          n=11 p nuovi 0.000  E3
+  allocazione sodium_constant vettore unico c_s_n                          +60.8%          n=11 p nuovi 0.000  P2
+  allocazione sodium_constant vettore unico c_s_p                          +29.6%          n=11 p nuovi 0.000  P6
+  allocazione sodium_constant per direzione c_e                            -28.0%          n=11 p nuovi 0.000  E1
+  allocazione sodium_constant per direzione c_s_n                          +30.1%          n=11 p nuovi 0.001  P3
+  allocazione sodium_constant per direzione c_s_p                          +17.9%          n=11 p nuovi 0.000  P7
+  allocazione sodium_constant globale c_e                                  -26.2%          n=11 p nuovi 0.000  E2
+  allocazione sodium_constant globale c_s_n                                +32.7%          n=11 p nuovi 0.000  P4
+  allocazione sodium_constant globale c_s_p                                +17.0%          n=11 p nuovi 0.000  P8
+  allocazione lithium_constant uniforme c_e                                 -7.3% *        n=11 p nuovi 0.007
+  allocazione lithium_constant uniforme c_s_n                              +10.7% dagger   n=11 p nuovi 0.395
+  allocazione lithium_constant uniforme c_s_p                               -5.0% dagger   n=11 p nuovi 0.458
+  allocazione lithium_constant vettore unico c_e                           -18.3%          n=11 p nuovi 0.000  E8
+  allocazione lithium_constant vettore unico c_s_n                         +21.5% dagger   n=11 p nuovi 0.149
+  allocazione lithium_constant vettore unico c_s_p                          -9.3% dagger   n=11 p nuovi 0.199
+  allocazione lithium_constant per direzione c_e                           -19.0%          n=11 p nuovi 0.000  E6
+  allocazione lithium_constant per direzione c_s_n                         +39.3% *        n=11 p nuovi 0.033
+  allocazione lithium_constant per direzione c_s_p                          -4.3% dagger   n=11 p nuovi 0.808
+  allocazione lithium_constant globale c_e                                 -18.3%          n=11 p nuovi 0.000  E7
+  allocazione lithium_constant globale c_s_n                               +33.3% dagger   n=11 p nuovi 0.055
+  allocazione lithium_constant globale c_s_p                                -8.1% dagger   n=11 p nuovi 0.095
+  senzax sodium_constant contro solo dati c_e                              -27.5%          n=11 p nuovi 0.000  E4
+  senzax sodium_constant contro solo dati c_s_n                            +18.2% ddagger  n=11 p nuovi 0.007  N1
+  senzax sodium_constant contro solo dati c_s_p                             +8.3% ddagger  n=11 p nuovi 0.017  N2
+  senzax sodium_constant contro uniforme c_e                               -18.6%          n=11 p nuovi 0.000  U5
+  senzax sodium_constant contro uniforme c_s_n                             -15.1%          n=11 p nuovi 0.002  X1
+  senzax sodium_constant contro uniforme c_s_p                              -3.6% ddagger  n=11 p nuovi 0.190  X2
+  senzax lithium_constant contro solo dati c_e                             -17.3%          n=11 p nuovi 0.000  E9
+  senzax lithium_constant contro solo dati c_s_n                           +24.9% dagger   n=11 p nuovi 0.061
+  senzax lithium_constant contro solo dati c_s_p                            -4.6% dagger   n=11 p nuovi 0.665
+  senzax lithium_constant contro uniforme c_e                              -10.7%          n=11 p nuovi 0.002  U6
+  senzax lithium_constant contro uniforme c_s_n                            +14.2% dagger   n=11 p nuovi 0.101
+  senzax lithium_constant contro uniforme c_s_p                             +0.8% dagger   n=11 p nuovi 0.716
+  senzax sodium_modulated contro solo dati c_e                             -31.6%          n= 3 
+  senzax sodium_modulated contro solo dati c_s_n                            +1.0% dagger   n= 3 
+  senzax sodium_modulated contro solo dati c_s_p                           -10.1%          n= 3 
+  senzax sodium_modulated contro uniforme c_e                              -20.7%          n= 3 
+  senzax sodium_modulated contro uniforme c_s_n                            -10.4% dagger   n= 3 
+  senzax sodium_modulated contro uniforme c_s_p                             -8.6% dagger   n= 3 
+  senzax lithium_modulated contro solo dati c_e                            -26.9%          n= 3 
+  senzax lithium_modulated contro solo dati c_s_n                          -10.6%          n= 3 
+  senzax lithium_modulated contro solo dati c_s_p                           +2.7%          n= 3 
+  senzax lithium_modulated contro uniforme c_e                              -8.9%          n= 3 
+  senzax lithium_modulated contro uniforme c_s_n                           +11.8%          n= 3 
+  senzax lithium_modulated contro uniforme c_s_p                            +6.3% dagger   n= 3 
+  meccanismo sodium_constant l2_rel_x                                       -4.5%          n=11 p nuovi 0.001
+  meccanismo lithium_constant l2_rel_x                                      -5.4%          n=11 p nuovi 0.006
+  meccanismo sodium_constant l2_rel_xx                                     -10.6%          n=11 p nuovi 0.000
+  meccanismo lithium_constant l2_rel_xx                                     -7.5%          n=11 p nuovi 0.001
+  meccanismo sodium_constant l2_rel_t                                      +17.4%          n=11 p nuovi 0.000
+  meccanismo lithium_constant l2_rel_t                                      +6.7%          n=11 p nuovi 0.015
+  meccanismo sodium_constant l2_rel_tt                                     +20.1%          n=11 p nuovi 0.000
+  meccanismo lithium_constant l2_rel_tt                                     +7.8%          n=11 p nuovi 0.000
+
+LETTURE DESCRITTIVE SU UNDICI SEMI (t bilaterale sui semi nuovi; nessuna correzione)
+ senza x contro le varianti concentrate (Delta per canale | media dei tre E0)
+   sodium_constant contro vettore unico          c_e   -0.6% (6/11 sotto, p=0.116)  c_s_n  -25.9% (11/11 sotto, p=0.000)  c_s_p  -16.2% (11/11 sotto, p=0.000)  | tre -17.3% (11/11 sotto, p=0.000)
+   sodium_constant contro per direzione          c_e   +0.7% (4/11 sotto, p=0.595)  c_s_n   -8.9% (11/11 sotto, p=0.002)  c_s_p   -8.0% (11/11 sotto, p=0.006)  | tre  -6.6% (11/11 sotto, p=0.001)
+   sodium_constant contro globale                c_e   -1.7% (6/11 sotto, p=0.074)  c_s_n  -10.9% (11/11 sotto, p=0.004)  c_s_p   -7.3% (9/11 sotto, p=0.035)  | tre  -7.6% (11/11 sotto, p=0.001)
+   sodium_modulated contro vettore unico         c_e   +1.1% (1/3 sotto, p=nan)  c_s_n  -21.8% (3/3 sotto, p=nan)  c_s_p  -18.3% (3/3 sotto, p=nan)  | tre -15.8% (3/3 sotto)
+   sodium_modulated contro per direzione         c_e   +5.6% (0/3 sotto, p=nan)  c_s_n   -9.8% (3/3 sotto, p=nan)  c_s_p  -13.0% (3/3 sotto, p=nan)  | tre  -8.0% (3/3 sotto)
+   sodium_modulated contro globale               c_e   +2.0% (0/3 sotto, p=nan)  c_s_n   -8.1% (2/3 sotto, p=nan)  c_s_p  -11.3% (3/3 sotto, p=nan)  | tre  -7.3% (3/3 sotto)
+   lithium_constant contro vettore unico         c_e   +1.2% (5/11 sotto, p=0.872)  c_s_n   +4.9% (6/11 sotto, p=0.505)  c_s_p   +5.9% (6/11 sotto, p=0.310)  | tre  +3.7% (3/11 sotto, p=0.105)
+   lithium_constant contro per direzione         c_e   +2.1% (5/11 sotto, p=0.423)  c_s_n   -8.7% (10/11 sotto, p=0.074)  c_s_p   -0.4% (5/11 sotto, p=0.731)  | tre  -3.5% (8/11 sotto, p=0.080)
+   lithium_constant contro globale               c_e   +1.3% (5/11 sotto, p=0.527)  c_s_n   -3.9% (7/11 sotto, p=0.219)  c_s_p   +3.7% (3/11 sotto, p=0.637)  | tre  -0.3% (7/11 sotto, p=0.576)
+   lithium_modulated contro vettore unico        c_e   +2.6% (0/3 sotto, p=nan)  c_s_n   -9.8% (3/3 sotto, p=nan)  c_s_p   -4.4% (2/3 sotto, p=nan)  | tre  -4.0% (2/3 sotto)
+   lithium_modulated contro per direzione        c_e   +7.5% (0/3 sotto, p=nan)  c_s_n   -8.8% (3/3 sotto, p=nan)  c_s_p   -6.0% (2/3 sotto, p=nan)  | tre  -2.7% (3/3 sotto)
+   lithium_modulated contro globale              c_e   +5.7% (0/3 sotto, p=nan)  c_s_n   -6.8% (3/3 sotto, p=nan)  c_s_p   -1.2% (2/3 sotto, p=nan)  | tre  -0.8% (3/3 sotto)
+ per direzione contro globale
+   Na c_e      -2.4%  10/11 sotto zero, p nuovi 0.002, IC t [-3.2; -1.6]
+   Na c_s_n    -2.0%  6/11 sotto zero, p nuovi 0.335, IC t [-5.4; +1.2]
+   Na c_s_p    +0.8%  5/11 sotto zero, p nuovi 0.230, IC t [-1.4; +2.9]
+   Li c_e      -0.7%  6/11 sotto zero, p nuovi 0.324, IC t [-1.7; +0.3]
+   Li c_s_n    +5.0%  2/11 sotto zero, p nuovi 0.004, IC t [-0.5; +10.1]
+   Li c_s_p    +4.2%  1/11 sotto zero, p nuovi 0.007, IC t [+1.8; +6.6]
+ le 96 colonne delle derivate (quattro varianti, due chimiche, tre canali, quattro derivate)
+   96 colonne: media fra -97.8% e -22.3%; 96 scendono in media; 96 scendono in tutti gli undici semi; 96 si separano dallo zero sui semi nuovi
+ i semi 0-2 contro i semi nuovi, braccio per braccio (E0 medio; t di Welch sui logaritmi)
+   36 confronti, 2 con p < 0.05 (attesi per caso 1.8); i nuovi sono piu' alti in 28
+     Na dati           c_s_n  semi 0-2 0.00200, nuovi 0.00176, p = 0.040
+     Na vettore unico  c_e    semi 0-2 0.00125, nuovi 0.00137, p = 0.043
+ le affermazioni della famiglia: i semi 0-2 contro i nuovi (t di Welch sui log-rapporti)
+   9 su 39 con p < 0.05: U2 (-23.4% -> -17.4%, p = 0.039), P2 (+34.5% -> +70.7%, p = 0.018), P3 (+10.6% -> +37.4%, p = 0.005), P4 (+15.9% -> +39.0%, p = 0.021), P6 (+14.6% -> +35.2%, p = 0.003), P7 (+6.8% -> +22.0%, p = 0.009), N1 (+2.6% -> +24.1%, p = 0.014), N2 (-1.3% -> +11.9%, p = 0.010), X2 (-7.6% -> -2.1%, p = 0.008)
+
+scritto risultati/tabelle_replica.json

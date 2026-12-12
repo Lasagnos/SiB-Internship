@@ -1,0 +1,114 @@
+pavimento_dati.py sha256 9b3d26ea656a
+
+===== sodium_constant: 308 campioni; riferimento x80 r240 a tolleranza stretta (PyBaMM 26.4.3)
+  parte               c_e      c_s_n      c_s_p
+  totale         5.79e-04   4.22e-03   2.81e-03
+  maglia         5.90e-04   4.28e-03   2.85e-03
+  solo_x         3.61e-04   1.11e-05   3.04e-05
+  solo_r         4.60e-04   4.28e-03   2.83e-03
+  tolleranza     1.80e-04   2.83e-04   2.03e-04
+  controllo      8.19e-05   1.69e-04   1.80e-04
+  pavimento per campione: mediana 4.20e-04 1.26e-03 1.04e-03  media 5.02e-04 2.77e-03 1.93e-03;  deriva della durata contro il dataset: mediana 5.7e-04, massimo 7.7e-03
+  durata contro il dataset per livello (mediana / massimo, campione): dati 9.6e-06/9.6e-05 (3388)  dati_stretta 2.5e-05/1.3e-04 (131)  x80 2.5e-05/1.3e-04 (131)  r240 5.7e-04/7.7e-03 (2877)  fine 5.7e-04/7.7e-03 (2877)
+  quota dell'errore quadratico del pavimento nei cinque campioni peggiori: c_e 0.292 c_s_n 0.275 c_s_p 0.213
+  campioni la cui durata si sposta di piu' di 1e-3 contro il riferimento: 108, con una quota dell'errore quadratico del pavimento di c_e 0.735 c_s_n 0.963 c_s_p 0.942
+  salti della durata oltre 1% fra due livelli: nessuno
+
+  bracci contro il pavimento totale, 308 campioni (banda del test dei segni 137-171); per canale: E0 del braccio (mediana fra semi), rapporto pavimento/braccio, campioni in cui il braccio batte i dati [verdetto; concordi braccio/dati/misti]
+  solo dati      (11 semi)  c_e 1.83e-03 x0.32   1/308 [dati; 0/305/3]   c_s_n 1.92e-03 x2.20 168/308 [pari; 141/111/56]   c_s_p 2.01e-03 x1.40 151/308 [pari; 126/140/42]
+  uniforme       (11 semi)  c_e 1.63e-03 x0.36   5/308 [dati; 2/287/19]   c_s_n 2.45e-03 x1.72 159/308 [pari; 121/108/79]   c_s_p 2.28e-03 x1.23 150/308 [pari; 102/116/90]
+  vettore unico  (11 semi)  c_e 1.34e-03 x0.43  15/308 [dati; 4/250/54]   c_s_n 2.91e-03 x1.45 136/308 [dati; 106/138/64]   c_s_p 2.58e-03 x1.09 138/308 [pari; 78/133/97]
+  per direzione  (11 semi)  c_e 1.31e-03 x0.44  12/308 [dati; 3/275/30]   c_s_n 2.29e-03 x1.84 159/308 [pari; 119/114/75]   c_s_p 2.41e-03 x1.17 142/308 [pari; 90/127/91]
+  globale        (11 semi)  c_e 1.33e-03 x0.44  11/308 [dati; 4/268/36]   c_s_n 2.33e-03 x1.81 156/308 [pari; 125/118/65]   c_s_p 2.35e-03 x1.20 149/308 [pari; 101/118/89]
+  senza x        (11 semi)  c_e 1.33e-03 x0.44  12/308 [dati; 4/266/38]   c_s_n 2.10e-03 x2.01 163/308 [pari; 132/118/58]   c_s_p 2.18e-03 x1.29 154/308 [pari; 117/126/65]
+
+===== lithium_constant: 308 campioni; riferimento x80 r240 a tolleranza stretta (PyBaMM 26.4.3)
+  parte               c_e      c_s_n      c_s_p
+  totale         9.26e-04   1.53e-04   1.96e-04
+  maglia         9.12e-04   4.73e-05   1.58e-04
+  solo_x         9.12e-04   4.72e-05   2.34e-05
+  solo_r         5.86e-06   1.32e-05   1.64e-04
+  tolleranza     1.44e-04   1.48e-04   1.22e-04
+  controllo      3.66e-05   3.70e-05   4.76e-05
+  pavimento per campione: mediana 6.61e-04 1.27e-04 7.31e-05  media 7.56e-04 1.40e-04 1.31e-04;  deriva della durata contro il dataset: mediana 7.3e-06, massimo 7.8e-05
+  durata contro il dataset per livello (mediana / massimo, campione): dati 2.6e-10/6.2e-06 (1127)  dati_stretta 5.6e-07/1.3e-05 (1372)  x80 5.9e-06/2.8e-05 (1178)  r240 1.7e-06/7.6e-05 (2641)  fine 7.3e-06/7.8e-05 (2641)
+  quota dell'errore quadratico del pavimento nei cinque campioni peggiori: c_e 0.163 c_s_n 0.126 c_s_p 0.253
+  campioni la cui durata si sposta di piu' di 1e-3 contro il riferimento: 0, con una quota dell'errore quadratico del pavimento di c_e 0.000 c_s_n 0.000 c_s_p 0.000
+  salti della durata oltre 1% fra due livelli: nessuno
+
+  bracci contro il pavimento totale, 308 campioni (banda del test dei segni 137-171); per canale: E0 del braccio (mediana fra semi), rapporto pavimento/braccio, campioni in cui il braccio batte i dati [verdetto; concordi braccio/dati/misti]
+  solo dati      (11 semi)  c_e 1.34e-03 x0.69  79/308 [dati; 33/190/85]   c_s_n 1.35e-03 x0.11   1/308 [dati; 0/305/3]   c_s_p 1.76e-03 x0.11   0/308 [dati; 0/308/0]
+  uniforme       (11 semi)  c_e 1.26e-03 x0.73 107/308 [dati; 38/124/146]   c_s_n 1.36e-03 x0.11   2/308 [dati; 1/296/11]   c_s_p 1.58e-03 x0.12   0/308 [dati; 0/305/3]
+  vettore unico  (11 semi)  c_e 1.07e-03 x0.86 126/308 [dati; 49/114/145]   c_s_n 1.54e-03 x0.10   1/308 [dati; 0/304/4]   c_s_p 1.53e-03 x0.13   0/308 [dati; 0/308/0]
+  per direzione  (11 semi)  c_e 1.09e-03 x0.85 124/308 [dati; 51/118/139]   c_s_n 1.83e-03 x0.08   1/308 [dati; 0/299/9]   c_s_p 1.61e-03 x0.12   0/308 [dati; 0/308/0]
+  globale        (11 semi)  c_e 1.11e-03 x0.84 128/308 [dati; 47/119/142]   c_s_n 1.70e-03 x0.09   1/308 [dati; 0/300/8]   c_s_p 1.56e-03 x0.13   0/308 [dati; 0/308/0]
+  senza x        (11 semi)  c_e 1.11e-03 x0.84 123/308 [dati; 47/122/139]   c_s_n 1.61e-03 x0.10   1/308 [dati; 0/304/4]   c_s_p 1.67e-03 x0.12   0/308 [dati; 0/308/0]
+
+===== sodium_modulated: 308 campioni; riferimento x80 r240 a tolleranza stretta (PyBaMM 26.4.3)
+  parte               c_e      c_s_n      c_s_p
+  totale         1.67e-02   2.08e-02   1.22e-02
+  maglia         1.84e-02   2.28e-02   1.36e-02
+  solo_x         3.65e-04   2.28e-05   3.68e-05
+  solo_r         1.84e-02   2.28e-02   1.36e-02
+  tolleranza     7.99e-03   9.38e-03   5.98e-03
+  controllo      3.65e-04   4.97e-04   4.29e-04
+  pavimento per campione: mediana 1.10e-03 1.42e-03 1.24e-03  media 3.57e-03 5.32e-03 3.24e-03;  deriva della durata contro il dataset: mediana 5.6e-04, massimo 9.8e-02
+  durata contro il dataset per livello (mediana / massimo, campione): dati 6.3e-05/6.4e-04 (3543)  dati_stretta 8.9e-05/4.3e-02 (3014)  x80 8.8e-05/4.3e-02 (3014)  r240 5.6e-04/9.8e-02 (3002)  fine 5.6e-04/9.8e-02 (3002)
+  quota dell'errore quadratico del pavimento nei cinque campioni peggiori: c_e 0.964 c_s_n 0.943 c_s_p 0.948
+  campioni la cui durata si sposta di piu' di 1e-3 contro il riferimento: 101, con una quota dell'errore quadratico del pavimento di c_e 0.995 c_s_n 0.997 c_s_p 0.995
+    quota di ciascuna parte del pavimento in ciascun campione con un salto (c_e, c_s_n, c_s_p):
+      298: totale 0.012/0.070/0.103  maglia 0.010/0.058/0.082  solo_x 0.003/0.002/0.002  solo_r 0.010/0.058/0.082  tolleranza 0.000/0.000/0.000  controllo 0.001/0.001/0.001
+      583: totale 0.007/0.112/0.168  maglia 0.005/0.093/0.134  solo_x 0.000/0.001/0.000  solo_r 0.005/0.093/0.134  tolleranza 0.000/0.000/0.000  controllo 0.000/0.000/0.000
+      1896: totale 0.007/0.013/0.016  maglia 0.006/0.011/0.012  solo_x 0.007/0.048/0.005  solo_r 0.006/0.011/0.012  tolleranza 0.000/0.000/0.000  controllo 0.005/0.011/0.007
+      3002: totale 0.931/0.741/0.656  maglia 0.764/0.617/0.524  solo_x 0.010/0.070/0.020  solo_r 0.765/0.617/0.524  tolleranza 0.000/0.000/0.000  controllo 0.021/0.035/0.006
+      3014: totale 0.007/0.005/0.006  maglia 0.184/0.172/0.207  solo_x 0.003/0.012/0.005  solo_r 0.185/0.172/0.207  tolleranza 0.996/0.996/0.994  controllo 0.094/0.075/0.039
+  salti della durata oltre 1% fra due livelli: 5 campioni
+    campione 298 (durata 5563 s; pavimento 0.038 0.104 0.081): dataset->dati_stretta -1 s (-0.00 periodi)  dati_stretta->x80 +0 s (+0.00 periodi)  dati_stretta->r240 -207 s (-0.52 periodi)  dati_stretta->fine -207 s (-0.52 periodi)  dataset->fine -207 s (-0.52 periodi)
+    campione 583 (durata 26106 s; pavimento 0.019 0.115 0.088): dataset->dati_stretta -5 s (-0.00 periodi)  dati_stretta->x80 +0 s (+0.00 periodi)  dati_stretta->r240 -1124 s (-0.25 periodi)  dati_stretta->fine -1123 s (-0.25 periodi)  dataset->fine -1128 s (-0.25 periodi)
+    campione 1896 (durata 4115 s; pavimento 0.029 0.051 0.032): dataset->dati_stretta +1 s (+0.00 periodi)  dati_stretta->x80 +0 s (+0.00 periodi)  dati_stretta->r240 -50 s (-0.07 periodi)  dati_stretta->fine -50 s (-0.07 periodi)  dataset->fine -49 s (-0.07 periodi)
+    campione 3002 (durata 7275 s; pavimento 0.319 0.339 0.187): dataset->dati_stretta +1 s (+0.00 periodi)  dati_stretta->x80 +0 s (+0.00 periodi)  dati_stretta->r240 -715 s (-0.70 periodi)  dati_stretta->fine -715 s (-0.70 periodi)  dataset->fine -714 s (-0.70 periodi)
+    campione 3014 (durata 5773 s; pavimento 0.022 0.032 0.018): dataset->dati_stretta +249 s (+0.71 periodi)  dati_stretta->x80 +0 s (+0.00 periodi)  dati_stretta->r240 -276 s (-0.79 periodi)  dati_stretta->fine -276 s (-0.79 periodi)  dataset->fine -27 s (-0.08 periodi)
+
+  bracci contro il pavimento totale, 308 campioni (banda del test dei segni 137-171); per canale: E0 del braccio (mediana fra semi), rapporto pavimento/braccio, campioni in cui il braccio batte i dati [verdetto; concordi braccio/dati/misti]
+  solo dati      ( 3 semi)  c_e 4.90e-03 x3.41  40/308 [dati; 37/265/6]   c_s_n 4.81e-03 x4.33  85/308 [dati; 76/216/16]   c_s_p 6.18e-03 x1.97  41/308 [dati; 32/259/17]
+                 nei 5 campioni con un salto: quota del braccio 0.069 0.043 0.057; senza di loro pavimento/braccio 3.20e-03/4.77e-03 5.08e-03/4.75e-03 2.79e-03/6.06e-03
+  uniforme       ( 3 semi)  c_e 4.04e-03 x4.13  58/308 [dati; 47/240/21]   c_s_n 5.39e-03 x3.86  81/308 [dati; 56/200/52]   c_s_p 6.05e-03 x2.01  42/308 [dati; 28/243/37]
+                 nei 5 campioni con un salto: quota del braccio 0.063 0.035 0.043; senza di loro pavimento/braccio 3.20e-03/3.92e-03 5.08e-03/5.32e-03 2.79e-03/5.95e-03
+  vettore unico  ( 3 semi)  c_e 3.26e-03 x5.12  82/308 [dati; 71/215/22]   c_s_n 6.41e-03 x3.25  65/308 [dati; 48/225/35]   c_s_p 6.80e-03 x1.79  37/308 [dati; 23/255/30]
+                 nei 5 campioni con un salto: quota del braccio 0.054 0.042 0.037; senza di loro pavimento/braccio 3.20e-03/3.19e-03 5.08e-03/6.31e-03 2.79e-03/6.65e-03
+  per direzione  ( 3 semi)  c_e 3.10e-03 x5.39  83/308 [dati; 73/213/22]   c_s_n 5.34e-03 x3.90  82/308 [dati; 65/211/32]   c_s_p 6.35e-03 x1.92  45/308 [dati; 29/246/33]
+                 nei 5 campioni con un salto: quota del braccio 0.056 0.042 0.039; senza di loro pavimento/braccio 3.20e-03/3.04e-03 5.08e-03/5.27e-03 2.79e-03/6.27e-03
+  globale        ( 3 semi)  c_e 3.20e-03 x5.21  82/308 [dati; 70/216/22]   c_s_n 5.33e-03 x3.91  90/308 [dati; 72/205/31]   c_s_p 6.21e-03 x1.96  56/308 [dati; 34/236/38]
+                 nei 5 campioni con un salto: quota del braccio 0.064 0.035 0.044; senza di loro pavimento/braccio 3.20e-03/3.13e-03 5.08e-03/5.27e-03 2.79e-03/6.10e-03
+  senza x        ( 3 semi)  c_e 3.26e-03 x5.13  80/308 [dati; 66/222/20]   c_s_n 4.65e-03 x4.48  89/308 [dati; 75/202/31]   c_s_p 5.47e-03 x2.22  51/308 [dati; 42/236/30]
+                 nei 5 campioni con un salto: quota del braccio 0.073 0.049 0.035; senza di loro pavimento/braccio 3.20e-03/3.18e-03 5.08e-03/4.57e-03 2.79e-03/5.42e-03
+
+===== lithium_modulated: 308 campioni; riferimento x80 r240 a tolleranza stretta (PyBaMM 26.4.3)
+  parte               c_e      c_s_n      c_s_p
+  totale         1.39e-03   1.90e-04   4.63e-04
+  maglia         1.13e-03   7.18e-05   3.41e-04
+  solo_x         1.12e-03   5.13e-05   2.83e-05
+  solo_r         1.75e-04   5.26e-05   3.51e-04
+  tolleranza     7.85e-04   1.81e-04   3.54e-04
+  controllo      6.33e-04   1.74e-04   3.58e-04
+  pavimento per campione: mediana 9.52e-04 1.42e-04 2.32e-04  media 1.13e-03 1.62e-04 3.35e-04;  deriva della durata contro il dataset: mediana 4.9e-05, massimo 6.1e-04
+  durata contro il dataset per livello (mediana / massimo, campione): dati 6.6e-08/1.1e-03 (3077)  dati_stretta 4.7e-05/6.2e-04 (1216)  x80 4.9e-05/6.3e-04 (1216)  r240 5.0e-05/6.0e-04 (1216)  fine 4.9e-05/6.1e-04 (1216)
+  quota dell'errore quadratico del pavimento nei cinque campioni peggiori: c_e 0.173 c_s_n 0.249 c_s_p 0.270
+  campioni la cui durata si sposta di piu' di 1e-3 contro il riferimento: 0, con una quota dell'errore quadratico del pavimento di c_e 0.000 c_s_n 0.000 c_s_p 0.000
+  salti della durata oltre 1% fra due livelli: nessuno
+
+  bracci contro il pavimento totale, 308 campioni (banda del test dei segni 137-171); per canale: E0 del braccio (mediana fra semi), rapporto pavimento/braccio, campioni in cui il braccio batte i dati [verdetto; concordi braccio/dati/misti]
+  solo dati      ( 3 semi)  c_e 4.09e-03 x0.34   2/308 [dati; 0/306/2]   c_s_n 2.98e-03 x0.06   0/308 [dati; 0/308/0]   c_s_p 2.91e-03 x0.16   0/308 [dati; 0/308/0]
+  uniforme       ( 3 semi)  c_e 3.35e-03 x0.42   7/308 [dati; 4/296/8]   c_s_n 2.52e-03 x0.08   0/308 [dati; 0/308/0]   c_s_p 2.95e-03 x0.16   0/308 [dati; 0/307/1]
+  vettore unico  ( 3 semi)  c_e 2.86e-03 x0.49  16/308 [dati; 9/282/17]   c_s_n 2.91e-03 x0.07   0/308 [dati; 0/308/0]   c_s_p 3.03e-03 x0.15   0/308 [dati; 0/308/0]
+  per direzione  ( 3 semi)  c_e 2.74e-03 x0.51  16/308 [dati; 8/283/17]   c_s_n 2.97e-03 x0.06   0/308 [dati; 0/308/0]   c_s_p 3.17e-03 x0.15   0/308 [dati; 0/308/0]
+  globale        ( 3 semi)  c_e 2.81e-03 x0.50  15/308 [dati; 8/283/17]   c_s_n 2.93e-03 x0.06   0/308 [dati; 0/308/0]   c_s_p 2.96e-03 x0.16   0/308 [dati; 0/308/0]
+  senza x        ( 3 semi)  c_e 2.91e-03 x0.48   8/308 [dati; 3/290/15]   c_s_n 2.65e-03 x0.07   0/308 [dati; 0/308/0]   c_s_p 3.03e-03 x0.15   0/308 [dati; 0/308/0]
+
+previsioni (fissate il 6 dicembre 2026, testata di questo script):
+  V1: CADE  {'rapporti': [2.198723119028487, 1.3964971762281628]}
+  V2: CADE  {'rapporti': [0.3159939620780483, 0.6898106192477367, 3.4088921974713244, 0.3409203801361292]}
+  V3: REGGE  {'rapporti': [0.11389702138350417, 0.11185705608252117]}
+  V4: CADE  {'tolleranza_e_maglia': [0.000785166197440415, 0.0011334245593454364]}
+
+scritto risultati/pavimento_dati.json (sha256 6f0db8e14ba1)

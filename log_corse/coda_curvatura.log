@@ -1,0 +1,254 @@
+=== diagnosi della curvatura dei solidi, avviata Sun Nov 15 12:21:21 AM CET 2026 ===
+105 checkpoint, valutazione su cuda con TF32 spento
+fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.031, c_s_p 1.332 (uguali a valutazione.py)
+fno_lithium_constant_dati_s1_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.046, c_s_p 1.450 (uguali a valutazione.py)
+fno_lithium_constant_dati_s2_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.030, c_s_p 1.263 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.009 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.013 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.999, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.009 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.984 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w0.0013_fp32_finale.pth: rapporto c_s_n 1.031, c_s_p 1.283 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w0.0051_fp32_finale.pth: rapporto c_s_n 1.031, c_s_p 1.276 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w0.021_fp32_finale.pth: rapporto c_s_n 1.029, c_s_p 1.257 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w0.084_fp32_finale.pth: rapporto c_s_n 1.043, c_s_p 1.432 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w0.34_fp32_finale.pth: rapporto c_s_n 1.066, c_s_p 1.454 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s0_n2455_e400_w1.3_fp32_finale.pth: rapporto c_s_n 1.095, c_s_p 1.488 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w0.0013_fp32_finale.pth: rapporto c_s_n 1.041, c_s_p 1.328 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w0.0051_fp32_finale.pth: rapporto c_s_n 1.039, c_s_p 1.301 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w0.021_fp32_finale.pth: rapporto c_s_n 1.045, c_s_p 1.305 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w0.084_fp32_finale.pth: rapporto c_s_n 1.046, c_s_p 1.404 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w0.34_fp32_finale.pth: rapporto c_s_n 1.055, c_s_p 1.508 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s1_n2455_e400_w1.3_fp32_finale.pth: rapporto c_s_n 1.070, c_s_p 1.589 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w0.0013_fp32_finale.pth: rapporto c_s_n 1.030, c_s_p 1.243 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w0.0051_fp32_finale.pth: rapporto c_s_n 1.032, c_s_p 1.320 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w0.021_fp32_finale.pth: rapporto c_s_n 1.027, c_s_p 1.358 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w0.084_fp32_finale.pth: rapporto c_s_n 1.038, c_s_p 1.456 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w0.34_fp32_finale.pth: rapporto c_s_n 1.062, c_s_p 1.734 (uguali a valutazione.py)
+fno_lithium_constant_residuo_s2_n2455_e400_w1.3_fp32_finale.pth: rapporto c_s_n 1.089, c_s_p 1.493 (uguali a valutazione.py)
+fno_lithium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 1.079, c_s_p 1.634 (uguali a valutazione.py)
+fno_lithium_modulated_dati_s1_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 1.108, c_s_p 1.840 (uguali a valutazione.py)
+fno_lithium_modulated_dati_s2_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 1.090, c_s_p 1.729 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.943 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.944 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s0_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 1.024 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.959 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s0_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.986 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 0.997, c_s_p 0.942 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 0.997, c_s_p 0.944 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s1_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 1.002 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.956 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s1_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.942 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.944 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s2_n2455_e400_dcanale_pdx0.912-0.085-0.003_pdt0.819-0.094-0.088_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.996 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 0.998, c_s_p 0.954 (uguali a valutazione.py)
+fno_lithium_modulated_h1_s2_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.976 (uguali a valutazione.py)
+fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth: rapporto c_s_n 3.149, c_s_p 1.111 (uguali a valutazione.py)
+fno_sodium_constant_dati_s1_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.941, c_s_p 1.110 (uguali a valutazione.py)
+fno_sodium_constant_dati_s2_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.919, c_s_p 1.094 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_dxnodale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.969 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.981, c_s_p 0.962 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.151, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.019, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_dxnodale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.973 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.963 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.182, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.015, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_dxnodale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.976 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.140, c_s_p 0.971 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.013, c_s_p 0.973 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w0.0015_fp32_finale.pth: rapporto c_s_n 2.808, c_s_p 1.075 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w0.0062_fp32_finale.pth: rapporto c_s_n 2.552, c_s_p 1.068 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w0.025_fp32_finale.pth: rapporto c_s_n 2.385, c_s_p 1.045 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w0.1_fp32_finale.pth: rapporto c_s_n 2.365, c_s_p 1.069 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w0.4_fp32_finale.pth: rapporto c_s_n 2.482, c_s_p 1.088 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s0_n2455_e400_w1.6_fp32_finale.pth: rapporto c_s_n 2.527, c_s_p 1.141 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w0.0015_fp32_finale.pth: rapporto c_s_n 2.641, c_s_p 1.072 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w0.0062_fp32_finale.pth: rapporto c_s_n 2.557, c_s_p 1.053 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w0.025_fp32_finale.pth: rapporto c_s_n 2.299, c_s_p 1.042 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w0.1_fp32_finale.pth: rapporto c_s_n 2.231, c_s_p 1.037 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w0.4_fp32_finale.pth: rapporto c_s_n 2.353, c_s_p 1.092 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s1_n2455_e400_w1.6_fp32_finale.pth: rapporto c_s_n 2.452, c_s_p 1.122 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w0.0015_fp32_finale.pth: rapporto c_s_n 2.517, c_s_p 1.047 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w0.0062_fp32_finale.pth: rapporto c_s_n 2.340, c_s_p 1.038 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w0.025_fp32_finale.pth: rapporto c_s_n 2.168, c_s_p 1.035 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w0.1_fp32_finale.pth: rapporto c_s_n 2.314, c_s_p 1.031 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w0.4_fp32_finale.pth: rapporto c_s_n 2.213, c_s_p 1.055 (uguali a valutazione.py)
+fno_sodium_constant_residuo_s2_n2455_e400_w1.6_fp32_finale.pth: rapporto c_s_n 2.399, c_s_p 1.149 (uguali a valutazione.py)
+fno_sodium_modulated_dati_s0_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 4.321, c_s_p 1.445 (uguali a valutazione.py)
+fno_sodium_modulated_dati_s1_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 4.088, c_s_p 1.441 (uguali a valutazione.py)
+fno_sodium_modulated_dati_s2_n2455_e400_ic_fp32_finale.pth: rapporto c_s_n 3.900, c_s_p 1.382 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s0_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 1.023, c_s_p 0.964 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 1.032, c_s_p 0.944 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s0_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth: rapporto c_s_n 1.387, c_s_p 0.944 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s0_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 1.150, c_s_p 0.951 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s0_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.280, c_s_p 0.959 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s1_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 1.016, c_s_p 0.960 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 1.030, c_s_p 0.942 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s1_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth: rapporto c_s_n 1.392, c_s_p 0.947 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s1_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 1.129, c_s_p 0.952 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s1_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.265, c_s_p 0.960 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s2_n2455_e400_dcanale_ic_fp32_finale.pth: rapporto c_s_n 1.022, c_s_p 0.959 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pd8-1-1_ic_fp32_finale.pth: rapporto c_s_n 1.015, c_s_p 0.942 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s2_n2455_e400_dcanale_pdx0.948-0.003-0.049_pdt0.582-0.258-0.161_ic_fp32_finale.pth: rapporto c_s_n 1.347, c_s_p 0.944 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s2_n2455_e400_dglobale_ic_fp32_finale.pth: rapporto c_s_n 1.131, c_s_p 0.949 (uguali a valutazione.py)
+fno_sodium_modulated_h1_s2_n2455_e400_dglobale_qt0.8_ic_fp32_finale.pth: rapporto c_s_n 1.234, c_s_p 0.956 (uguali a valutazione.py)
+
+salvato in risultati/diagnosi_curvatura.json
+
+chimica/profilo/n  braccio            canale  rapp.  se-scorr. corr(e,v)  bordi (unif.)  sopra-soglia(k^4)  curv.vera  curv.err  campo.err
+li/con/2455  dati               c_s_n    1.04     1.04     -0.00  0.61 (0.22)        0.83 (k>10.3)   0.000328  8.94e-05  0.000819   [3 semi]
+li/con/2455  dati               c_s_p    1.35     1.38     -0.05  0.53 (0.22)        0.82 (k>10.3)   9.95e-05   9.5e-05   0.00084   [3 semi]
+li/con/2455  h1 globale         c_s_n    1.00     1.00     -0.02  0.55 (0.22)        0.56 (k>10.3)   0.000328  1.28e-05  0.000891   [3 semi]
+li/con/2455  h1 globale         c_s_p    0.98     1.03     -0.18  0.47 (0.22)        0.55 (k>10.3)   9.95e-05  2.29e-05  0.000702   [3 semi]
+li/con/2455  h1 per direzione   c_s_n    1.00     1.00     -0.02  0.57 (0.22)        0.58 (k>10.3)   0.000328  1.37e-05  0.000972   [3 semi]
+li/con/2455  h1 per direzione   c_s_p    1.01     1.05     -0.13  0.51 (0.22)        0.64 (k>10.3)   9.95e-05  3.24e-05  0.000716   [3 semi]
+li/con/2455  h1 uniforme        c_s_n    1.00     1.00     -0.03  0.51 (0.22)        0.48 (k>10.3)   0.000328  9.23e-06  0.000801   [3 semi]
+li/con/2455  h1 uniforme        c_s_p    0.98     1.02     -0.20  0.44 (0.22)        0.52 (k>10.3)   9.95e-05  2.03e-05  0.000757   [3 semi]
+li/con/2455  h1 vettore unico   c_s_n    1.00     1.00     -0.02  0.53 (0.22)        0.55 (k>10.3)   0.000328  1.32e-05  0.000871   [3 semi]
+li/con/2455  h1 vettore unico   c_s_p    0.98     1.02     -0.19  0.45 (0.22)        0.52 (k>10.3)   9.95e-05  2.07e-05  0.000702   [3 semi]
+li/con/2455  residuo [w=0.0013] c_s_n    1.03     1.03     -0.00  0.69 (0.22)        0.84 (k>10.3)   0.000328  8.62e-05  0.000874   [3 semi]
+li/con/2455  residuo [w=0.0013] c_s_p    1.28     1.33     -0.06  0.67 (0.22)        0.80 (k>10.3)   9.95e-05  8.64e-05  0.000897   [3 semi]
+li/con/2455  residuo [w=0.0051] c_s_n    1.03     1.03     +0.00  0.76 (0.22)        0.82 (k>10.3)   0.000328  8.54e-05  0.000842   [3 semi]
+li/con/2455  residuo [w=0.0051] c_s_p    1.30     1.34     -0.06  0.74 (0.22)        0.80 (k>10.3)   9.95e-05  8.86e-05  0.000854   [3 semi]
+li/con/2455  residuo [w=0.021]  c_s_n    1.03     1.03     +0.00  0.74 (0.22)        0.82 (k>10.3)   0.000328  8.46e-05  0.000986   [3 semi]
+li/con/2455  residuo [w=0.021]  c_s_p    1.31     1.35     -0.06  0.74 (0.22)        0.80 (k>10.3)   9.95e-05  8.96e-05  0.000938   [3 semi]
+li/con/2455  residuo [w=0.084]  c_s_n    1.04     1.04     -0.00  0.77 (0.22)        0.82 (k>10.3)   0.000328  9.65e-05   0.00104   [3 semi]
+li/con/2455  residuo [w=0.084]  c_s_p    1.43     1.47     -0.06  0.75 (0.22)        0.81 (k>10.3)   9.95e-05  0.000107  0.000892   [3 semi]
+li/con/2455  residuo [w=0.34]   c_s_n    1.06     1.06     -0.00  0.77 (0.22)        0.76 (k>10.3)   0.000328  0.000116   0.00118   [3 semi]
+li/con/2455  residuo [w=0.34]   c_s_p    1.56     1.61     -0.06  0.78 (0.22)        0.79 (k>10.3)   9.95e-05  0.000125   0.00089   [3 semi]
+li/con/2455  residuo [w=1.3]    c_s_n    1.08     1.09     -0.01  0.79 (0.22)        0.69 (k>10.3)   0.000328  0.000142   0.00135   [3 semi]
+li/con/2455  residuo [w=1.3]    c_s_p    1.52     1.58     -0.07  0.73 (0.22)        0.69 (k>10.3)   9.95e-05  0.000121  0.000948   [3 semi]
+li/mod/2455  dati [corrente]    c_s_n    1.09     1.10     -0.02  0.63 (0.22)        0.72 (k>10.3)   0.000343  0.000158   0.00175   [3 semi]
+li/mod/2455  dati [corrente]    c_s_p    1.73     1.81     -0.09  0.61 (0.22)        0.70 (k>10.3)   0.000108  0.000163   0.00141   [3 semi]
+li/mod/2455  h1 globale [corrente, qt=0.8] c_s_n    1.00     1.01     -0.05  0.58 (0.22)        0.49 (k>10.3)   0.000343  3.61e-05   0.00169   [3 semi]
+li/mod/2455  h1 globale [corrente, qt=0.8] c_s_p    0.98     1.10     -0.27  0.63 (0.22)        0.54 (k>10.3)   0.000108  4.95e-05   0.00154   [3 semi]
+li/mod/2455  h1 globale [corrente] c_s_n    1.00     1.00     -0.06  0.54 (0.22)        0.44 (k>10.3)   0.000343  2.76e-05   0.00168   [3 semi]
+li/mod/2455  h1 globale [corrente] c_s_p    0.96     1.08     -0.31  0.64 (0.22)        0.53 (k>10.3)   0.000108  4.39e-05   0.00146   [3 semi]
+li/mod/2455  h1 per direzione [corrente] c_s_n    1.00     1.00     -0.07  0.56 (0.22)        0.45 (k>10.3)   0.000343  3.14e-05   0.00171   [3 semi]
+li/mod/2455  h1 per direzione [corrente] c_s_p    1.01     1.13     -0.25  0.63 (0.22)        0.54 (k>10.3)   0.000108  5.66e-05   0.00154   [3 semi]
+li/mod/2455  h1 uniforme [corrente] c_s_n    1.00     1.00     -0.07  0.54 (0.22)        0.43 (k>10.3)   0.000343  1.96e-05    0.0014   [3 semi]
+li/mod/2455  h1 uniforme [corrente] c_s_p    0.94     1.06     -0.34  0.65 (0.22)        0.53 (k>10.3)   0.000108  3.91e-05   0.00137   [3 semi]
+li/mod/2455  h1 vettore unico [corrente] c_s_n    1.00     1.00     -0.07  0.55 (0.22)        0.43 (k>10.3)   0.000343  2.98e-05   0.00175   [3 semi]
+li/mod/2455  h1 vettore unico [corrente] c_s_p    0.94     1.07     -0.33  0.65 (0.22)        0.53 (k>10.3)   0.000108  3.98e-05   0.00152   [3 semi]
+so/con/2455  dati               c_s_n    3.00     3.02     -0.01  0.59 (0.22)        0.80 (k>10.3)   6.52e-05  0.000186   0.00101   [3 semi]
+so/con/2455  dati               c_s_p    1.11     1.21     -0.18  0.51 (0.22)        0.75 (k>10.3)   0.000328  0.000222   0.00114   [3 semi]
+so/con/2455  h1 globale         c_s_n    1.02     1.07     -0.15  0.43 (0.22)        0.58 (k>10.3)   6.52e-05  2.51e-05   0.00117   [3 semi]
+so/con/2455  h1 globale         c_s_p    0.97     1.05     -0.26  0.34 (0.22)        0.69 (k>10.3)   0.000328  0.000108   0.00123   [3 semi]
+so/con/2455  h1 per direzione   c_s_n    1.16     1.21     -0.09  0.58 (0.22)        0.64 (k>10.3)   6.52e-05  4.45e-05   0.00112   [3 semi]
+so/con/2455  h1 per direzione   c_s_p    0.97     1.06     -0.27  0.35 (0.22)        0.66 (k>10.3)   0.000328  0.000114   0.00122   [3 semi]
+so/con/2455  h1 uniforme [nodali] c_s_n    0.98     1.04     -0.21  0.31 (0.22)        0.53 (k>10.3)   6.52e-05  1.75e-05   0.00135   [3 semi]
+so/con/2455  h1 uniforme [nodali] c_s_p    0.97     1.05     -0.26  0.32 (0.22)        0.73 (k>10.3)   0.000328    0.0001   0.00123   [3 semi]
+so/con/2455  h1 uniforme        c_s_n    0.98     1.04     -0.21  0.31 (0.22)        0.54 (k>10.3)   6.52e-05  1.75e-05    0.0013   [3 semi]
+so/con/2455  h1 uniforme        c_s_p    0.97     1.05     -0.25  0.33 (0.22)        0.70 (k>10.3)   0.000328  0.000104   0.00122   [3 semi]
+so/con/2455  h1 vettore unico   c_s_n    0.98     1.04     -0.21  0.33 (0.22)        0.56 (k>10.3)   6.52e-05   1.8e-05   0.00136   [3 semi]
+so/con/2455  h1 vettore unico   c_s_p    0.96     1.06     -0.28  0.34 (0.22)        0.65 (k>10.3)   0.000328  0.000113    0.0013   [3 semi]
+so/con/2455  residuo [w=0.0015] c_s_n    2.66     2.68     -0.02  0.75 (0.22)        0.79 (k>10.3)   6.52e-05  0.000162   0.00106   [3 semi]
+so/con/2455  residuo [w=0.0015] c_s_p    1.06     1.17     -0.20  0.56 (0.22)        0.72 (k>10.3)   0.000328    0.0002   0.00118   [3 semi]
+so/con/2455  residuo [w=0.0062] c_s_n    2.48     2.50     -0.02  0.79 (0.22)        0.77 (k>10.3)   6.52e-05   0.00015   0.00105   [3 semi]
+so/con/2455  residuo [w=0.0062] c_s_p    1.05     1.16     -0.20  0.58 (0.22)        0.71 (k>10.3)   0.000328  0.000194   0.00117   [3 semi]
+so/con/2455  residuo [w=0.025]  c_s_n    2.28     2.31     -0.02  0.78 (0.22)        0.71 (k>10.3)   6.52e-05  0.000136   0.00109   [3 semi]
+so/con/2455  residuo [w=0.025]  c_s_p    1.04     1.15     -0.21  0.58 (0.22)        0.68 (k>10.3)   0.000328  0.000187   0.00122   [3 semi]
+so/con/2455  residuo [w=0.1]    c_s_n    2.30     2.34     -0.04  0.79 (0.22)        0.69 (k>10.3)   6.52e-05  0.000138    0.0012   [3 semi]
+so/con/2455  residuo [w=0.1]    c_s_p    1.05     1.16     -0.22  0.59 (0.22)        0.65 (k>10.3)   0.000328  0.000193   0.00133   [3 semi]
+so/con/2455  residuo [w=0.4]    c_s_n    2.35     2.39     -0.05  0.77 (0.22)        0.63 (k>10.3)   6.52e-05  0.000142    0.0015   [3 semi]
+so/con/2455  residuo [w=0.4]    c_s_p    1.08     1.19     -0.20  0.60 (0.22)        0.65 (k>10.3)   0.000328  0.000212   0.00166   [3 semi]
+so/con/2455  residuo [w=1.6]    c_s_n    2.46     2.51     -0.06  0.78 (0.22)        0.59 (k>10.3)   6.52e-05   0.00015   0.00208   [3 semi]
+so/con/2455  residuo [w=1.6]    c_s_p    1.14     1.26     -0.19  0.66 (0.22)        0.65 (k>10.3)   0.000328   0.00025   0.00213   [3 semi]
+so/mod/2455  dati [corrente]    c_s_n    4.10     4.13     -0.03  0.60 (0.22)        0.65 (k>10.3)   8.47e-05  0.000339    0.0024   [3 semi]
+so/mod/2455  dati [corrente]    c_s_p    1.42     1.54     -0.15  0.52 (0.22)        0.65 (k>10.3)   0.000366  0.000428   0.00318   [3 semi]
+so/mod/2455  h1 globale [corrente, qt=0.8] c_s_n    1.26     1.36     -0.14  0.49 (0.22)        0.45 (k>10.3)   8.47e-05  7.76e-05   0.00251   [3 semi]
+so/mod/2455  h1 globale [corrente, qt=0.8] c_s_p    0.96     1.12     -0.33  0.35 (0.22)        0.49 (k>10.3)   0.000366  0.000183   0.00291   [3 semi]
+so/mod/2455  h1 globale [corrente] c_s_n    1.14     1.24     -0.16  0.44 (0.22)        0.39 (k>10.3)   8.47e-05  6.17e-05   0.00265   [3 semi]
+so/mod/2455  h1 globale [corrente] c_s_p    0.95     1.11     -0.34  0.33 (0.22)        0.48 (k>10.3)   0.000366  0.000174   0.00323   [3 semi]
+so/mod/2455  h1 per direzione [corrente] c_s_n    1.38     1.47     -0.12  0.57 (0.22)        0.52 (k>10.3)   8.47e-05  9.07e-05   0.00269   [3 semi]
+so/mod/2455  h1 per direzione [corrente] c_s_p    0.94     1.11     -0.35  0.36 (0.22)        0.49 (k>10.3)   0.000366  0.000179   0.00329   [3 semi]
+so/mod/2455  h1 uniforme [corrente] c_s_n    1.02     1.14     -0.23  0.36 (0.22)        0.28 (k>10.3)   8.47e-05  4.56e-05   0.00273   [3 semi]
+so/mod/2455  h1 uniforme [corrente] c_s_p    0.96     1.11     -0.32  0.32 (0.22)        0.46 (k>10.3)   0.000366  0.000179   0.00314   [3 semi]
+so/mod/2455  h1 vettore unico [corrente] c_s_n    1.03     1.14     -0.22  0.37 (0.22)        0.34 (k>10.3)   8.47e-05  4.55e-05   0.00311   [3 semi]
+so/mod/2455  h1 vettore unico [corrente] c_s_p    0.94     1.11     -0.35  0.34 (0.22)        0.49 (k>10.3)   0.000366  0.000173    0.0035   [3 semi]
+
+Spearman fra il rapporto per campione e i parametri (media sui semi), i tre piu' forti per gruppo:
+  li/con/2455 dati               c_s_n  (curvatura vera del campione) -0.58, alpha_e +0.35, c_rate -0.29
+  li/con/2455 dati               c_s_p  (curvatura vera del campione) -0.71, c_rate -0.61, (errore sul campo del campione) +0.18
+  li/con/2455 h1 globale         c_s_n  bruggeman -0.21, alpha_n +0.12, (curvatura vera del campione) -0.11
+  li/con/2455 h1 globale         c_s_p  (curvatura vera del campione) -0.34, c_rate -0.29, (errore sul campo del campione) +0.12
+  li/con/2455 h1 per direzione   c_s_n  bruggeman -0.21, (curvatura vera del campione) -0.12, alpha_n +0.11
+  li/con/2455 h1 per direzione   c_s_p  c_rate -0.52, (curvatura vera del campione) -0.51, (errore sul campo del campione) +0.15
+  li/con/2455 h1 uniforme        c_s_n  bruggeman -0.16, c_rate -0.16, (curvatura vera del campione) -0.11
+  li/con/2455 h1 uniforme        c_s_p  alpha_e +0.09, alpha_p +0.08, (errore sul campo del campione) +0.08
+  li/con/2455 h1 vettore unico   c_s_n  bruggeman -0.18, alpha_n +0.14, c_rate -0.10
+  li/con/2455 h1 vettore unico   c_s_p  (curvatura vera del campione) -0.13, alpha_e +0.10, (errore sul campo del campione) +0.09
+  li/con/2455 residuo [w=0.0013] c_s_n  (curvatura vera del campione) -0.62, alpha_e +0.32, bruggeman -0.32
+  li/con/2455 residuo [w=0.0013] c_s_p  (curvatura vera del campione) -0.71, c_rate -0.61, c_e_init +0.18
+  li/con/2455 residuo [w=0.0051] c_s_n  (curvatura vera del campione) -0.55, alpha_e +0.32, bruggeman -0.29
+  li/con/2455 residuo [w=0.0051] c_s_p  (curvatura vera del campione) -0.68, c_rate -0.59, c_e_init +0.18
+  li/con/2455 residuo [w=0.021]  c_s_n  (curvatura vera del campione) -0.47, alpha_e +0.29, alpha_p -0.28
+  li/con/2455 residuo [w=0.021]  c_s_p  (curvatura vera del campione) -0.61, c_rate -0.57, alpha_p -0.19
+  li/con/2455 residuo [w=0.084]  c_s_n  (curvatura vera del campione) -0.48, alpha_e +0.37, alpha_p -0.28
+  li/con/2455 residuo [w=0.084]  c_s_p  c_rate -0.49, (curvatura vera del campione) -0.49, alpha_p -0.36
+  li/con/2455 residuo [w=0.34]   c_s_n  alpha_e +0.35, alpha_p -0.32, (curvatura vera del campione) -0.32
+  li/con/2455 residuo [w=0.34]   c_s_p  c_rate -0.51, (curvatura vera del campione) -0.49, alpha_p -0.30
+  li/con/2455 residuo [w=1.3]    c_s_n  (curvatura vera del campione) -0.41, alpha_p -0.37, alpha_e +0.35
+  li/con/2455 residuo [w=1.3]    c_s_p  (curvatura vera del campione) -0.61, c_rate -0.60, alpha_p -0.24
+  li/mod/2455 dati [corrente]    c_s_n  (curvatura vera del campione) -0.56, (errore sul campo del campione) +0.45, mod_amplitude +0.43
+  li/mod/2455 dati [corrente]    c_s_p  (curvatura vera del campione) -0.59, (errore sul campo del campione) +0.49, c_rate -0.41
+  li/mod/2455 h1 globale [corrente, qt=0.8] c_s_n  (curvatura vera del campione) -0.26, bruggeman -0.24, alpha_e +0.10
+  li/mod/2455 h1 globale [corrente, qt=0.8] c_s_p  (curvatura vera del campione) -0.38, (errore sul campo del campione) +0.38, mod_amplitude +0.31
+  li/mod/2455 h1 globale [corrente] c_s_n  bruggeman -0.25, (curvatura vera del campione) -0.21, alpha_e +0.07
+  li/mod/2455 h1 globale [corrente] c_s_p  (curvatura vera del campione) -0.34, (errore sul campo del campione) +0.31, mod_amplitude +0.23
+  li/mod/2455 h1 per direzione [corrente] c_s_n  bruggeman -0.26, (curvatura vera del campione) -0.24, alpha_e +0.08
+  li/mod/2455 h1 per direzione [corrente] c_s_p  (curvatura vera del campione) -0.44, (errore sul campo del campione) +0.36, mod_amplitude +0.31
+  li/mod/2455 h1 uniforme [corrente] c_s_n  bruggeman -0.22, (curvatura vera del campione) -0.20, alpha_e +0.06
+  li/mod/2455 h1 uniforme [corrente] c_s_p  (errore sul campo del campione) +0.19, mod_amplitude +0.18, alpha_e +0.16
+  li/mod/2455 h1 vettore unico [corrente] c_s_n  bruggeman -0.25, (curvatura vera del campione) -0.24, t_plus_factor +0.07
+  li/mod/2455 h1 vettore unico [corrente] c_s_p  (errore sul campo del campione) +0.25, mod_amplitude +0.21, (curvatura vera del campione) -0.19
+  so/con/2455 dati               c_s_n  (curvatura vera del campione) -0.90, t_plus_factor +0.57, c_rate -0.39
+  so/con/2455 dati               c_s_p  (curvatura vera del campione) -0.79, c_rate -0.38, alpha_e +0.37
+  so/con/2455 h1 globale         c_s_n  (curvatura vera del campione) -0.79, t_plus_factor +0.55, c_rate -0.38
+  so/con/2455 h1 globale         c_s_p  (curvatura vera del campione) -0.66, alpha_p +0.49, c_rate -0.34
+  so/con/2455 h1 per direzione   c_s_n  (curvatura vera del campione) -0.85, t_plus_factor +0.58, c_rate -0.40
+  so/con/2455 h1 per direzione   c_s_p  (curvatura vera del campione) -0.71, alpha_p +0.38, c_rate -0.34
+  so/con/2455 h1 uniforme [nodali] c_s_n  (curvatura vera del campione) -0.55, c_rate -0.33, alpha_n +0.28
+  so/con/2455 h1 uniforme [nodali] c_s_p  (curvatura vera del campione) -0.59, alpha_p +0.54, (errore sul campo del campione) -0.34
+  so/con/2455 h1 uniforme        c_s_n  (curvatura vera del campione) -0.56, c_rate -0.34, t_plus_factor +0.28
+  so/con/2455 h1 uniforme        c_s_p  (curvatura vera del campione) -0.58, alpha_p +0.54, (errore sul campo del campione) -0.32
+  so/con/2455 h1 vettore unico   c_s_n  (curvatura vera del campione) -0.64, t_plus_factor +0.38, c_rate -0.37
+  so/con/2455 h1 vettore unico   c_s_p  (curvatura vera del campione) -0.71, alpha_p +0.46, c_rate -0.39
+  so/con/2455 residuo [w=0.0015] c_s_n  (curvatura vera del campione) -0.91, t_plus_factor +0.56, c_rate -0.41
+  so/con/2455 residuo [w=0.0015] c_s_p  (curvatura vera del campione) -0.80, c_rate -0.38, alpha_e +0.37
+  so/con/2455 residuo [w=0.0062] c_s_n  (curvatura vera del campione) -0.91, t_plus_factor +0.56, c_rate -0.41
+  so/con/2455 residuo [w=0.0062] c_s_p  (curvatura vera del campione) -0.80, c_rate -0.37, alpha_e +0.37
+  so/con/2455 residuo [w=0.025]  c_s_n  (curvatura vera del campione) -0.90, t_plus_factor +0.56, c_rate -0.40
+  so/con/2455 residuo [w=0.025]  c_s_p  (curvatura vera del campione) -0.79, alpha_e +0.37, c_rate -0.35
+  so/con/2455 residuo [w=0.1]    c_s_n  (curvatura vera del campione) -0.89, t_plus_factor +0.56, c_rate -0.40
+  so/con/2455 residuo [w=0.1]    c_s_p  (curvatura vera del campione) -0.78, alpha_e +0.36, c_rate -0.31
+  so/con/2455 residuo [w=0.4]    c_s_n  (curvatura vera del campione) -0.87, t_plus_factor +0.61, c_rate -0.38
+  so/con/2455 residuo [w=0.4]    c_s_p  (curvatura vera del campione) -0.71, alpha_n -0.41, alpha_e +0.33
+  so/con/2455 residuo [w=1.6]    c_s_n  (curvatura vera del campione) -0.82, t_plus_factor +0.60, c_rate -0.38
+  so/con/2455 residuo [w=1.6]    c_s_p  (curvatura vera del campione) -0.68, alpha_n -0.42, alpha_e +0.33
+  so/mod/2455 dati [corrente]    c_s_n  (curvatura vera del campione) -0.85, t_plus_factor +0.55, c_rate -0.41
+  so/mod/2455 dati [corrente]    c_s_p  (curvatura vera del campione) -0.63, mod_amplitude +0.40, alpha_e +0.36
+  so/mod/2455 h1 globale [corrente, qt=0.8] c_s_n  (curvatura vera del campione) -0.78, t_plus_factor +0.51, c_rate -0.39
+  so/mod/2455 h1 globale [corrente, qt=0.8] c_s_p  (curvatura vera del campione) -0.70, temperature +0.33, c_rate -0.31
+  so/mod/2455 h1 globale [corrente] c_s_n  (curvatura vera del campione) -0.74, t_plus_factor +0.51, c_rate -0.37
+  so/mod/2455 h1 globale [corrente] c_s_p  (curvatura vera del campione) -0.68, temperature +0.34, c_rate -0.28
+  so/mod/2455 h1 per direzione [corrente] c_s_n  (curvatura vera del campione) -0.83, t_plus_factor +0.53, c_rate -0.41
+  so/mod/2455 h1 per direzione [corrente] c_s_p  (curvatura vera del campione) -0.71, temperature +0.34, c_rate -0.31
+  so/mod/2455 h1 uniforme [corrente] c_s_n  (curvatura vera del campione) -0.51, t_plus_factor +0.38, c_rate -0.27
+  so/mod/2455 h1 uniforme [corrente] c_s_p  (curvatura vera del campione) -0.64, temperature +0.31, alpha_e +0.26
+  so/mod/2455 h1 vettore unico [corrente] c_s_n  (curvatura vera del campione) -0.63, t_plus_factor +0.45, c_rate -0.31
+  so/mod/2455 h1 vettore unico [corrente] c_s_p  (curvatura vera del campione) -0.70, temperature +0.35, c_rate -0.30
+=== [00:22:21] FINITO ===

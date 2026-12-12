@@ -1,0 +1,32 @@
+% Generato da fig_efficienza.py --latex; non modificare a mano.
+% --- tab:eff-velocita ---
+\begin{tabular}{lrrrr}
+\toprule
+Insieme & DFN dei dati & GPU, lotto 1 & GPU, lotto 308 & CPU, lotto 1 \\
+\midrule
+Sodio, costante & \num{238} & \num{3.10} (\num{77}$\times$) & \num{1.16} (\num{204}$\times$) & \num{49.3} (\num{4.8}$\times$) \\
+Litio, costante & \num{59.7} & \num{3.10} (\num{19}$\times$) & \num{1.16} (\num{51}$\times$) & \num{49.3} (\num{1.2}$\times$) \\
+Sodio, modulato & \num{323} & \num{3.36} (\num{96}$\times$) & \num{1.17} (\num{277}$\times$) & \num{48.8} (\num{6.6}$\times$) \\
+Litio, modulato & \num{94.0} & \num{3.36} (\num{28}$\times$) & \num{1.17} (\num{80}$\times$) & \num{48.8} (\num{1.9}$\times$) \\
+\bottomrule
+\end{tabular}
+% --- tab:eff-livelli ---
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+& & \multicolumn{2}{c}{Sodio, costante} & \multicolumn{2}{c}{Litio, costante} & \multicolumn{2}{c}{Sodio, modulato} & \multicolumn{2}{c}{Litio, modulato} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+Livello & Incognite & ms & $r$ & ms & $r$ & ms & $r$ & ms & $r$ \\
+\midrule
+20/60 (dati) & \num{2562} & \num{238} & --- & \num{59.7} & --- & \num{323} & --- & \num{94.0} & --- \\
+20/10 & \num{562} & \num{78.7} & \num{22} & \num{21.3} & \num{6.1} & \num{100} & \num{16} & \num{34.9} & \num{3.9} \\
+20/20 & \num{962} & \num{109} & \num{7.8} & \num{29.4} & \num{1.5} & \num{143} & \num{7.8} & \num{44.3} & \num{1.2} \\
+20/30 & \num{1362} & \num{142} & \num{3.6} & \num{37.0} & \textbf{\num{0.60}} & \num{186} & \num{2.7} & \num{57.9} & \textbf{\num{0.52}} \\
+20/120 & \num{4962} & \num{416} & \num{1.2} & \num{106} & \textbf{\num{0.30}} & \num{586} & \textbf{\num{0.88}} & \num{165} & \textbf{\num{0.30}} \\
+40/60 & \num{5122} & \num{469} & \textbf{\num{0.19}} & \num{115} & \textbf{\num{0.67}} & \num{647} & \textbf{\num{0.12}} & \num{179} & \textbf{\num{0.26}} \\
+80/60 & \num{10242} & \num{954} & \textbf{\num{0.20}} & \num{224} & \textbf{\num{0.76}} & \num{1326} & \textbf{\num{0.12}} & \num{366} & \textbf{\num{0.30}} \\
+SPMe & \num{182} & \num{16.9} & \num{25} & \num{8.75} & \num{120} & \num{27.4} & \num{11} & \num{16.0} & \num{33} \\
+SPM & \num{122} & \num{12.5} & \num{255} & \num{6.75} & \num{446} & \num{17.3} & \num{104} & \num{8.87} & \num{134} \\
+\midrule
+FNO, GPU, 1 & --- & \num{3.10} & \num{1} & \num{3.10} & \num{1} & \num{3.36} & \num{1} & \num{3.36} & \num{1} \\
+\bottomrule
+\end{tabular}

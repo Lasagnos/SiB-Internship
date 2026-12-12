@@ -1,0 +1,49 @@
+FAMIGLIA: 30 affermazioni, bootstrap appaiato sul test a semi fissi, B=10000, BCa 95%, Holm a 0.05
+        media     IC 95% sul test   p boot   p Holm conc  p semi  s/pegg  mediana  verdetto  affermazione
+S1     -34.7% [  -44.2,  -26.4]%   <2e-04  6.0e-03   si   0.001  -27.7%   -33.1%  REGGE     per direzione migliora c_e, sodio
+S2     -15.5% [  -18.6,  -11.7]%   <2e-04  6.0e-03   si   0.015  -15.1%   -21.0%  REGGE     per direzione migliora c_e, litio
+S3     -35.8% [  -38.3,  -32.3]%   <2e-04  6.0e-03   si   0.005  -35.8%   -39.5%  REGGE     per direzione migliora c_e, sodio modulato
+S4     -29.7% [  -32.1,  -26.5]%   <2e-04  6.0e-03   si   0.003  -29.6%   -29.7%  REGGE     per direzione migliora c_e, litio modulato
+S5     -24.7% [  -28.4,  -20.5]%   <2e-04  6.0e-03   si   0.023  -23.2%   -23.0%  REGGE     per direzione batte uniforme su c_e, sodio
+S6     -10.6% [  -15.2,   -6.2]%   <2e-04  6.0e-03   si   0.246   -9.4%    -7.1%  REGGE     per direzione batte uniforme su c_e, litio
+S7     -13.0% [  -23.3,   -3.1]%  1.6e-03  1.1e-02   si   0.060   -5.4%   -13.0%  REGGE     uniforme migliora c_e, sodio
+A1      +5.2% [   -9.0,  +17.9]%  5.7e-01  5.7e-01   si   0.262  +15.5%    +9.9%  cade      in TF32 uniforme peggiora c_e, sodio
+A2     +27.5% [  +20.9,  +33.8]%   <2e-04  6.0e-03   si   0.049  +27.0%   +22.3%  REGGE     in TF32 uniforme peggiora c_e, litio
+B1     +27.3% [   -5.4,  +55.3]%  1.3e-01  3.7e-01   si   0.071  +50.7%   +32.3%  cade      H1 della libreria peggiora c_e, sodio
+B2    +210.8% [ +176.6, +265.5]%   <2e-04  6.0e-03   si   0.003 +194.5%   +91.6%  REGGE     H1 della libreria peggiora c_e, litio
+C1     -19.1% [  -22.7,  -13.6]%   <2e-04  6.0e-03   si   0.026  -19.8%   -27.4%  REGGE     per direzione migliora c_e a n=153, sodio
+C2     -24.1% [  -27.4,  -21.0]%   <2e-04  6.0e-03   si   0.008  -25.5%   -30.4%  REGGE     per direzione migliora c_e a n=307, sodio
+C3     -24.2% [  -29.9,  -18.4]%   <2e-04  6.0e-03   si   0.059  -21.7%   -29.2%  REGGE     per direzione migliora c_e a n=614, sodio
+C4     -28.2% [  -33.1,  -23.0]%   <2e-04  6.0e-03   si   0.034  -24.4%   -29.4%  REGGE     per direzione migliora c_e a n=1228, sodio
+C5     -25.1% [  -29.0,  -21.0]%   <2e-04  6.0e-03   si   0.063  -22.1%   -17.5%  REGGE     per direzione migliora c_e a n=153, litio
+C6     -20.4% [  -24.8,  -16.4]%   <2e-04  6.0e-03   si   0.129  -18.1%   -22.7%  REGGE     per direzione migliora c_e a n=307, litio
+C7     -18.7% [  -23.7,  -14.9]%   <2e-04  6.0e-03   si   0.098  -16.2%   -18.6%  REGGE     per direzione migliora c_e a n=614, litio
+C8     -14.2% [  -18.5,  -10.7]%   <2e-04  6.0e-03   si   0.085  -14.2%   -16.1%  REGGE     per direzione migliora c_e a n=1228, litio
+D1     +26.2% [  +18.4,  +35.5]%   <2e-04  6.0e-03   si   0.063  +26.6%    +3.7%  REGGE     uniforme peggiora l'anodo, sodio
+D2     +19.4% [  +13.1,  +27.5]%   <2e-04  6.0e-03   si   0.121  +17.8%    +4.7%  REGGE     per direzione peggiora l'anodo, sodio
+D3     -38.0% [  -44.9,  -31.4]%   <2e-04  6.0e-03   si   0.001  -32.6%   -36.7%  REGGE     senza x migliora c_e, sodio
+D4     +10.1% [   +0.5,  +18.9]%  3.4e-02  1.4e-01   si   0.093  +12.9%   +24.7%  cade      per direzione migliora il catodo, litio
+R1    +109.0% [  +58.0, +151.4]%   <2e-04  6.0e-03   si   0.002 +143.2%  +113.8%  REGGE     il residuo al peso piu' alto peggiora c_e, sodio
+R2    +184.9% [ +156.5, +205.5]%   <2e-04  6.0e-03   si   0.000 +193.6%  +257.6%  REGGE     il residuo al peso piu' alto peggiora c_e, litio
+R3      -9.7% [  -17.1,   +3.3]%  1.2e-01  3.7e-01   si   0.172  -14.5%    -6.9%  cade      a 153 campioni il residuo migliora c_e, sodio
+R4     -31.2% [  -40.4,  -25.3]%   <2e-04  6.0e-03   si   0.023  -25.9%   -14.3%  REGGE     a 153 campioni il residuo migliora c_e, litio
+R5      -7.7% [  -17.8,   -1.0]%  1.9e-02  9.3e-02   si   0.212   -4.7%    +5.5%  cade      a 153 campioni il residuo batte per direzione su c_e, litio
+R6      -5.4% [   -7.6,   -2.2]%  2.7e-03  1.6e-02   no   0.332   -5.7%    -1.4%  cade      l'operatore vero batte lo scambiato su c_e, litio
+R7      -6.5% [   -9.5,   -3.2]%  1.0e-03  8.3e-03   si   0.106   -7.5%    -2.9%  REGGE     l'operatore vero batte il lineare su c_e, litio
+
+reggono 24 su 30 (concordi sui semi e sopravvissute a Holm sul test, nel verso atteso)
+
+ASSENZE (nessun test, solo l'intervallo)
+Z1      +7.8% [   +3.5,  +12.4]% semi +20.7, +4.5, -1.9  senza x non paga sull'anodo, sodio
+Z2     -12.4% [  -24.9,   -3.8]% semi -8.7, -13.1, -15.4  senza x non paga sul catodo, sodio
+Z3      -4.8% [  -11.2,   +3.3]% semi -6.3, -12.6, +4.4  uniforme non si separa dal rumore su c_e, litio
+Z4      +0.7% [   -1.4,   +2.4]% semi -0.9, -1.3, +4.3  al sodio l'operatore vero non aggiunge niente su c_e (contro lo scambiato)
+Z5      +1.5% [   -2.7,   +4.5]% semi +0.8, +1.8, +1.8  al sodio l'operatore vero non aggiunge niente su c_e (contro il lineare)
+
+IL CAMPIONE PEGGIORE, 1600 contro 400 epoche nel braccio sui soli dati
+W1   lithium_constant  c_s_n  semi [0, 1, 2]: -14.8, -38.5, -31.2%, senza il peggiore -48.5, -55.6, -46.5%, mediana -59.4, -63.0, -49.1%; quota massima di un campione 65.9% (campioni [2002, 2002, 2002])
+W2   lithium_constant  c_s_p  semi [0, 1, 2]: -30.5, -53.0, -40.5%, senza il peggiore -46.5, -59.4, -45.2%, mediana -54.3, -63.5, -49.8%; quota massima di un campione 48.1% (campioni [2002, 2002, 2002])
+W3   sodium_constant   c_s_n  semi [0, 1, 2]: -55.4, -53.8, -53.8%, senza il peggiore -53.4, -51.3, -55.5%, mediana -55.2, -56.0, -56.3%; quota massima di un campione 10.8% (campioni [143, 143, 2615])
+W4   sodium_constant   c_s_p  semi [0, 1, 2]: -42.1, -37.1, -40.3%, senza il peggiore -47.6, -46.4, -49.9%, mediana -48.7, -50.0, -51.6%; quota massima di un campione 51.9% (campioni [721, 721, 721])
+
+scritto risultati/famiglia_val.json

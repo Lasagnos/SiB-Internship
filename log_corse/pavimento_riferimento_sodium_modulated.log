@@ -1,0 +1,81 @@
+pavimento_dati.py sha256 1513216d13f7
+
+===== sodium_modulated: 308 campioni di test, capacita' 0.0027 Ah
+C:\Python312\Lib\site-packages\pybamm\solvers\base_solver.py:1040: SolverWarning: While solving Doyle-Fuller-Newman model extrapolation occurred for ["Interpolant 'k_n' lower bound"]
+  self.check_extrapolation(solution, model.events)
+    dati: 25/308 campioni, 16 s
+    dati: 50/308 campioni, 35 s
+    dati: 75/308 campioni, 54 s
+    dati: 100/308 campioni, 73 s
+    dati: 125/308 campioni, 94 s
+    dati: 150/308 campioni, 112 s
+    dati: 175/308 campioni, 133 s
+    dati: 200/308 campioni, 152 s
+    dati: 225/308 campioni, 169 s
+    dati: 250/308 campioni, 191 s
+    dati: 275/308 campioni, 212 s
+    dati: 300/308 campioni, 233 s
+    dati: 308/308 campioni, 240 s
+  dati          x20 r60 dei dati     240 s,   0.78 s per campione
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3
+  durata della scarica contro il dataset, relativa: mediana 6.3e-05, 95-esimo percentile 2.4e-04, massimo 6.4e-04 (campione 3543); oltre 1e-03: nessuno
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 2e-04/2e-03  c_e.max 6e-05/8e-04  c_s_n.min 2e-06/4e-04  c_s_n.max 1e-16/2e-16  c_s_p.min 0e+00/8e-17  c_s_p.max 2e-05/5e-04
+   il peggiore: c_e.min del campione 799, 2.3e-03 dell'escursione
+    dati_stretta: 25/308 campioni, 89 s
+    dati_stretta: 50/308 campioni, 173 s
+    dati_stretta: 75/308 campioni, 257 s
+    dati_stretta: 100/308 campioni, 344 s
+    dati_stretta: 125/308 campioni, 464 s
+    dati_stretta: 150/308 campioni, 577 s
+    dati_stretta: 175/308 campioni, 713 s
+    dati_stretta: 200/308 campioni, 839 s
+    dati_stretta: 225/308 campioni, 955 s
+    dati_stretta: 250/308 campioni, 1086 s
+    dati_stretta: 275/308 campioni, 1215 s
+    dati_stretta: 300/308 campioni, 1347 s
+    dati_stretta: 308/308 campioni, 1387 s
+  dati_stretta  x20 r60 stretta     1387 s,   4.50 s per campione
+    x80: 25/308 campioni, 467 s
+    x80: 50/308 campioni, 944 s
+    x80: 75/308 campioni, 1351 s
+    x80: 100/308 campioni, 1715 s
+    x80: 125/308 campioni, 2128 s
+    x80: 150/308 campioni, 2479 s
+    x80: 175/308 campioni, 2893 s
+    x80: 200/308 campioni, 3210 s
+    x80: 225/308 campioni, 3516 s
+    x80: 250/308 campioni, 3864 s
+    x80: 275/308 campioni, 4204 s
+    x80: 300/308 campioni, 4534 s
+    x80: 308/308 campioni, 4639 s
+  x80           x80 r60 stretta     4639 s,  15.06 s per campione
+    r240: 25/308 campioni, 315 s
+    r240: 50/308 campioni, 629 s
+    r240: 75/308 campioni, 915 s
+    r240: 100/308 campioni, 1223 s
+    r240: 125/308 campioni, 1566 s
+    r240: 150/308 campioni, 1819 s
+    r240: 175/308 campioni, 2027 s
+    r240: 200/308 campioni, 2207 s
+    r240: 225/308 campioni, 2386 s
+    r240: 250/308 campioni, 2598 s
+    r240: 275/308 campioni, 2808 s
+    r240: 300/308 campioni, 3016 s
+    r240: 308/308 campioni, 3080 s
+  r240          x20 r240 stretta     3080 s,  10.00 s per campione
+    fine: 25/308 campioni, 827 s
+    fine: 50/308 campioni, 1635 s
+    fine: 75/308 campioni, 2370 s
+    fine: 100/308 campioni, 3172 s
+    fine: 125/308 campioni, 4061 s
+    fine: 150/308 campioni, 4825 s
+    fine: 175/308 campioni, 5748 s
+    fine: 200/308 campioni, 59269 s
+    fine: 225/308 campioni, 60259 s
+    fine: 250/308 campioni, 61263 s
+    fine: 275/308 campioni, 62089 s
+    fine: 300/308 campioni, 62879 s
+    fine: 308/308 campioni, 63149 s
+  fine          x80 r240 stretta    63149 s, 205.03 s per campione
+  -> risultati\pavimento_dati\riferimento_sodium_modulated.npz (112.4 MB, sha256 d7d6e5b5c46d)

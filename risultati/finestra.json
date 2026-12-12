@@ -1,0 +1,605 @@
+{
+ "lithium_constant": {
+  "accettati": 3437,
+  "totale": 4096,
+  "motivi": {
+   "elettrolita_esaurito": 46,
+   "concentrazione_irreale": 608,
+   "solver:SolverError": 5
+  },
+  "c_min": 403.67578125,
+  "vicini_150_200": 0,
+  "c_max": 1997.91015625,
+  "omogeneita": {
+   "c_rate": {
+    "tassi": [
+     0.61,
+     7.08,
+     14.9,
+     23.57,
+     34.27
+    ],
+    "chi2": 430.06806783753734,
+    "p": 8.839502496545122e-92
+   },
+   "bruggeman": {
+    "tassi": [
+     9.65,
+     12.58,
+     15.02,
+     19.17,
+     24.02
+    ],
+    "chi2": 77.37036895713462,
+    "p": 6.278649693745458e-16
+   },
+   "c_e_init": {
+    "tassi": [
+     8.79,
+     11.97,
+     15.02,
+     19.54,
+     25.12
+    ],
+    "chi2": 100.08561865843453,
+    "p": 9.432322010779758e-21
+   },
+   "t_plus_factor": {
+    "tassi": [
+     19.41,
+     17.22,
+     16.0,
+     15.14,
+     12.68
+    ],
+    "chi2": 15.07503805303453,
+    "p": 0.004548087004312444
+   },
+   "temperature": {
+    "tassi": [
+     41.64,
+     22.71,
+     11.6,
+     3.79,
+     0.73
+    ],
+    "chi2": 669.8506505860566,
+    "p": 1.1749574030685649e-143
+   },
+   "alpha_n": {
+    "tassi": [
+     15.26,
+     16.12,
+     15.63,
+     16.61,
+     16.83
+    ],
+    "chi2": 1.0381020659474458,
+    "p": 0.9039644781022236
+   },
+   "alpha_p": {
+    "tassi": [
+     16.12,
+     16.73,
+     15.38,
+     16.0,
+     16.22
+    ],
+    "chi2": 0.5646592849191548,
+    "p": 0.9669087174962312
+   },
+   "alpha_e": {
+    "tassi": [
+     38.46,
+     23.69,
+     12.09,
+     5.01,
+     1.22
+    ],
+    "chi2": 557.195158673687,
+    "p": 2.838847279210635e-119
+   }
+  },
+  "correlazioni_accettati": {
+   "c_rate~bruggeman": -0.0426,
+   "c_rate~c_e_init": -0.0467,
+   "c_rate~t_plus_factor": 0.021,
+   "c_rate~temperature": 0.1336,
+   "c_rate~alpha_n": -0.0045,
+   "c_rate~alpha_p": 0.0037,
+   "c_rate~alpha_e": 0.1228,
+   "bruggeman~c_e_init": -0.0148,
+   "bruggeman~t_plus_factor": 0.0101,
+   "bruggeman~temperature": 0.0516,
+   "bruggeman~alpha_n": -0.0003,
+   "bruggeman~alpha_p": -0.0029,
+   "bruggeman~alpha_e": 0.0439,
+   "c_e_init~t_plus_factor": 0.0089,
+   "c_e_init~temperature": 0.0573,
+   "c_e_init~alpha_n": -0.0007,
+   "c_e_init~alpha_p": 0.0037,
+   "c_e_init~alpha_e": 0.0538,
+   "t_plus_factor~temperature": -0.0189,
+   "t_plus_factor~alpha_n": 0.0042,
+   "t_plus_factor~alpha_p": 0.0018,
+   "t_plus_factor~alpha_e": -0.0133,
+   "temperature~alpha_n": 0.0081,
+   "temperature~alpha_p": -0.0004,
+   "temperature~alpha_e": -0.1442,
+   "alpha_n~alpha_p": 0.001,
+   "alpha_n~alpha_e": 0.0043,
+   "alpha_p~alpha_e": 0.0029
+  }
+ },
+ "lithium_modulated": {
+  "accettati": 3084,
+  "totale": 4096,
+  "motivi": {
+   "concentrazione_irreale": 873,
+   "elettrolita_esaurito": 137,
+   "solver:SolverError": 2
+  },
+  "c_min": 372.6264953613281,
+  "vicini_150_200": 0,
+  "c_max": 1999.8931884765625,
+  "omogeneita": {
+   "c_rate": {
+    "tassi": [
+     2.69,
+     12.09,
+     24.3,
+     36.02,
+     48.41
+    ],
+    "chi2": 587.7624772080235,
+    "p": 6.896788079604663e-126
+   },
+   "bruggeman": {
+    "tassi": [
+     16.24,
+     18.93,
+     25.03,
+     29.43,
+     33.9
+    ],
+    "chi2": 93.40610377893327,
+    "p": 2.486957943588504e-19
+   },
+   "c_e_init": {
+    "tassi": [
+     16.24,
+     19.54,
+     24.79,
+     28.94,
+     34.02
+    ],
+    "chi2": 89.4897486976513,
+    "p": 1.6900144419329935e-18
+   },
+   "t_plus_factor": {
+    "tassi": [
+     26.74,
+     26.37,
+     24.91,
+     23.69,
+     21.83
+    ],
+    "chi2": 7.168305395085561,
+    "p": 0.12725689915376032
+   },
+   "temperature": {
+    "tassi": [
+     54.33,
+     36.02,
+     20.02,
+     9.4,
+     3.78
+    ],
+    "chi2": 748.616478354744,
+    "p": 1.033678047091153e-160
+   },
+   "alpha_n": {
+    "tassi": [
+     23.44,
+     25.52,
+     24.66,
+     24.79,
+     25.12
+    ],
+    "chi2": 1.0728561102786915,
+    "p": 0.8985546261939286
+   },
+   "alpha_p": {
+    "tassi": [
+     25.64,
+     24.79,
+     24.91,
+     24.79,
+     23.41
+    ],
+    "chi2": 1.1437108105395013,
+    "p": 0.8872764320873099
+   },
+   "alpha_e": {
+    "tassi": [
+     51.89,
+     33.7,
+     21.49,
+     11.6,
+     4.88
+    ],
+    "chi2": 614.491068146931,
+    "p": 1.132026922575709e-131
+   },
+   "mod_amplitude": {
+    "tassi": [
+     16.73,
+     20.27,
+     25.4,
+     28.57,
+     32.56
+    ],
+    "chi2": 70.67845011941631,
+    "p": 1.6320942077780055e-14
+   },
+   "mod_cycles": {
+    "tassi": [
+     24.18,
+     25.52,
+     24.91,
+     24.54,
+     24.39
+    ],
+    "chi2": 0.48850494242508297,
+    "p": 0.9746103329792315
+   }
+  },
+  "correlazioni_accettati": {
+   "c_rate~bruggeman": -0.0593,
+   "c_rate~c_e_init": -0.0577,
+   "c_rate~t_plus_factor": 0.0184,
+   "c_rate~temperature": 0.1775,
+   "c_rate~alpha_n": -0.0037,
+   "c_rate~alpha_p": -0.0001,
+   "c_rate~alpha_e": 0.1561,
+   "c_rate~mod_amplitude": -0.0495,
+   "c_rate~mod_cycles": -0.0001,
+   "bruggeman~c_e_init": -0.0184,
+   "bruggeman~t_plus_factor": 0.0087,
+   "bruggeman~temperature": 0.0524,
+   "bruggeman~alpha_n": 0.0067,
+   "bruggeman~alpha_p": -0.0029,
+   "bruggeman~alpha_e": 0.0544,
+   "bruggeman~mod_amplitude": -0.0165,
+   "bruggeman~mod_cycles": 0.0006,
+   "c_e_init~t_plus_factor": 0.0114,
+   "c_e_init~temperature": 0.0622,
+   "c_e_init~alpha_n": 0.0062,
+   "c_e_init~alpha_p": 0.0036,
+   "c_e_init~alpha_e": 0.0537,
+   "c_e_init~mod_amplitude": -0.0093,
+   "c_e_init~mod_cycles": -0.0059,
+   "t_plus_factor~temperature": -0.0152,
+   "t_plus_factor~alpha_n": 0.0,
+   "t_plus_factor~alpha_p": 0.0008,
+   "t_plus_factor~alpha_e": -0.0091,
+   "t_plus_factor~mod_amplitude": 0.0066,
+   "t_plus_factor~mod_cycles": 0.0004,
+   "temperature~alpha_n": 0.0091,
+   "temperature~alpha_p": -0.0076,
+   "temperature~alpha_e": -0.1609,
+   "temperature~mod_amplitude": 0.0576,
+   "temperature~mod_cycles": -0.0034,
+   "alpha_n~alpha_p": -0.0005,
+   "alpha_n~alpha_e": 0.0048,
+   "alpha_n~mod_amplitude": -0.0044,
+   "alpha_n~mod_cycles": -0.0033,
+   "alpha_p~alpha_e": -0.0082,
+   "alpha_p~mod_amplitude": 0.0082,
+   "alpha_p~mod_cycles": 0.001,
+   "alpha_e~mod_amplitude": 0.0406,
+   "alpha_e~mod_cycles": 0.0027,
+   "mod_amplitude~mod_cycles": 0.0043
+  }
+ },
+ "sodium_constant": {
+  "accettati": 3743,
+  "totale": 4096,
+  "motivi": {
+   "elettrolita_esaurito": 353
+  },
+  "c_min": 150.35101318359375,
+  "vicini_150_200": 60,
+  "c_max": 1528.0142822265625,
+  "omogeneita": {
+   "c_rate": {
+    "tassi": [
+     0.0,
+     2.56,
+     7.81,
+     13.06,
+     19.63
+    ],
+    "chi2": 262.9413858046145,
+    "p": 1.0595546175278769e-55
+   },
+   "bruggeman": {
+    "tassi": [
+     3.66,
+     5.98,
+     8.06,
+     10.74,
+     14.63
+    ],
+    "chi2": 75.4687850032049,
+    "p": 1.5858361280499456e-15
+   },
+   "c_e_init": {
+    "tassi": [
+     11.11,
+     8.91,
+     8.55,
+     7.33,
+     7.2
+    ],
+    "chi2": 10.403738285621898,
+    "p": 0.03414912138022798
+   },
+   "t_plus_factor": {
+    "tassi": [
+     12.94,
+     10.74,
+     8.18,
+     6.35,
+     4.88
+    ],
+    "chi2": 44.268851754078554,
+    "p": 5.641566446848777e-09
+   },
+   "temperature": {
+    "tassi": [
+     26.98,
+     11.36,
+     3.54,
+     1.1,
+     0.12
+    ],
+    "chi2": 519.3391307518211,
+    "p": 4.395729575499701e-111
+   },
+   "alpha_n": {
+    "tassi": [
+     8.55,
+     8.55,
+     9.77,
+     7.69,
+     8.54
+    ],
+    "chi2": 2.2838637684620156,
+    "p": 0.6837084377800132
+   },
+   "alpha_p": {
+    "tassi": [
+     6.96,
+     8.3,
+     8.06,
+     9.65,
+     10.12
+    ],
+    "chi2": 6.742393522794767,
+    "p": 0.15014407718188164
+   },
+   "alpha_e": {
+    "tassi": [
+     24.42,
+     12.94,
+     4.64,
+     0.73,
+     0.37
+    ],
+    "chi2": 431.15269412585087,
+    "p": 5.15220418464039e-92
+   }
+  },
+  "correlazioni_accettati": {
+   "c_rate~bruggeman": -0.032,
+   "c_rate~c_e_init": 0.0126,
+   "c_rate~t_plus_factor": 0.0221,
+   "c_rate~temperature": 0.0858,
+   "c_rate~alpha_n": 0.0031,
+   "c_rate~alpha_p": -0.0124,
+   "c_rate~alpha_e": 0.08,
+   "bruggeman~c_e_init": 0.0066,
+   "bruggeman~t_plus_factor": 0.0117,
+   "bruggeman~temperature": 0.0414,
+   "bruggeman~alpha_n": 0.0001,
+   "bruggeman~alpha_p": -0.0087,
+   "bruggeman~alpha_e": 0.0384,
+   "c_e_init~t_plus_factor": -0.0035,
+   "c_e_init~temperature": -0.0147,
+   "c_e_init~alpha_n": 0.0029,
+   "c_e_init~alpha_p": -0.0039,
+   "c_e_init~alpha_e": -0.0103,
+   "t_plus_factor~temperature": -0.0296,
+   "t_plus_factor~alpha_n": -0.0032,
+   "t_plus_factor~alpha_p": 0.003,
+   "t_plus_factor~alpha_e": -0.0311,
+   "temperature~alpha_n": -0.0023,
+   "temperature~alpha_p": 0.0122,
+   "temperature~alpha_e": -0.1014,
+   "alpha_n~alpha_p": -0.0009,
+   "alpha_n~alpha_e": -0.0017,
+   "alpha_p~alpha_e": 0.0068
+  }
+ },
+ "sodium_modulated": {
+  "accettati": 3621,
+  "totale": 4096,
+  "motivi": {
+   "elettrolita_esaurito": 473,
+   "solver:SolverError": 2
+  },
+  "c_min": 150.20115661621094,
+  "vicini_150_200": 90,
+  "c_max": 1565.862060546875,
+  "omogeneita": {
+   "c_rate": {
+    "tassi": [
+     0.61,
+     4.15,
+     10.13,
+     17.7,
+     25.37
+    ],
+    "chi2": 323.8613321127576,
+    "p": 7.698535445669654e-69
+   },
+   "bruggeman": {
+    "tassi": [
+     5.13,
+     8.55,
+     11.6,
+     14.53,
+     18.17
+    ],
+    "chi2": 82.29781225723067,
+    "p": 5.676013765595107e-17
+   },
+   "c_e_init": {
+    "tassi": [
+     14.65,
+     12.58,
+     11.6,
+     9.77,
+     9.39
+    ],
+    "chi2": 14.78974697758296,
+    "p": 0.0051577632703528435
+   },
+   "t_plus_factor": {
+    "tassi": [
+     16.61,
+     13.43,
+     12.33,
+     9.04,
+     6.59
+    ],
+    "chi2": 48.49133179084026,
+    "p": 7.454661398501198e-10
+   },
+   "temperature": {
+    "tassi": [
+     33.09,
+     15.14,
+     7.2,
+     2.2,
+     0.37
+    ],
+    "chi2": 565.9302741418828,
+    "p": 3.656515538120545e-121
+   },
+   "alpha_n": {
+    "tassi": [
+     10.99,
+     10.74,
+     12.33,
+     11.72,
+     12.2
+    ],
+    "chi2": 1.605734487812482,
+    "p": 0.8077610995418332
+   },
+   "alpha_p": {
+    "tassi": [
+     10.74,
+     10.38,
+     11.36,
+     13.06,
+     12.44
+    ],
+    "chi2": 4.100978689648318,
+    "p": 0.3925123308212108
+   },
+   "alpha_e": {
+    "tassi": [
+     31.01,
+     16.61,
+     7.2,
+     2.32,
+     0.85
+    ],
+    "chi2": 497.70888356222474,
+    "p": 2.0968927197210115e-106
+   },
+   "mod_amplitude": {
+    "tassi": [
+     9.04,
+     9.4,
+     11.36,
+     13.19,
+     15.0
+    ],
+    "chi2": 20.420589792128794,
+    "p": 0.00041242245703394836
+   },
+   "mod_cycles": {
+    "tassi": [
+     13.8,
+     12.21,
+     11.36,
+     11.23,
+     9.39
+    ],
+    "chi2": 8.215395214334844,
+    "p": 0.08399912720585682
+   }
+  },
+  "correlazioni_accettati": {
+   "c_rate~bruggeman": -0.0371,
+   "c_rate~c_e_init": 0.0162,
+   "c_rate~t_plus_factor": 0.0286,
+   "c_rate~temperature": 0.1009,
+   "c_rate~alpha_n": -0.0061,
+   "c_rate~alpha_p": -0.0113,
+   "c_rate~alpha_e": 0.0962,
+   "c_rate~mod_amplitude": -0.0174,
+   "c_rate~mod_cycles": 0.011,
+   "bruggeman~c_e_init": 0.0072,
+   "bruggeman~t_plus_factor": 0.015,
+   "bruggeman~temperature": 0.049,
+   "bruggeman~alpha_n": -0.0009,
+   "bruggeman~alpha_p": -0.006,
+   "bruggeman~alpha_e": 0.0431,
+   "bruggeman~mod_amplitude": -0.0056,
+   "bruggeman~mod_cycles": 0.0004,
+   "c_e_init~t_plus_factor": -0.0056,
+   "c_e_init~temperature": -0.0186,
+   "c_e_init~alpha_n": 0.0043,
+   "c_e_init~alpha_p": -0.0026,
+   "c_e_init~alpha_e": -0.0151,
+   "c_e_init~mod_amplitude": 0.0033,
+   "c_e_init~mod_cycles": -0.0004,
+   "t_plus_factor~temperature": -0.0366,
+   "t_plus_factor~alpha_n": -0.0035,
+   "t_plus_factor~alpha_p": 0.0005,
+   "t_plus_factor~alpha_e": -0.0306,
+   "t_plus_factor~mod_amplitude": 0.0114,
+   "t_plus_factor~mod_cycles": -0.0067,
+   "temperature~alpha_n": 0.0034,
+   "temperature~alpha_p": 0.0052,
+   "temperature~alpha_e": -0.1189,
+   "temperature~mod_amplitude": 0.0193,
+   "temperature~mod_cycles": -0.017,
+   "alpha_n~alpha_p": 0.0015,
+   "alpha_n~alpha_e": -0.0002,
+   "alpha_n~mod_amplitude": -0.0012,
+   "alpha_n~mod_cycles": 0.0037,
+   "alpha_p~alpha_e": 0.0101,
+   "alpha_p~mod_amplitude": -0.001,
+   "alpha_p~mod_cycles": -0.0034,
+   "alpha_e~mod_amplitude": 0.0198,
+   "alpha_e~mod_cycles": -0.0119,
+   "mod_amplitude~mod_cycles": 0.0136
+  }
+ }
+}

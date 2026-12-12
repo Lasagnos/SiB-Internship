@@ -1,0 +1,5 @@
+continuo.py sha256 473acf4601b8
+sodium_constant: 308 campioni, livello fine; livello dei dati contro il dataset, scarto massimo 5.5e-03 nella scala normalizzata -> risultati/pavimento_dati/continuo_sodium_constant.npz (22.2 MB, sha256 3c7b9889734b; dataset sha256 243fa1228cec)
+lithium_constant: 308 campioni, livello fine; livello dei dati contro il dataset, scarto massimo 6.8e-03 nella scala normalizzata -> risultati/pavimento_dati/continuo_lithium_constant.npz (22.8 MB, sha256 91daa02b0308; dataset sha256 bb347c489319)
+sodium_modulated: 308 campioni, livello fine; livello dei dati contro il dataset, scarto massimo 1.1e-02 nella scala normalizzata -> risultati/pavimento_dati/continuo_sodium_modulated.npz (22.9 MB, sha256 40a0ae743d3c; dataset sha256 c0fc17b9c287)
+lithium_modulated: 308 campioni, livello fine; livello dei dati contro il dataset, scarto massimo 1.5e-02 nella scala normalizzata -> risultati/pavimento_dati/continuo_lithium_modulated.npz (23.2 MB, sha256 eb0bdb591d91; dataset sha256 157c24eab332)

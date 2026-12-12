@@ -1,0 +1,27 @@
+=== 2026-12-10 17:11:55 sul portatile; python 3.10.12, scipy 1.15.3
+----- python3 script/riepilogo_sale.py --latex risultati/tab_sale.tex  (sha256 f82148b5; conservazione_sale.json f5134582; valutazione_fp32.json b582f400; replica.json ac7b2756)
+
+Riferimento: violazione dei bracci sui soli dati (media dei semi)
+  sodium   constant   2.09e-04  (11 semi)
+  sodium   modulated  4.11e-04  (3 semi)
+  lithium  constant   1.71e-04  (11 semi)
+  lithium  modulated  3.88e-04  (3 semi)
+
+Tabella del sale: variazione della violazione contro il braccio sui soli dati, 2455 campioni, 400 epoche, FP32
+                                Na cost.        Li cost.         Na mod.         Li mod.   (tra parentesi i semi, se non tre)
+  Uniforme                   +26.6% (11)     +34.1% (11)          +22.9%           +8.8%
+  Vettore unico              +17.3% (11)     +24.2% (11)           -8.0%          -2.4%†
+  Per direzione             +12.4%‡ (11)     +26.0% (11)          -13.3%          -8.7%†
+  Globale                   +12.7%‡ (11)     +26.0% (11)           -9.6%          -5.5%†
+  Solo elettrolita           -11.0% (11)     +0.4%† (11)          -27.4%          -13.6%
+  Solo solidi                     +69.7%          +53.5%         +121.9%          +59.0%
+  Solidi, solo $x$                +55.3%          +45.6%         +103.4%          +35.7%
+  Solidi, solo $t$                +4.2%†          +21.8%          +23.7%          +24.5%
+  Senza $x$                  -0.2%‡ (11)    +12.7%‡ (11)          -17.8%           -8.4%
+  H1 della libreria              +215.4%         +563.2%             ---             ---
+  Relativa della libreria          -4.5%†          -2.1%†             ---             ---
+
+scritto risultati/tab_sale.tex
+
+Correlazione di rango fra variazione della violazione e di E0(c_e): 0.66 su 174 bracci con riferimento appaiato
+uscita: 0

@@ -1,0 +1,5896 @@
+{
+ "celle": {
+  "allocazione sodium_constant uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -10.753210790469339,
+   "negativi": 10,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.0010451917521361028,
+   "media_nuovi": -11.572383311687274,
+   "ic_t": [
+    -14.730247695499376,
+    -6.9526392669975845
+   ],
+   "media_primi": -8.568750733888177,
+   "segno": "",
+   "affermazione": "E5"
+  },
+  "allocazione sodium_constant uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 40.192344245947986,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0002791239699017383,
+   "media_nuovi": 44.55078825148947,
+   "ic_t": [
+    23.9827266129663,
+    54.652692352814334
+   ],
+   "media_primi": 28.569826897837363,
+   "segno": "",
+   "affermazione": "P1"
+  },
+  "allocazione sodium_constant uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 12.383315231535285,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.006990228597775454,
+   "media_nuovi": 14.443126054181384,
+   "ic_t": [
+    5.590280638058331,
+    18.75191622236725
+   ],
+   "media_primi": 6.890486371145688,
+   "segno": "",
+   "affermazione": "P5"
+  },
+  "allocazione sodium_constant vettore unico c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -26.8085609341129,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 1.1437404384329794e-07,
+   "media_nuovi": -24.680749502600904,
+   "ic_t": [
+    -30.127194547828438,
+    -23.63093157531021
+   ],
+   "media_primi": -32.48272475147822,
+   "segno": "",
+   "affermazione": "E3"
+  },
+  "allocazione sodium_constant vettore unico c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 60.819661562617675,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 3.435874633310586e-05,
+   "media_nuovi": 70.69600881571372,
+   "ic_t": [
+    40.92388912428855,
+    78.35690991624745
+   ],
+   "media_primi": 34.48273555436157,
+   "segno": "",
+   "affermazione": "P2"
+  },
+  "allocazione sodium_constant vettore unico c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 29.557470652669732,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 5.8706451171283896e-05,
+   "media_nuovi": 35.15658510119057,
+   "ic_t": [
+    19.463704633422086,
+    38.87731221637976
+   ],
+   "media_primi": 14.626498789947469,
+   "segno": "",
+   "affermazione": "P6"
+  },
+  "allocazione sodium_constant per direzione c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -27.964960181240404,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 3.3037815712164204e-07,
+   "media_nuovi": -27.192769293073322,
+   "ic_t": [
+    -30.341952967564623,
+    -25.666542324313312
+   ],
+   "media_primi": -30.024135883019273,
+   "segno": "",
+   "affermazione": "E1"
+  },
+  "allocazione sodium_constant per direzione c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 30.124023801141387,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0005675091638712887,
+   "media_nuovi": 37.43427108875365,
+   "ic_t": [
+    15.710236241924358,
+    42.97018421107737
+   ],
+   "media_primi": 10.630031034175339,
+   "segno": "",
+   "affermazione": "P3"
+  },
+  "allocazione sodium_constant per direzione c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 17.884962899384124,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.00028468274761159727,
+   "media_nuovi": 22.0300014913393,
+   "ic_t": [
+    10.20347952135159,
+    25.077444551295947
+   ],
+   "media_primi": 6.831526654170321,
+   "segno": "",
+   "affermazione": "P7"
+  },
+  "allocazione sodium_constant globale c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -26.1759438151314,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 6.837390995047631e-07,
+   "media_nuovi": -25.4307524353438,
+   "ic_t": [
+    -28.58447052711195,
+    -23.84735974458242
+   ],
+   "media_primi": -28.163120827898336,
+   "segno": "",
+   "affermazione": "E2"
+  },
+  "allocazione sodium_constant globale c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 32.72989586749699,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.00031413407253378045,
+   "media_nuovi": 39.03179163671571,
+   "ic_t": [
+    19.292034796870293,
+    44.83612338924945
+   ],
+   "media_primi": 15.924840482913746,
+   "segno": "",
+   "affermazione": "P4"
+  },
+  "allocazione sodium_constant globale c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 16.954829925992584,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0003607681053771105,
+   "media_nuovi": 20.326012295915604,
+   "ic_t": [
+    9.777114896422612,
+    23.714850323181924
+   ],
+   "media_primi": 7.965010272864537,
+   "segno": "",
+   "affermazione": "P8"
+  },
+  "allocazione lithium_constant uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -7.321703212346299,
+   "negativi": 9,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.006829188398788704,
+   "media_nuovi": -7.5147732696142135,
+   "ic_t": [
+    -11.184804266490167,
+    -3.621916817658777
+   ],
+   "media_primi": -6.806849726298528,
+   "segno": "*",
+   "affermazione": null
+  },
+  "allocazione lithium_constant uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 10.682947232697318,
+   "negativi": 5,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.3954650453911423,
+   "media_nuovi": 14.805529379096114,
+   "ic_t": [
+    -11.770334320768827,
+    29.041987929399472
+   ],
+   "media_primi": -0.31060515769947256,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -4.999627843544212,
+   "negativi": 8,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.45791142511090704,
+   "media_nuovi": -3.224549478085132,
+   "ic_t": [
+    -14.150359617501717,
+    3.2441300742661827
+   ],
+   "media_primi": -9.733170151435091,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant vettore unico c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -18.318438168191616,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 6.47900333060681e-05,
+   "media_nuovi": -17.75094758171564,
+   "ic_t": [
+    -21.508713385873747,
+    -15.248162458006453
+   ],
+   "media_primi": -19.83174639879421,
+   "segno": "",
+   "affermazione": "E8"
+  },
+  "allocazione lithium_constant vettore unico c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 21.54358212963714,
+   "negativi": 4,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.1485584680436169,
+   "media_nuovi": 27.251051633967645,
+   "ic_t": [
+    -4.020352106550684,
+    42.03651334004783
+   ],
+   "media_primi": 6.323663451422468,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant vettore unico c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -9.272114607585458,
+   "negativi": 9,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.19897302886118412,
+   "media_nuovi": -6.800885460942219,
+   "ic_t": [
+    -19.41303605111373,
+    -0.23660450835343294
+   ],
+   "media_primi": -15.86205899863409,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant per direzione c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -18.959190247164166,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 1.530710827521843e-05,
+   "media_nuovi": -19.062502449619906,
+   "ic_t": [
+    -21.672498797857042,
+    -16.335595376181324
+   ],
+   "media_primi": -18.683691040615518,
+   "segno": "",
+   "affermazione": "E6"
+  },
+  "allocazione lithium_constant per direzione c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 39.31775513078761,
+   "negativi": 2,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.033498931683623265,
+   "media_nuovi": 46.02525715088378,
+   "ic_t": [
+    5.789809207490149,
+    66.09694324332705
+   ],
+   "media_primi": 21.43108307719783,
+   "segno": "*",
+   "affermazione": null
+  },
+  "allocazione lithium_constant per direzione c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -4.279427465126997,
+   "negativi": 8,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.8082624334561722,
+   "media_nuovi": -0.4225796934109156,
+   "ic_t": [
+    -11.013702457832297,
+    2.011908369907278
+   ],
+   "media_primi": -14.56435485636988,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant globale c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -18.33986996289295,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 3.542837462850783e-05,
+   "media_nuovi": -18.533988966814228,
+   "ic_t": [
+    -21.34708466376353,
+    -15.440018580926573
+   ],
+   "media_primi": -17.82221928576955,
+   "segno": "",
+   "affermazione": "E7"
+  },
+  "allocazione lithium_constant globale c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 33.28088201875509,
+   "negativi": 2,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.05462503479108013,
+   "media_nuovi": 41.9185541719872,
+   "ic_t": [
+    0.9248390110592863,
+    58.85491791184296
+   ],
+   "media_primi": 10.247089610136134,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "allocazione lithium_constant globale c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -8.135121258838687,
+   "negativi": 9,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.09499717680556267,
+   "media_nuovi": -5.09338595813217,
+   "ic_t": [
+    -14.053644752880334,
+    -2.5832132281447873
+   ],
+   "media_primi": -16.246415394056065,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax sodium_constant contro solo dati c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -27.501256386958506,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 2.822108110330181e-07,
+   "media_nuovi": -27.700607793114656,
+   "ic_t": [
+    -29.96134160896984,
+    -25.121289432088446
+   ],
+   "media_primi": -26.96965263720878,
+   "segno": "",
+   "affermazione": "E4"
+  },
+  "senzax sodium_constant contro solo dati c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 18.243254614906395,
+   "negativi": 1,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.006852165075075255,
+   "media_nuovi": 24.10404066571352,
+   "ic_t": [
+    5.4057177234916765,
+    29.721599823227752
+   ],
+   "media_primi": 2.614491812754064,
+   "segno": "ddagger",
+   "affermazione": "N1"
+  },
+  "senzax sodium_constant contro solo dati c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 8.301811973694297,
+   "negativi": 3,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.016504241660889832,
+   "media_nuovi": 11.898640537765704,
+   "ic_t": [
+    0.8259012979550118,
+    15.26300198437307
+   ],
+   "media_primi": -1.2897308638294525,
+   "segno": "ddagger",
+   "affermazione": "N2"
+  },
+  "senzax sodium_constant contro uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -18.55325584655828,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.00011416255083932317,
+   "media_nuovi": -17.970912758534624,
+   "ic_t": [
+    -22.041812592055386,
+    -15.211806489345337
+   ],
+   "media_primi": -20.10617074795469,
+   "segno": "",
+   "affermazione": "U5"
+  },
+  "senzax sodium_constant contro uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -15.077027903777104,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0015873992738272154,
+   "media_nuovi": -13.884534055751395,
+   "ic_t": [
+    -21.750072082224104,
+    -8.867380952683302
+   ],
+   "media_primi": -18.25701149851233,
+   "segno": "",
+   "affermazione": "X1"
+  },
+  "senzax sodium_constant contro uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -3.635755893642845,
+   "negativi": 10,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.1895456277234789,
+   "media_nuovi": -2.1305148023749,
+   "ic_t": [
+    -6.6299920823640885,
+    -0.7363882151426915
+   ],
+   "media_primi": -7.649732137024031,
+   "segno": "ddagger",
+   "affermazione": "X2"
+  },
+  "senzax lithium_constant contro solo dati c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -17.318130428288928,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0002783692898748751,
+   "media_nuovi": -17.432700486576252,
+   "ic_t": [
+    -21.26582768937686,
+    -13.548307497001788
+   ],
+   "media_primi": -17.012610272856076,
+   "segno": "",
+   "affermazione": "E9"
+  },
+  "senzax lithium_constant contro solo dati c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 24.921939851115507,
+   "negativi": 2,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.06094639903729272,
+   "media_nuovi": 30.069735538078106,
+   "ic_t": [
+    -0.8035872210778949,
+    46.07702959965052
+   ],
+   "media_primi": 11.194484685881894,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax lithium_constant contro solo dati c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -4.6397859637479275,
+   "negativi": 8,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.6645180468738988,
+   "media_nuovi": -1.4526323502558771,
+   "ic_t": [
+    -16.792986373580522,
+    6.125373888214036
+   ],
+   "media_primi": -13.138862266393396,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax lithium_constant contro uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -10.652402867641982,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0018327924491479113,
+   "media_nuovi": -10.669363471714451,
+   "ic_t": [
+    -14.678952367501996,
+    -6.800190383134042
+   ],
+   "media_primi": -10.607174590115394,
+   "segno": "",
+   "affermazione": "U6"
+  },
+  "senzax lithium_constant contro uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 14.247608307936025,
+   "negativi": 3,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.10059419476416565,
+   "media_nuovi": 15.632744458082117,
+   "ic_t": [
+    0.7297032345382481,
+    26.349830411890164
+   ],
+   "media_primi": 10.553911907546434,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax lithium_constant contro uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 0.75831429621641,
+   "negativi": 5,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.7161245701713308,
+   "media_nuovi": 2.3879549085103324,
+   "ic_t": [
+    -9.476308820223945,
+    10.05583279108988
+   ],
+   "media_primi": -3.5873940032340497,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro solo dati c_e": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -31.557726797711837,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -38.15784138867024,
+    -24.336988867809882
+   ],
+   "media_primi": -31.557726797711837,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro solo dati c_s_n": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": 1.013493706829375,
+   "negativi": 2,
+   "n": 3,
+   "concorde": false,
+   "ic_t": [
+    -13.144159450711545,
+    17.19255653499385
+   ],
+   "media_primi": 1.013493706829375,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro solo dati c_s_p": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -10.05385417857965,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -18.504550441554592,
+    -0.8308700759406928
+   ],
+   "media_primi": -10.05385417857965,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -20.74980623407663,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -27.20876795540995,
+    -13.784031701190703
+   ],
+   "media_primi": -20.74980623407663,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -10.408467533357852,
+   "negativi": 2,
+   "n": 3,
+   "concorde": false,
+   "ic_t": [
+    -38.03790252672804,
+    27.6949463973031
+   ],
+   "media_primi": -10.408467533357852,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax sodium_modulated contro uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -8.565719585469004,
+   "negativi": 2,
+   "n": 3,
+   "concorde": false,
+   "ic_t": [
+    -29.619853785112028,
+    17.932905814039213
+   ],
+   "media_primi": -8.565719585469004,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro solo dati c_e": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -26.874623737015128,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -31.6968338183657,
+    -21.750950645818932
+   ],
+   "media_primi": -26.874623737015128,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro solo dati c_s_n": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -10.592160911896043,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -29.271823471795745,
+    12.363030087628646
+   ],
+   "media_primi": -10.592160911896043,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro solo dati c_s_p": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": 2.6975222752583163,
+   "negativi": 0,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -0.17554727979421925,
+    5.644109461707192
+   ],
+   "media_primi": 2.6975222752583163,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro uniforme c_e": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": -8.899802697424379,
+   "negativi": 3,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -21.15977577539573,
+    5.033186655678934
+   ],
+   "media_primi": -8.899802697424379,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro uniforme c_s_n": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": 11.83199189605495,
+   "negativi": 0,
+   "n": 3,
+   "concorde": true,
+   "ic_t": [
+    -7.69191506225172,
+    34.96596706387118
+   ],
+   "media_primi": 11.83199189605495,
+   "segno": "",
+   "affermazione": null
+  },
+  "senzax lithium_modulated contro uniforme c_s_p": {
+   "semi": [
+    0,
+    1,
+    2
+   ],
+   "media": 6.336924032185036,
+   "negativi": 1,
+   "n": 3,
+   "concorde": false,
+   "ic_t": [
+    -23.409602360038928,
+    45.96751451442549
+   ],
+   "media_primi": 6.336924032185036,
+   "segno": "dagger",
+   "affermazione": null
+  },
+  "meccanismo sodium_constant l2_rel_x": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -4.494183238863095,
+   "negativi": 10,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.001058255436877817,
+   "media_nuovi": -5.392188084941422,
+   "ic_t": [
+    -6.5454295799094675,
+    -2.4861911239896672
+   ],
+   "media_primi": -2.0995036493208956,
+   "segno": ""
+  },
+  "meccanismo lithium_constant l2_rel_x": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -5.4195468235536755,
+   "negativi": 10,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.0061078828708810914,
+   "media_nuovi": -6.010239521409809,
+   "ic_t": [
+    -8.212402041700495,
+    -2.7074566151235824
+   ],
+   "media_primi": -3.8443662959373186,
+   "segno": ""
+  },
+  "meccanismo sodium_constant l2_rel_xx": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -10.589431981638887,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 1.043991543600452e-05,
+   "media_nuovi": -11.174348645024718,
+   "ic_t": [
+    -12.634570234691367,
+    -8.590696763454918
+   ],
+   "media_primi": -9.029654212610009,
+   "segno": ""
+  },
+  "meccanismo lithium_constant l2_rel_xx": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": -7.504888336734205,
+   "negativi": 11,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.0007984792889770561,
+   "media_nuovi": -7.784278126038435,
+   "ic_t": [
+    -9.986852101303167,
+    -5.089019063643341
+   ],
+   "media_primi": -6.759848898589593,
+   "segno": ""
+  },
+  "meccanismo sodium_constant l2_rel_t": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 17.375216123488702,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 5.953810399423576e-08,
+   "media_nuovi": 17.11733730374625,
+   "ic_t": [
+    16.078201096072075,
+    18.65803132670416
+   ],
+   "media_primi": 18.062892976135235,
+   "segno": ""
+  },
+  "meccanismo lithium_constant l2_rel_t": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 6.728137674505885,
+   "negativi": 2,
+   "n": 11,
+   "concorde": false,
+   "p_nuovi": 0.015433736723643494,
+   "media_nuovi": 5.11064647652881,
+   "ic_t": [
+    3.4091542845869904,
+    9.947117972483287
+   ],
+   "media_primi": 11.041447535778085,
+   "segno": ""
+  },
+  "meccanismo sodium_constant l2_rel_tt": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 20.109873319269152,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 3.962390821138462e-07,
+   "media_nuovi": 19.761718376399855,
+   "ic_t": [
+    18.133724410572615,
+    22.054314355308378
+   ],
+   "media_primi": 21.038286500253953,
+   "segno": ""
+  },
+  "meccanismo lithium_constant l2_rel_tt": {
+   "semi": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "media": 7.799370004492812,
+   "negativi": 0,
+   "n": 11,
+   "concorde": true,
+   "p_nuovi": 0.00027621151439890054,
+   "media_nuovi": 6.494987468382568,
+   "ic_t": [
+    5.064374955643691,
+    10.465151262875217
+   ],
+   "media_primi": 11.277723434120125,
+   "segno": ""
+  }
+ },
+ "letture": {
+  "senzax_contro_concentrate": {
+   "sodium_constant contro vettore unico": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -0.5559488137793065,
+      "negativi": 6,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.11603885009785865,
+      "media_nuovi": -3.8713982278940158,
+      "ic_t": [
+       -6.211895755784436,
+       4.79070067702676
+      ],
+      "media_primi": 8.285249623859917
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -25.865453945370863,
+      "negativi": 11,
+      "n": 11,
+      "concorde": true,
+      "p_nuovi": 0.00010116828352560155,
+      "media_nuovi": -26.810348314490966,
+      "ic_t": [
+       -31.299249428534637,
+       -20.815455198354684
+      ],
+      "media_primi": -23.34573562771727
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -16.170753476898167,
+      "negativi": 11,
+      "n": 11,
+      "concorde": true,
+      "p_nuovi": 6.467440610877508e-05,
+      "media_nuovi": -17.057354348653146,
+      "ic_t": [
+       -19.58452206128378,
+       -12.892588000079074
+      ],
+      "media_primi": -13.806484485551564
+     }
+    },
+    "media_tre": {
+     "media": -17.29776188587401,
+     "negativi": 11,
+     "n": 11,
+     "p_nuovi": 6.806435656259552e-05
+    }
+   },
+   "sodium_constant contro per direzione": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 0.7095962671196759,
+      "negativi": 4,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.5949022514374391,
+      "media_nuovi": -0.6400557495935089,
+      "ic_t": [
+       -1.971095094070241,
+       3.3204753281752986
+      ],
+      "media_primi": 4.3086683116881686
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -8.943980796232852,
+      "negativi": 11,
+      "n": 11,
+      "concorde": true,
+      "p_nuovi": 0.002470080840423858,
+      "media_nuovi": -9.614590398687316,
+      "ic_t": [
+       -12.610845016620342,
+       -5.419486207552559
+      ],
+      "media_primi": -7.15568852302095
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -8.046755657426838,
+      "negativi": 11,
+      "n": 11,
+      "concorde": true,
+      "p_nuovi": 0.0059052681881892706,
+      "media_nuovi": -8.24833532114037,
+      "ic_t": [
+       -11.590515778595655,
+       -4.63503014085449
+      ],
+      "media_primi": -7.509209887524089
+     }
+    },
+    "media_tre": {
+     "media": -6.552971793352288,
+     "negativi": 11,
+     "n": 11,
+     "p_nuovi": 0.0006588936218642298
+    }
+   },
+   "sodium_constant contro globale": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -1.7186113241462981,
+      "negativi": 6,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.07429740609857897,
+      "media_nuovi": -2.961424696412232,
+      "ic_t": [
+       -4.60026251342126,
+       1.081428398800055
+      ],
+      "media_primi": 1.5955576685628599
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -10.853117386292702,
+      "negativi": 11,
+      "n": 11,
+      "concorde": true,
+      "p_nuovi": 0.004468806513319161,
+      "media_nuovi": -10.659803511954411,
+      "ic_t": [
+       -15.014490774381983,
+       -6.879940216173197
+      ],
+      "media_primi": -11.368621051194813
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -7.259950433812943,
+      "negativi": 9,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.03509405428327061,
+      "media_nuovi": -6.876584650792894,
+      "ic_t": [
+       -12.036561596525875,
+       -2.7194100984479386
+      ],
+      "media_primi": -8.28225918853307
+     }
+    },
+    "media_tre": {
+     "media": -7.566162333361827,
+     "negativi": 11,
+     "n": 11,
+     "p_nuovi": 0.0014615369397641693
+    }
+   },
+   "sodium_modulated contro vettore unico": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 1.0764459997213944,
+      "negativi": 1,
+      "n": 3,
+      "concorde": false,
+      "ic_t": [
+       -3.1123961956953328,
+       5.426013394451812
+      ],
+      "media_primi": 1.0764459997213944
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -21.755401155141016,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -33.61201859450708,
+       -8.042459922067845
+      ],
+      "media_primi": -21.755401155141016
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -18.293826484301864,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -21.17807687585438,
+       -15.315800648204858
+      ],
+      "media_primi": -18.293826484301864
+     }
+    },
+    "media_tre": {
+     "media": -15.758161974175053,
+     "negativi": 3,
+     "n": 3,
+     "p_nuovi": null
+    }
+   },
+   "sodium_modulated contro per direzione": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 5.6439590251124185,
+      "negativi": 0,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       3.138606608418426,
+       8.203440804879069
+      ],
+      "media_primi": 5.6439590251124185
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -9.817495713739255,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -28.31122726067227,
+       12.809288380147077
+      ],
+      "media_primi": -9.817495713739255
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -13.028959017975623,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -15.77778808907061,
+       -10.200410205499267
+      ],
+      "media_primi": -13.028959017975623
+     }
+    },
+    "media_tre": {
+     "media": -7.99145721656448,
+     "negativi": 3,
+     "n": 3,
+     "p_nuovi": null
+    }
+   },
+   "sodium_modulated contro globale": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 2.0322884156602696,
+      "negativi": 0,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       0.6474883783235352,
+       3.4340564050254985
+      ],
+      "media_primi": 2.0322884156602696
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -8.070927891950753,
+      "negativi": 2,
+      "n": 3,
+      "concorde": false,
+      "ic_t": [
+       -32.43989539184861,
+       23.828305338649546
+      ],
+      "media_primi": -8.070927891950753
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -11.29376296807132,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -16.161544076825262,
+       -6.175539801662988
+      ],
+      "media_primi": -11.29376296807132
+     }
+    },
+    "media_tre": {
+     "media": -7.320995489620455,
+     "negativi": 3,
+     "n": 3,
+     "p_nuovi": null
+    }
+   },
+   "lithium_constant contro vettore unico": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 1.2459148032257148,
+      "negativi": 5,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.8721336411595187,
+      "media_nuovi": 0.3861590525928009,
+      "ic_t": [
+       -1.8353790877995824,
+       4.2344313639324005
+      ],
+      "media_primi": 3.5385968049134853
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 4.852771597200758,
+      "negativi": 6,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.5054178062673585,
+      "media_nuovi": 4.500851063451864,
+      "ic_t": [
+       -9.353670928341574,
+       17.25963013489764
+      ],
+      "media_primi": 5.791226353864473
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 5.936685245148547,
+      "negativi": 6,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.30959584315490274,
+      "media_nuovi": 6.589312462631409,
+      "ic_t": [
+       -5.420214640070364,
+       16.130107428749895
+      ],
+      "media_primi": 4.19634599852758
+     }
+    },
+    "media_tre": {
+     "media": 3.660737019779958,
+     "negativi": 3,
+     "n": 11,
+     "p_nuovi": 0.10514387827119867
+    }
+   },
+   "lithium_constant contro per direzione": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 2.0533499551158765,
+      "negativi": 5,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.42305360930189684,
+      "media_nuovi": 2.032972754000337,
+      "ic_t": [
+       -1.7359674642394407,
+       5.7029692391482145
+      ],
+      "media_primi": 2.1076891580906496
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -8.654170164928379,
+      "negativi": 10,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.07354738720201648,
+      "media_nuovi": -8.820661895845497,
+      "ic_t": [
+       -16.044738044999008,
+       -1.7744427467978663
+      ],
+      "media_primi": -8.210192215816063
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -0.36714858075170104,
+      "negativi": 5,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.7308113399894159,
+      "media_nuovi": -0.9354278956107049,
+      "ic_t": [
+       -10.946590851785654,
+       9.233188044568585
+      ],
+      "media_primi": 1.148262925538975
+     }
+    },
+    "media_tre": {
+     "media": -3.4763973261113903,
+     "negativi": 8,
+     "n": 11,
+     "p_nuovi": 0.07992637381381268
+    }
+   },
+   "lithium_constant contro globale": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 1.269205966368382,
+      "negativi": 5,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.5267820009266926,
+      "media_nuovi": 1.3534379175929727,
+      "ic_t": [
+       -2.02056557673026,
+       4.453292632443051
+      ],
+      "media_primi": 1.0445874297694724
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": -3.9272985921241745,
+      "negativi": 7,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.21921092570234382,
+      "media_nuovi": -5.786075933786617,
+      "ic_t": [
+       -14.205956815278132,
+       5.346965731091835
+      ],
+      "media_primi": 1.0294409856423374
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "media": 3.690854549163869,
+      "negativi": 3,
+      "n": 11,
+      "concorde": false,
+      "p_nuovi": 0.6366317177406787,
+      "media_nuovi": 3.863263390777871,
+      "ic_t": [
+       -6.980340873788826,
+       13.381751075323912
+      ],
+      "media_primi": 3.2310976381931957
+     }
+    },
+    "media_tre": {
+     "media": -0.3386555948463247,
+     "negativi": 7,
+     "n": 11,
+     "p_nuovi": 0.576395063963289
+    }
+   },
+   "lithium_modulated contro vettore unico": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 2.631555956838024,
+      "negativi": 0,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       0.4589822370877572,
+       4.845949337203237
+      ],
+      "media_primi": 2.631555956838024
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -9.805985952229106,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -26.986745871643503,
+       10.89673028709015
+      ],
+      "media_primi": -9.805985952229106
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -4.437196675773266,
+      "negativi": 2,
+      "n": 3,
+      "concorde": false,
+      "ic_t": [
+       -19.33516623857231,
+       12.867975806290776
+      ],
+      "media_primi": -4.437196675773266
+     }
+    },
+    "media_tre": {
+     "media": -4.023868889272856,
+     "negativi": 2,
+     "n": 3,
+     "p_nuovi": null
+    }
+   },
+   "lithium_modulated contro per direzione": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 7.542613620754665,
+      "negativi": 0,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       4.650330519283585,
+       10.506003454149916
+      ],
+      "media_primi": 7.542613620754665
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -8.832238730019283,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -14.253721294250255,
+       -3.1071654559357897
+      ],
+      "media_primi": -8.832238730019283
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -6.007449753368121,
+      "negativi": 2,
+      "n": 3,
+      "concorde": false,
+      "ic_t": [
+       -18.214897382841897,
+       7.797534330103684
+      ],
+      "media_primi": -6.007449753368121
+     }
+    },
+    "media_tre": {
+     "media": -2.746950484358224,
+     "negativi": 3,
+     "n": 3,
+     "p_nuovi": null
+    }
+   },
+   "lithium_modulated contro globale": {
+    "canali": {
+     "c_e": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": 5.688067998881056,
+      "negativi": 0,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       1.0377751617703934,
+       10.528402301035111
+      ],
+      "media_primi": 5.688067998881056
+     },
+     "c_s_n": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -6.765150942506559,
+      "negativi": 3,
+      "n": 3,
+      "concorde": true,
+      "ic_t": [
+       -13.258370580626021,
+       0.15830900186082353
+      ],
+      "media_primi": -6.765150942506559
+     },
+     "c_s_p": {
+      "semi": [
+       0,
+       1,
+       2
+      ],
+      "media": -1.152003811582521,
+      "negativi": 2,
+      "n": 3,
+      "concorde": false,
+      "ic_t": [
+       -8.240055568191417,
+       6.420095121388458
+      ],
+      "media_primi": -1.152003811582521
+     }
+    },
+    "media_tre": {
+     "media": -0.8142336328118893,
+     "negativi": 3,
+     "n": 3,
+     "p_nuovi": null
+    }
+   }
+  },
+  "perdirezione_contro_globale": {
+   "sodium_constant c_e": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": -2.4180603090850283,
+    "negativi": 10,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.0020124441852862945,
+    "media_nuovi": -2.347600407278078,
+    "ic_t": [
+     -3.2336343319407046,
+     -1.6094080971496894
+    ],
+    "media_primi": -2.6059533805702286
+   },
+   "sodium_constant c_s_n": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": -2.040985146811865,
+    "negativi": 6,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.3347631656348995,
+    "media_nuovi": -1.2043443025019516,
+    "ic_t": [
+     -5.354934243507426,
+     1.165152607897313
+    ],
+    "media_primi": -4.272027398304967
+   },
+   "sodium_constant c_s_p": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": 0.7912985947464045,
+    "negativi": 5,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.23004907058726626,
+    "media_nuovi": 1.428275482698234,
+    "ic_t": [
+     -1.4052406520010607,
+     2.9406315969961794
+    ],
+    "media_primi": -0.907306439791807
+   },
+   "lithium_constant c_e": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": -0.7267041790752721,
+    "negativi": 6,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.3238580863324994,
+    "media_nuovi": -0.6072020630495972,
+    "ic_t": [
+     -1.7364242284764075,
+     0.27270464777715553
+    ],
+    "media_primi": -1.0453764884770715
+   },
+   "lithium_constant c_s_n": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": 4.973672966606596,
+    "negativi": 2,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.0036746755599845362,
+    "media_nuovi": 3.2410652235746085,
+    "ic_t": [
+     -0.464193519649303,
+     10.11016272307761
+    ],
+    "media_primi": 9.593960281358562
+   },
+   "lithium_constant c_s_p": {
+    "semi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "media": 4.181412302052028,
+    "negativi": 1,
+    "n": 11,
+    "concorde": false,
+    "p_nuovi": 0.0072022832674103025,
+    "media_nuovi": 5.02273567081798,
+    "ic_t": [
+     1.7505425615650605,
+     6.555534316899125
+    ],
+    "media_primi": 1.9378833186761553
+   }
+  },
+  "derivate": {
+   "colonne": [
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -83.3758289521205,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.937913987031027e-11,
+     "media_nuovi": -83.42227569116062,
+     "ic_t": [
+      -84.14298745895886,
+      -82.64339212501854
+     ],
+     "media_primi": -83.25197098134686
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -92.10276630574941,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.0501103935892395e-11,
+     "media_nuovi": -92.10067905096352,
+     "ic_t": [
+      -92.59068461796667,
+      -91.64440976498577
+     ],
+     "media_primi": -92.10833231851177
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -47.99061791589161,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.8864776746681143e-09,
+     "media_nuovi": -47.96390788219961,
+     "ic_t": [
+      -49.61925983561441,
+      -46.411881568862746
+     ],
+     "media_primi": -48.06184467240362
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -46.518659548533385,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.302220041405391e-09,
+     "media_nuovi": -46.41985271692947,
+     "ic_t": [
+      -48.384181200354135,
+      -44.716235993300465
+     ],
+     "media_primi": -46.782144432810476
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -84.84994824973923,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.883536920244107e-14,
+     "media_nuovi": -84.75718857504393,
+     "ic_t": [
+      -85.2449879916751,
+      -84.46479405580473
+     ],
+     "media_primi": -85.09730738225998
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -90.31533334432184,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.453343452118795e-13,
+     "media_nuovi": -90.21441240491308,
+     "ic_t": [
+      -90.62130784066818,
+      -90.01880110000529
+     ],
+     "media_primi": -90.58445584941187
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -43.43096917344929,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.767317820729889e-10,
+     "media_nuovi": -42.84762572351859,
+     "ic_t": [
+      -44.76707329035655,
+      -42.1267812888268
+     ],
+     "media_primi": -44.98655170659786
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -42.21340720343191,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 9.743143127683567e-10,
+     "media_nuovi": -41.466393058439465,
+     "ic_t": [
+      -43.69006821604089,
+      -40.77445852003551
+     ],
+     "media_primi": -44.20544492341176
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -49.00413828909018,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.733737105921276e-08,
+     "media_nuovi": -48.91446397941594,
+     "ic_t": [
+      -51.52275372414752,
+      -46.60682118163735
+     ],
+     "media_primi": -49.24326978155482
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -52.9587456366291,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.8080617290305145e-09,
+     "media_nuovi": -52.95336568680251,
+     "ic_t": [
+      -54.78449264620355,
+      -51.200458615643974
+     ],
+     "media_primi": -52.97309216949996
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -34.11800878388308,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.6288508582680615e-08,
+     "media_nuovi": -34.1042412655849,
+     "ic_t": [
+      -36.08730952061862,
+      -32.20704313809096
+     ],
+     "media_primi": -34.154722166011545
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -32.46496610975531,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.585582200041881e-09,
+     "media_nuovi": -32.607354732862234,
+     "ic_t": [
+      -34.19890691972325,
+      -30.775382453730384
+     ],
+     "media_primi": -32.08526311480352
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -88.67682716254217,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.4572691820818384e-13,
+     "media_nuovi": -88.48078492354418,
+     "ic_t": [
+      -89.07770329715815,
+      -88.28977214713167
+     ],
+     "media_primi": -89.1996064665368
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -95.27355955839488,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.6986842252382215e-13,
+     "media_nuovi": -95.20884770970676,
+     "ic_t": [
+      -95.47520384244763,
+      -95.08030514941439
+     ],
+     "media_primi": -95.44612448822984
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -56.05021958070909,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.3244564954228536e-11,
+     "media_nuovi": -55.44659808167733,
+     "ic_t": [
+      -57.308487016767295,
+      -54.82699258962982
+     ],
+     "media_primi": -57.65987691146042
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -55.42242709486627,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.0242844405043364e-10,
+     "media_nuovi": -54.5869376335711,
+     "ic_t": [
+      -56.90363577457725,
+      -53.98924270573187
+     ],
+     "media_primi": -57.650398991653425
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -82.54857594356874,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.807109623080349e-13,
+     "media_nuovi": -82.4287912181554,
+     "ic_t": [
+      -83.01900105288473,
+      -82.09058876424791
+     ],
+     "media_primi": -82.86800187800428
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -89.95058029605383,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.554669066609897e-13,
+     "media_nuovi": -89.82283967335354,
+     "ic_t": [
+      -90.27138658033975,
+      -89.63975476178967
+     ],
+     "media_primi": -90.29122195658788
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -22.282015925780737,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.81715985565187e-07,
+     "media_nuovi": -21.537668308826824,
+     "ic_t": [
+      -24.03214108152151,
+      -20.571568930735275
+     ],
+     "media_primi": -24.26694290432451
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -29.379893372074697,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.0878904846925603e-07,
+     "media_nuovi": -28.807757006711725,
+     "ic_t": [
+      -31.491740623153476,
+      -27.330655405908345
+     ],
+     "media_primi": -30.905590346375963
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -41.089069780790744,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.0171537790194751e-08,
+     "media_nuovi": -41.276385241587164,
+     "ic_t": [
+      -42.97113768479321,
+      -39.2664316113577
+     ],
+     "media_primi": -40.58956188533364
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -49.71845380686523,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.4682187509851892e-09,
+     "media_nuovi": -49.96112694872826,
+     "ic_t": [
+      -51.28377534870345,
+      -48.20075150420128
+     ],
+     "media_primi": -49.07132542856383
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -25.16349672407351,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 4.545690945185434e-08,
+     "media_nuovi": -24.836680474026686,
+     "ic_t": [
+      -26.65969973802825,
+      -23.69752338177663
+     ],
+     "media_primi": -26.035006724198396
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -25.29189071760626,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.651975074721614e-08,
+     "media_nuovi": -25.081445455798395,
+     "ic_t": [
+      -26.672362812357576,
+      -23.93695480675516
+     ],
+     "media_primi": -25.85307808242725
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -89.18959271494263,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.7964438606853416e-13,
+     "media_nuovi": -89.10317493089936,
+     "ic_t": [
+      -89.5876121064547,
+      -88.80573348060841
+     ],
+     "media_primi": -89.42004013905806
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -95.77352911979074,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.803425687267861e-13,
+     "media_nuovi": -95.74456071063177,
+     "ic_t": [
+      -95.98494141126372,
+      -95.57232929343262
+     ],
+     "media_primi": -95.8507782108813
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -48.4283473559092,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.3172208184212336e-11,
+     "media_nuovi": -47.83459180448606,
+     "ic_t": [
+      -49.74726086745132,
+      -47.14225638484139
+     ],
+     "media_primi": -50.011695493037585
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -46.491272064665594,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.53615389447935e-11,
+     "media_nuovi": -45.65031532631018,
+     "ic_t": [
+      -47.945988883600855,
+      -45.07464842739349
+     ],
+     "media_primi": -48.733823366946716
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -56.36087421357076,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.9359935249364704e-12,
+     "media_nuovi": -56.38958167336759,
+     "ic_t": [
+      -57.35686860620473,
+      -55.38748469149722
+     ],
+     "media_primi": -56.28432098744586
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -75.8381571459612,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.628147144176488e-13,
+     "media_nuovi": -75.78575174761075,
+     "ic_t": [
+      -76.57513204606308,
+      -75.12345989751329
+     ],
+     "media_primi": -75.97790487489571
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -36.91923413683667,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.8408161340763502e-09,
+     "media_nuovi": -36.68596631020681,
+     "ic_t": [
+      -38.325286693586804,
+      -35.54451379020417
+     ],
+     "media_primi": -37.541281674516334
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -37.49060841392264,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.8245818526689944e-09,
+     "media_nuovi": -36.955843082236825,
+     "ic_t": [
+      -38.949247427597285,
+      -36.066309416380484
+     ],
+     "media_primi": -38.916649298418136
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -39.953138903483016,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.5422487550816686e-09,
+     "media_nuovi": -40.16665515200957,
+     "ic_t": [
+      -41.331966769755354,
+      -38.60565308125997
+     ],
+     "media_primi": -39.383762240745526
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -49.206013015930736,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.1799776127391635e-10,
+     "media_nuovi": -49.50786470986131,
+     "ic_t": [
+      -50.45408587663,
+      -47.98830416676191
+     ],
+     "media_primi": -48.40107516544919
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -29.597814154140995,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.606220814628817e-09,
+     "media_nuovi": -29.267439939601047,
+     "ic_t": [
+      -30.833910196908565,
+      -28.383471743230835
+     ],
+     "media_primi": -30.47881205958086
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -28.53396377648505,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.734719228704077e-10,
+     "media_nuovi": -28.00447065038901,
+     "ic_t": [
+      -29.75817189871005,
+      -27.330384567806256
+     ],
+     "media_primi": -29.94594544607446
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -88.19276773323558,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.2129549361392497e-13,
+     "media_nuovi": -88.07496566385282,
+     "ic_t": [
+      -88.53545078836152,
+      -87.85987285684274
+     ],
+     "media_primi": -88.50690658492299
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -95.13818239607657,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.7985075154597587e-13,
+     "media_nuovi": -95.09820925206652,
+     "ic_t": [
+      -95.3553660517225,
+      -94.93029097512982
+     ],
+     "media_primi": -95.24477744676999
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -51.98598437750292,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 7.414210114273413e-11,
+     "media_nuovi": -51.677946005250405,
+     "ic_t": [
+      -53.11774402852476,
+      -50.880711477929694
+     ],
+     "media_primi": -52.80742003684298
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -50.64627796048178,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.7458530232748585e-10,
+     "media_nuovi": -50.22910560991622,
+     "ic_t": [
+      -51.88719421305468,
+      -49.43645325958427
+     ],
+     "media_primi": -51.75873756198996
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -72.80595394609985,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.9843753268109714e-13,
+     "media_nuovi": -72.59656018900864,
+     "ic_t": [
+      -73.43859542113098,
+      -72.18763438614116
+     ],
+     "media_primi": -73.36433729834305
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -86.08354825500398,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.5786044544802805e-13,
+     "media_nuovi": -85.93792749800298,
+     "ic_t": [
+      -86.45089536523479,
+      -85.72575347204622
+     ],
+     "media_primi": -86.47187027367333
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -30.586032783733263,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 8.973430528169588e-08,
+     "media_nuovi": -30.103329033722652,
+     "ic_t": [
+      -32.536907706886744,
+      -28.689858964561633
+     ],
+     "media_primi": -31.87324278376157
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -33.699288908432344,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.2440208393818762e-08,
+     "media_nuovi": -33.06778044377416,
+     "ic_t": [
+      -35.43406652605765,
+      -32.00995810836527
+     ],
+     "media_primi": -35.383311480854175
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -46.782110913952764,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.944406816799277e-11,
+     "media_nuovi": -46.874364416791515,
+     "ic_t": [
+      -47.87706344580348,
+      -45.709879326211414
+     ],
+     "media_primi": -46.53610157304945
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -52.085826752697066,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.8587784169425843e-11,
+     "media_nuovi": -52.33517549261171,
+     "ic_t": [
+      -53.119177438527565,
+      -51.07491198735039
+     ],
+     "media_primi": -51.42089677959135
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -34.40527536369153,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.4805683677549838e-10,
+     "media_nuovi": -34.12883356521374,
+     "ic_t": [
+      -35.27202970876432,
+      -33.55002190672748
+     ],
+     "media_primi": -35.142453492965636
+    },
+    {
+     "dataset": "sodium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -32.911188529619864,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.066175570108461e-10,
+     "media_nuovi": -32.56219371386083,
+     "ic_t": [
+      -33.972266269806084,
+      -31.866673399362234
+     ],
+     "media_primi": -33.841841371643966
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -91.47406588283899,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.696466160132106e-12,
+     "media_nuovi": -91.55405116871523,
+     "ic_t": [
+      -91.87778314184874,
+      -91.08919780774663
+     ],
+     "media_primi": -91.26077178716896
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -96.37809871952332,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.9523468432321648e-12,
+     "media_nuovi": -96.40884554329197,
+     "ic_t": [
+      -96.59122044358291,
+      -96.17745428425708
+     ],
+     "media_primi": -96.29610718947352
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -53.02722552654718,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.045835619845657e-10,
+     "media_nuovi": -53.078392747912275,
+     "ic_t": [
+      -54.70962878242614,
+      -51.403367071592676
+     ],
+     "media_primi": -52.89077960290688
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -60.33634591940722,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.923168643308511e-12,
+     "media_nuovi": -60.22154958119049,
+     "ic_t": [
+      -61.54012750231368,
+      -59.16852992344612
+     ],
+     "media_primi": -60.64246948798522
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -73.71695005434336,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.382210624282988e-10,
+     "media_nuovi": -73.69619395380553,
+     "ic_t": [
+      -75.33138585175374,
+      -72.19866714556275
+     ],
+     "media_primi": -73.7722996557775
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -89.35141328166627,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.864788589545925e-11,
+     "media_nuovi": -89.25103459952906,
+     "ic_t": [
+      -89.93412820395986,
+      -88.7989882605668
+     ],
+     "media_primi": -89.61908976736548
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -62.750082440423654,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 9.408821981847458e-09,
+     "media_nuovi": -62.99085343658889,
+     "ic_t": [
+      -64.77591713235678,
+      -60.83087792595634
+     ],
+     "media_primi": -62.10802645064971
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -73.86911141459987,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.6677538439365723e-09,
+     "media_nuovi": -74.11204100161927,
+     "ic_t": [
+      -75.3634825323378,
+      -72.45157535780055
+     ],
+     "media_primi": -73.22129918254818
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -70.47260008142015,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 9.286481228961067e-12,
+     "media_nuovi": -70.75690495177989,
+     "ic_t": [
+      -71.85845145129817,
+      -69.15132333217085
+     ],
+     "media_primi": -69.71445376046084
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -78.56934171489988,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.394969429556141e-12,
+     "media_nuovi": -78.65196204416961,
+     "ic_t": [
+      -79.67678006656712,
+      -77.51704296026719
+     ],
+     "media_primi": -78.34902083684729
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -53.9189407584784,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.68910621345924e-10,
+     "media_nuovi": -54.89111136182795,
+     "ic_t": [
+      -56.47498626735543,
+      -51.50793121304347
+     ],
+     "media_primi": -51.326485816212916
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "uniforme",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -54.14004492700359,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 4.794930622350448e-11,
+     "media_nuovi": -54.90375885063091,
+     "ic_t": [
+      -56.21177460539393,
+      -52.165151125021495
+     ],
+     "media_primi": -52.10347446399742
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -93.91344872314431,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.637655881094044e-12,
+     "media_nuovi": -93.93625257591094,
+     "ic_t": [
+      -94.2361341452857,
+      -93.60713148865656
+     ],
+     "media_primi": -93.85263844909998
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -97.66178890832671,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.6837634349886312e-12,
+     "media_nuovi": -97.67107603499983,
+     "ic_t": [
+      -97.79856302807862,
+      -97.53310165746295
+     ],
+     "media_primi": -97.63702323719838
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -55.763426561054935,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.110386735660313e-10,
+     "media_nuovi": -55.26424370372696,
+     "ic_t": [
+      -57.262051266153605,
+      -54.31522641229696
+     ],
+     "media_primi": -57.09458084726284
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -61.994588584935556,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.3374870264936595e-11,
+     "media_nuovi": -61.708322057751005,
+     "ic_t": [
+      -63.32386697548853,
+      -60.71116172732294
+     ],
+     "media_primi": -62.757965990761
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -62.24656296602787,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.1485854805815351e-07,
+     "media_nuovi": -61.77800814374987,
+     "ic_t": [
+      -65.08353074324735,
+      -59.608596526908165
+     ],
+     "media_primi": -63.49604249210256
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -84.69757820984195,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.096988439817253e-10,
+     "media_nuovi": -84.50751522988043,
+     "ic_t": [
+      -85.73831130290831,
+      -83.72534117513509
+     ],
+     "media_primi": -85.20441282307266
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -45.79853179050497,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.2887011732221412e-07,
+     "media_nuovi": -46.182342148026265,
+     "ic_t": [
+      -48.72104138326095,
+      -43.01297907284884
+     ],
+     "media_primi": -44.77503750378151
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -60.156180904486604,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.140373584011433e-08,
+     "media_nuovi": -60.75836329020264,
+     "ic_t": [
+      -62.57318388407176,
+      -57.86954839365656
+     ],
+     "media_primi": -58.55036120924387
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -68.96101954724887,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.646674626844365e-12,
+     "media_nuovi": -69.28346680630051,
+     "ic_t": [
+      -70.27352562603302,
+      -67.70375038837149
+     ],
+     "media_primi": -68.10116018977789
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -78.18337532118238,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 5.891639388404762e-12,
+     "media_nuovi": -78.27349160152207,
+     "ic_t": [
+      -79.29440465863308,
+      -77.1270233975063
+     ],
+     "media_primi": -77.94306524027658
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -46.646798324135105,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 8.331569063949843e-10,
+     "media_nuovi": -47.57912863499696,
+     "ic_t": [
+      -49.06244094951777,
+      -44.34265880558398
+     ],
+     "media_primi": -44.16058416183685
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "vettore unico",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -48.366080964172376,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 7.286467852958528e-10,
+     "media_nuovi": -48.987724378518365,
+     "ic_t": [
+      -50.558385227824154,
+      -46.26807853572041
+     ],
+     "media_primi": -46.70836519258305
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -94.25323342936389,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.123284389127764e-12,
+     "media_nuovi": -94.31244145687671,
+     "ic_t": [
+      -94.50202641543898,
+      -94.014911878099
+     ],
+     "media_primi": -94.0953453559963
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -97.83818731262504,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.4414004601250596e-12,
+     "media_nuovi": -97.85408760888586,
+     "ic_t": [
+      -97.97086072122684,
+      -97.71351654436505
+     ],
+     "media_primi": -97.79578652259619
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -52.84015663440218,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.5686426102528463e-10,
+     "media_nuovi": -53.029084044624526,
+     "ic_t": [
+      -54.29913452093535,
+      -51.42603428088838
+     ],
+     "media_primi": -52.3363502071426
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -59.051877692414884,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 7.909361685623993e-10,
+     "media_nuovi": -59.19935070153636,
+     "ic_t": [
+      -60.55107935253539,
+      -57.60658775549447
+     ],
+     "media_primi": -58.65861633475765
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -62.82001283393601,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 9.153342851468411e-09,
+     "media_nuovi": -62.543553327968496,
+     "ic_t": [
+      -64.77670299129011,
+      -60.96202492483436
+     ],
+     "media_primi": -63.557238183182676
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -83.93022827573266,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.3793367659520038e-11,
+     "media_nuovi": -83.68347234329647,
+     "ic_t": [
+      -84.69892007853484,
+      -83.19736286939481
+     ],
+     "media_primi": -84.58824409556249
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -56.54321411932116,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 8.796473060912776e-09,
+     "media_nuovi": -56.96778201046867,
+     "ic_t": [
+      -58.55857320056681,
+      -54.61356813678038
+     ],
+     "media_primi": -55.411033076261155
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -70.37371553670613,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.7134496581244888e-09,
+     "media_nuovi": -70.8506844045404,
+     "ic_t": [
+      -72.1001762410075,
+      -68.73985616025209
+     ],
+     "media_primi": -69.10179855581477
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -50.07454830042776,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 8.109659148088059e-10,
+     "media_nuovi": -50.989576700952966,
+     "ic_t": [
+      -52.4507755953875,
+      -47.81450653451502
+     ],
+     "media_primi": -47.63447256569389
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -66.63541777752192,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.499471317547104e-10,
+     "media_nuovi": -67.07740831515387,
+     "ic_t": [
+      -68.62837518780577,
+      -64.76028943174357
+     ],
+     "media_primi": -65.45677634383668
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -44.06427741717242,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 6.359011357257063e-09,
+     "media_nuovi": -45.34629562659731,
+     "ic_t": [
+      -46.70701692102151,
+      -41.545328679156924
+     ],
+     "media_primi": -40.64556219203937
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "per direzione",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -45.918264697366446,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 8.045266298109501e-09,
+     "media_nuovi": -46.8550819528343,
+     "ic_t": [
+      -48.39712074871624,
+      -43.55101135735319
+     ],
+     "media_primi": -43.420085349452165
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -93.99108661193372,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.5928752980352626e-12,
+     "media_nuovi": -94.05221177976082,
+     "ic_t": [
+      -94.26135345093107,
+      -93.73250771065248
+     ],
+     "media_primi": -93.82808616439479
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -97.69151338143824,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.3461370377639157e-12,
+     "media_nuovi": -97.70505306633052,
+     "ic_t": [
+      -97.84309348215649,
+      -97.54976603412864
+     ],
+     "media_primi": -97.65540755505891
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -53.72048015370149,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.2789130263735923e-10,
+     "media_nuovi": -53.746937384057155,
+     "ic_t": [
+      -55.10213396036868,
+      -52.37981278811827
+     ],
+     "media_primi": -53.64992753941973
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_e",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -60.12786827334806,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.6786806247192537e-10,
+     "media_nuovi": -60.25028449765281,
+     "ic_t": [
+      -61.42327796011462,
+      -58.873886591874914
+     ],
+     "media_primi": -59.80142500853543
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -63.593862108768754,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.2022897810852386e-09,
+     "media_nuovi": -63.11707865880402,
+     "ic_t": [
+      -65.32707806093289,
+      -61.94072926789049
+     ],
+     "media_primi": -64.86528464200802
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -85.06351154292973,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.137083940151245e-11,
+     "media_nuovi": -84.87017659043713,
+     "ic_t": [
+      -85.80133389496244,
+      -84.36133881968894
+     ],
+     "media_primi": -85.57907141624338
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -52.837094561065605,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.1493926144189168e-08,
+     "media_nuovi": -53.294065078624854,
+     "ic_t": [
+      -54.94217862939678,
+      -50.81849293466084
+     ],
+     "media_primi": -51.61850651424095
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_n",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -66.85893484572046,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 3.943493319269839e-09,
+     "media_nuovi": -67.50373424260695,
+     "ic_t": [
+      -68.86008064338617,
+      -64.96823411717597
+     ],
+     "media_primi": -65.13946978735645
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_x",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -63.39557184749558,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.7330085147750728e-11,
+     "media_nuovi": -63.977505408091574,
+     "ic_t": [
+      -64.96538843648887,
+      -61.89381181155608
+     ],
+     "media_primi": -61.84374901923962
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_xx",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -75.98156259776842,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 1.3641213788247308e-11,
+     "media_nuovi": -76.14655742431077,
+     "ic_t": [
+      -77.21356615494918,
+      -74.81146648528714
+     ],
+     "media_primi": -75.54157639365549
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_t",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -45.376637577926715,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 2.6750616835961294e-09,
+     "media_nuovi": -46.60446522876124,
+     "ic_t": [
+      -47.84955135327551,
+      -43.015482793781565
+     ],
+     "media_primi": -42.10243050903464
+    },
+    {
+     "dataset": "lithium_constant",
+     "braccio": "globale",
+     "canale": "c_s_p",
+     "derivata": "l2_rel_tt",
+     "semi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "media": -46.542823913174416,
+     "negativi": 11,
+     "n": 11,
+     "concorde": true,
+     "p_nuovi": 4.541211791890379e-09,
+     "media_nuovi": -47.4661805478505,
+     "ic_t": [
+      -48.94455798234575,
+      -44.24772264488778
+     ],
+     "media_primi": -44.080539554038204
+    }
+   ],
+   "min": -97.83818731262504,
+   "max": -22.282015925780737,
+   "tutti_i_semi": 96,
+   "separate": 96
+  },
+  "semi_primi_contro_nuovi": [
+   {
+    "dataset": "sodium_constant",
+    "braccio": "dati",
+    "canale": "c_e",
+    "primi": 0.0018492139435926126,
+    "nuovi": 0.0018154026019450986,
+    "p": 0.3519540908747035
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "dati",
+    "canale": "c_s_n",
+    "primi": 0.002000806594388652,
+    "nuovi": 0.001759750681385811,
+    "p": 0.04024405165621218
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "dati",
+    "canale": "c_s_p",
+    "primi": 0.002167443757491826,
+    "nuovi": 0.0019734308010289094,
+    "p": 0.056624036607126824
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "uniforme",
+    "canale": "c_e",
+    "primi": 0.0016889101316107699,
+    "nuovi": 0.0016032739673808455,
+    "p": 0.17280894915364237
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "uniforme",
+    "canale": "c_s_n",
+    "primi": 0.0025578489919426527,
+    "nuovi": 0.002510591490827483,
+    "p": 0.8971740870736621
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "uniforme",
+    "canale": "c_s_p",
+    "primi": 0.002316686716730097,
+    "nuovi": 0.002247265018760252,
+    "p": 0.44850362635882224
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_e",
+    "primi": 0.0012475360575206352,
+    "nuovi": 0.0013679625819712606,
+    "p": 0.04294514616352171
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_s_n",
+    "primi": 0.0026922405086630165,
+    "nuovi": 0.002967474236368964,
+    "p": 0.2864059923750664
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_s_p",
+    "primi": 0.0024830200278399966,
+    "nuovi": 0.002651541343954225,
+    "p": 0.09759266085559491
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "per direzione",
+    "canale": "c_e",
+    "primi": 0.00129323093782736,
+    "nuovi": 0.0013211449556739404,
+    "p": 0.37074738987681927
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "per direzione",
+    "canale": "c_s_n",
+    "primi": 0.002214313370035065,
+    "nuovi": 0.0023848938871388952,
+    "p": 0.23817796184070167
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "per direzione",
+    "canale": "c_s_p",
+    "primi": 0.0023141912668963554,
+    "nuovi": 0.0023944187656727424,
+    "p": 0.3569868069589686
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "globale",
+    "canale": "c_e",
+    "primi": 0.0013277161119944075,
+    "nuovi": 0.0013533051807271376,
+    "p": 0.39859442781366616
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "globale",
+    "canale": "c_s_n",
+    "primi": 0.0023139285053639905,
+    "nuovi": 0.002416908053319602,
+    "p": 0.23333473631398308
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "globale",
+    "canale": "c_s_p",
+    "primi": 0.002335852359588111,
+    "nuovi": 0.0023617154805607296,
+    "p": 0.7266900693617414
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "senza x",
+    "canale": "c_e",
+    "primi": 0.0013490985104676293,
+    "nuovi": 0.001312094699777857,
+    "p": 0.37472508265407617
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "senza x",
+    "canale": "c_s_n",
+    "primi": 0.0020505683048114534,
+    "nuovi": 0.0021479710425542286,
+    "p": 0.07794527263762518
+   },
+   {
+    "dataset": "sodium_constant",
+    "braccio": "senza x",
+    "canale": "c_s_p",
+    "primi": 0.0021402108478602196,
+    "nuovi": 0.002195017433605874,
+    "p": 0.5893923010141148
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "dati",
+    "canale": "c_e",
+    "primi": 0.0013417539298118154,
+    "nuovi": 0.001388708797596111,
+    "p": 0.4011259232517838
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "dati",
+    "canale": "c_s_n",
+    "primi": 0.0014147328360059426,
+    "nuovi": 0.0013168640092452197,
+    "p": 0.42776158268099285
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "dati",
+    "canale": "c_s_p",
+    "primi": 0.0017082470991528712,
+    "nuovi": 0.0017084654403602788,
+    "p": 0.9439317125971634
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "uniforme",
+    "canale": "c_e",
+    "primi": 0.0012482826071069126,
+    "nuovi": 0.0012835184860029106,
+    "p": 0.570574384024878
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "uniforme",
+    "canale": "c_s_n",
+    "primi": 0.001383636377831218,
+    "nuovi": 0.001417208910650319,
+    "p": 0.7955184181498492
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "uniforme",
+    "canale": "c_s_p",
+    "primi": 0.0015408281714017313,
+    "nuovi": 0.0016305441102560814,
+    "p": 0.35796875716880083
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_e",
+    "primi": 0.0010762672989539461,
+    "nuovi": 0.0011420206499045899,
+    "p": 0.3023439936898157
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_s_n",
+    "primi": 0.001504770468055617,
+    "nuovi": 0.0015543035048394592,
+    "p": 0.7504715172199309
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "vettore unico",
+    "canale": "c_s_p",
+    "primi": 0.0014276266522400348,
+    "nuovi": 0.0015687305745084245,
+    "p": 0.1928105846501081
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "per direzione",
+    "canale": "c_e",
+    "primi": 0.0010902217490362804,
+    "nuovi": 0.001123292718852218,
+    "p": 0.3859627898176999
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "per direzione",
+    "canale": "c_s_n",
+    "primi": 0.0016791222564536924,
+    "nuovi": 0.0017827594356838584,
+    "p": 0.6431898204427807
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "per direzione",
+    "canale": "c_s_p",
+    "primi": 0.0014574874484559192,
+    "nuovi": 0.0016930134341595219,
+    "p": 0.07813828249768563
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "globale",
+    "canale": "c_e",
+    "primi": 0.0011018458935830703,
+    "nuovi": 0.0011303424473773985,
+    "p": 0.47583295034213136
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "globale",
+    "canale": "c_s_n",
+    "primi": 0.0015397833865122904,
+    "nuovi": 0.0017280612931918006,
+    "p": 0.37547832602048403
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "globale",
+    "canale": "c_s_p",
+    "primi": 0.001429276944294517,
+    "nuovi": 0.0016111739767328461,
+    "p": 0.10896605118723138
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "senza x",
+    "canale": "c_e",
+    "primi": 0.0011140882789638731,
+    "nuovi": 0.0011457683866214728,
+    "p": 0.6340225416521984
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "senza x",
+    "canale": "c_s_n",
+    "primi": 0.0015356938807953348,
+    "nuovi": 0.001611169291618213,
+    "p": 0.6795518077474836
+   },
+   {
+    "dataset": "lithium_constant",
+    "braccio": "senza x",
+    "canale": "c_s_p",
+    "primi": 0.0014734262920731154,
+    "nuovi": 0.001662348148213708,
+    "p": 0.31808977108623837
+   }
+  ],
+  "eterogeneita": [
+   {
+    "sigla": "E1",
+    "media_primi": -30.024135883019273,
+    "media_nuovi": -27.192769293073326,
+    "p": 0.2525463599781677
+   },
+   {
+    "sigla": "E2",
+    "media_primi": -28.163120827898336,
+    "media_nuovi": -25.4307524353438,
+    "p": 0.22619012849121706
+   },
+   {
+    "sigla": "E3",
+    "media_primi": -32.48272475147822,
+    "media_nuovi": -24.6807495026009,
+    "p": 0.07649549610940612
+   },
+   {
+    "sigla": "E4",
+    "media_primi": -26.96965263720878,
+    "media_nuovi": -27.70060779311466,
+    "p": 0.8258042521397915
+   },
+   {
+    "sigla": "E5",
+    "media_primi": -8.568750733888177,
+    "media_nuovi": -11.572383311687275,
+    "p": 0.5081407651058449
+   },
+   {
+    "sigla": "E6",
+    "media_primi": -18.683691040615518,
+    "media_nuovi": -19.06250244961991,
+    "p": 0.8116422815091254
+   },
+   {
+    "sigla": "E7",
+    "media_primi": -17.82221928576955,
+    "media_nuovi": -18.53398896681423,
+    "p": 0.696024152702491
+   },
+   {
+    "sigla": "E8",
+    "media_primi": -19.83174639879421,
+    "media_nuovi": -17.75094758171564,
+    "p": 0.3816486418839839
+   },
+   {
+    "sigla": "E9",
+    "media_primi": -17.012610272856076,
+    "media_nuovi": -17.432700486576252,
+    "p": 0.8125744676366471
+   },
+   {
+    "sigla": "U1",
+    "media_primi": -21.308459947666787,
+    "media_nuovi": -15.37625586681452,
+    "p": 0.0706612948330973
+   },
+   {
+    "sigla": "U2",
+    "media_primi": -23.368541604790916,
+    "media_nuovi": -17.41311590261911,
+    "p": 0.039069908319429206
+   },
+   {
+    "sigla": "U3",
+    "media_primi": -11.4986642382405,
+    "media_nuovi": -11.759817205173938,
+    "p": 0.9523410509600897
+   },
+   {
+    "sigla": "U4",
+    "media_primi": -12.474438408168716,
+    "media_nuovi": -12.284484726700754,
+    "p": 0.9783382919375556
+   },
+   {
+    "sigla": "U5",
+    "media_primi": -20.10617074795469,
+    "media_nuovi": -17.970912758534627,
+    "p": 0.3884156584520919
+   },
+   {
+    "sigla": "U6",
+    "media_primi": -10.607174590115394,
+    "media_nuovi": -10.669363471714451,
+    "p": 0.9908084358442437
+   },
+   {
+    "sigla": "K1",
+    "media_primi": -2.6059533805702286,
+    "media_nuovi": -2.347600407278078,
+    "p": 0.7150330990830029
+   },
+   {
+    "sigla": "K2",
+    "media_primi": -1.0453764884770715,
+    "media_nuovi": -0.6072020630495972,
+    "p": 0.6588759180693002
+   },
+   {
+    "sigla": "P1",
+    "media_primi": 28.569826897837363,
+    "media_nuovi": 44.55078825148947,
+    "p": 0.4124932599622111
+   },
+   {
+    "sigla": "P2",
+    "media_primi": 34.48273555436157,
+    "media_nuovi": 70.69600881571372,
+    "p": 0.018385303322592892
+   },
+   {
+    "sigla": "P3",
+    "media_primi": 10.630031034175339,
+    "media_nuovi": 37.43427108875365,
+    "p": 0.00541835050103584
+   },
+   {
+    "sigla": "P4",
+    "media_primi": 15.924840482913746,
+    "media_nuovi": 39.0317916367157,
+    "p": 0.0211646009572641
+   },
+   {
+    "sigla": "P5",
+    "media_primi": 6.890486371145688,
+    "media_nuovi": 14.443126054181386,
+    "p": 0.1099575976794237
+   },
+   {
+    "sigla": "P6",
+    "media_primi": 14.626498789947469,
+    "media_nuovi": 35.15658510119058,
+    "p": 0.00257632217066015
+   },
+   {
+    "sigla": "P7",
+    "media_primi": 6.831526654170321,
+    "media_nuovi": 22.030001491339302,
+    "p": 0.008716585065761302
+   },
+   {
+    "sigla": "P8",
+    "media_primi": 7.965010272864537,
+    "media_nuovi": 20.3260122959156,
+    "p": 0.08337838611863302
+   },
+   {
+    "sigla": "N1",
+    "media_primi": 2.614491812754064,
+    "media_nuovi": 24.10404066571352,
+    "p": 0.013535918041744864
+   },
+   {
+    "sigla": "N2",
+    "media_primi": -1.2897308638294525,
+    "media_nuovi": 11.898640537765704,
+    "p": 0.009613516510349116
+   },
+   {
+    "sigla": "X1",
+    "media_primi": -18.25701149851233,
+    "media_nuovi": -13.884534055751395,
+    "p": 0.6368693802249962
+   },
+   {
+    "sigla": "X2",
+    "media_primi": -7.649732137024031,
+    "media_nuovi": -2.1305148023748997,
+    "p": 0.008445511860623318
+   },
+   {
+    "sigla": "Q1",
+    "media_primi": 24.78886153894561,
+    "media_nuovi": 27.292813610916472,
+    "p": 0.7848451770755591
+   },
+   {
+    "sigla": "Q2",
+    "media_primi": 5.572505978419755,
+    "media_nuovi": 21.709292910717075,
+    "p": 0.23935399485887054
+   },
+   {
+    "sigla": "Q3",
+    "media_primi": 7.829114832067223,
+    "media_nuovi": 14.182204069270705,
+    "p": 0.2931950245011872
+   },
+   {
+    "sigla": "Q4",
+    "media_primi": 9.019622965445295,
+    "media_nuovi": 14.134829591334473,
+    "p": 0.34519606236129774
+   },
+   {
+    "sigla": "Q5",
+    "media_primi": 32.59707968044713,
+    "media_nuovi": 34.66729897285441,
+    "p": 0.8504915135587958
+   },
+   {
+    "sigla": "Q6",
+    "media_primi": 16.057501952297788,
+    "media_nuovi": 27.26975426257121,
+    "p": 0.06424587121497867
+   },
+   {
+    "sigla": "Q7",
+    "media_primi": 18.20012422411062,
+    "media_nuovi": 28.886914574763786,
+    "p": 0.10655900545608098
+   },
+   {
+    "sigla": "Q8",
+    "media_primi": 18.32474390609453,
+    "media_nuovi": 28.875748765741125,
+    "p": 0.10601596202345721
+   },
+   {
+    "sigla": "N3",
+    "media_primi": -3.580105411959,
+    "media_nuovi": 1.0733501394322194,
+    "p": 0.25168895737733155
+   },
+   {
+    "sigla": "N4",
+    "media_primi": 3.1619646708609657,
+    "media_nuovi": 16.290094282434996,
+    "p": 0.12649953919470655
+   }
+  ]
+ }
+}

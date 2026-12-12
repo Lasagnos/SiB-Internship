@@ -1,0 +1,385 @@
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 5899.62902820276 and h = 1.08482757000531e-59, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 11267.2754858276 and h = 1.53868601146742e-58, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 8009.60409184531 and h = 1.67734306939566e-61, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 6721.34224488805 and h = 8.19062564807609e-61, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 7154.14982300508 and h = 9.79113934654692e-59, the corrector convergence failed repeatedly or with |h| = hmin.
+====================================================================
+   DATASET GENERATION - Lithium (Li-ion), corrente constant
+====================================================================
+
+      istantanee per simulazione: 100
+
+[1/4] Capacita' della cella virtuale
+      capacita' misurata a 0.10C nominale: 5.077 Ah (scarica di 31366 s a 0.583 A)
+      C-rate 0.1-0.5 corrisponde a 0.508-2.539 A su questa cella
+
+[2/4] Verifica che ogni parametro campionato agisca davvero
+      c_rate         variazione media   63.27% della dev.std. di riferimento (su c_e; c_e 63.27%, c_s_n 2.56%, c_s_p 7.13%)
+      bruggeman      variazione media   27.39% della dev.std. di riferimento (su c_e; c_e 27.39%, c_s_n 1.97%, c_s_p 0.38%)
+      c_e_init       variazione media   93.60% della dev.std. di riferimento (su c_e; c_e 93.60%, c_s_n 0.71%, c_s_p 0.02%)
+      t_plus_factor  variazione media    7.76% della dev.std. di riferimento (su c_e; c_e 7.76%, c_s_n 0.66%, c_s_p 0.15%)
+      temperature    variazione media   43.60% della dev.std. di riferimento (su c_e; c_e 43.60%, c_s_n 2.06%, c_s_p 2.92%)
+      alpha_n        variazione media    3.89% della dev.std. di riferimento (su c_s_n; c_e 0.79%, c_s_n 3.89%, c_s_p 3.89%)
+      alpha_p        variazione media   45.98% della dev.std. di riferimento (su c_s_p; c_e 0.25%, c_s_n 0.64%, c_s_p 45.98%)
+      alpha_e        variazione media   98.33% della dev.std. di riferimento (su c_e; c_e 98.33%, c_s_n 3.73%, c_s_p 1.00%)
+
+      [?] parametri che non arrivano a qualche canale (sotto il 1% della sua dev.std.):
+          bruggeman      quasi assente da c_s_p
+          c_e_init       quasi assente da c_s_n, c_s_p
+          t_plus_factor  quasi assente da c_s_n, c_s_p
+          alpha_n        quasi assente da c_e
+          alpha_p        quasi assente da c_e, c_s_n
+          alpha_e        quasi assente da c_s_p
+          Non e' un errore: puo' essere la geometria (alpha_p non deve
+          muovere l'anodo) oppure una dipendenza che manca al parameter set.
+          Va deciso parametro per parametro, non ignorato.
+      tutti i parametri campionati modificano la soluzione
+
+[3/4] Disegno di Sobol con scrambling, 4096 punti (seed 42), simulati tutti
+      [!] SolverError al punto 66: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      100/4096 punti simulati  (86 validi, 14 scartati, 10.8 punti/s)
+      200/4096 punti simulati  (172 validi, 28 scartati, 11.1 punti/s)
+      300/4096 punti simulati  (255 validi, 45 scartati, 11.2 punti/s)
+      400/4096 punti simulati  (340 validi, 60 scartati, 11.2 punti/s)
+      [!] SolverError al punto 497: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      500/4096 punti simulati  (423 validi, 77 scartati, 11.2 punti/s)
+      [!] SolverError al punto 570: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      600/4096 punti simulati  (504 validi, 96 scartati, 11.2 punti/s)
+      700/4096 punti simulati  (585 validi, 115 scartati, 11.2 punti/s)
+      800/4096 punti simulati  (668 validi, 132 scartati, 11.2 punti/s)
+      900/4096 punti simulati  (751 validi, 149 scartati, 11.2 punti/s)
+      1000/4096 punti simulati  (838 validi, 162 scartati, 11.2 punti/s)
+      1100/4096 punti simulati  (925 validi, 175 scartati, 11.2 punti/s)
+      1200/4096 punti simulati  (1010 validi, 190 scartati, 11.2 punti/s)
+      1300/4096 punti simulati  (1098 validi, 202 scartati, 11.3 punti/s)
+      1400/4096 punti simulati  (1182 validi, 218 scartati, 11.2 punti/s)
+      1500/4096 punti simulati  (1268 validi, 232 scartati, 11.2 punti/s)
+      1600/4096 punti simulati  (1351 validi, 249 scartati, 11.2 punti/s)
+      1700/4096 punti simulati  (1435 validi, 265 scartati, 11.2 punti/s)
+      1800/4096 punti simulati  (1519 validi, 281 scartati, 11.2 punti/s)
+      1900/4096 punti simulati  (1599 validi, 301 scartati, 11.2 punti/s)
+      2000/4096 punti simulati  (1687 validi, 313 scartati, 11.3 punti/s)
+      2100/4096 punti simulati  (1766 validi, 334 scartati, 11.3 punti/s)
+      2200/4096 punti simulati  (1850 validi, 350 scartati, 11.2 punti/s)
+      2300/4096 punti simulati  (1937 validi, 363 scartati, 11.2 punti/s)
+      2400/4096 punti simulati  (2021 validi, 379 scartati, 11.2 punti/s)
+      2500/4096 punti simulati  (2102 validi, 398 scartati, 11.2 punti/s)
+      2600/4096 punti simulati  (2189 validi, 411 scartati, 11.2 punti/s)
+      2700/4096 punti simulati  (2273 validi, 427 scartati, 11.2 punti/s)
+      2800/4096 punti simulati  (2354 validi, 446 scartati, 11.2 punti/s)
+      2900/4096 punti simulati  (2435 validi, 465 scartati, 11.2 punti/s)
+      3000/4096 punti simulati  (2518 validi, 482 scartati, 11.2 punti/s)
+      3100/4096 punti simulati  (2600 validi, 500 scartati, 11.2 punti/s)
+      3200/4096 punti simulati  (2682 validi, 518 scartati, 11.2 punti/s)
+      3300/4096 punti simulati  (2768 validi, 532 scartati, 11.2 punti/s)
+      3400/4096 punti simulati  (2857 validi, 543 scartati, 11.2 punti/s)
+      3500/4096 punti simulati  (2941 validi, 559 scartati, 11.2 punti/s)
+      3600/4096 punti simulati  (3028 validi, 572 scartati, 11.2 punti/s)
+      3700/4096 punti simulati  (3111 validi, 589 scartati, 11.2 punti/s)
+      3800/4096 punti simulati  (3189 validi, 611 scartati, 11.2 punti/s)
+      3900/4096 punti simulati  (3275 validi, 625 scartati, 11.2 punti/s)
+
+[4/4] Salvataggio
+====================================================================
+   Disegno     : 4096 punti, tutti simulati
+   Validi      : 3437 (83.9%)
+   Scartati    :   608  concentrazione_irreale
+   Scartati    :    46  elettrolita_esaurito
+   Scartati    :     5  solver:SolverError
+   Tempo       : 367 s (0.09 s per punto)
+   X (3437, 8) float64  Y (3437, 62, 100) float32  I_t (3437, 100) float32
+   Y_s_n (3437, 20, 100)  Y_s_p (3437, 20, 100)  V (3437, 100)  T (3437,)  
+   residuo: N_e (3437, 61, 100)  EPS_C (3437, 60, 100)  SRC (3437, 60, 100)  (campi solidi e osservabile)
+   Salvato in  : dati/dataset_lithium_constant.npz
+====================================================================
+
+====================================================================
+   DATASET GENERATION - Lithium (Li-ion), corrente modulated
+====================================================================
+
+      istantanee per simulazione: 100  ->  4.0 punti per oscillazione al massimo dei cicli (25)
+      [!] SOTTO 8 PUNTI PER OSCILLAZIONE. Il bersaglio stesso sara' mal risolto
+          in tempo nella fascia alta dei cicli, e nessuna architettura potra'
+          recuperarlo: il controllo sul residuo misurato su questi campi passa
+          da 0.117% a 25 punti per oscillazione a 5.245% a 4. Per 16 punti
+          servono --n-time 400.
+          Si procede comunque: cosi' si riproducono i dataset esistenti.
+
+[1/4] Capacita' della cella virtuale
+      capacita' misurata a 0.10C nominale: 5.077 Ah (scarica di 31366 s a 0.583 A)
+      C-rate 0.1-0.5 corrisponde a 0.508-2.539 A su questa cella
+
+[2/4] Verifica che ogni parametro campionato agisca davvero
+      c_rate         variazione media   61.06% della dev.std. di riferimento (su c_e; c_e 61.06%, c_s_n 2.86%, c_s_p 7.38%)
+      bruggeman      variazione media   26.54% della dev.std. di riferimento (su c_e; c_e 26.54%, c_s_n 2.07%, c_s_p 0.39%)
+      c_e_init       variazione media   89.03% della dev.std. di riferimento (su c_e; c_e 89.03%, c_s_n 0.75%, c_s_p 0.04%)
+      t_plus_factor  variazione media    7.53% della dev.std. di riferimento (su c_e; c_e 7.53%, c_s_n 0.70%, c_s_p 0.16%)
+      temperature    variazione media   42.10% della dev.std. di riferimento (su c_e; c_e 42.10%, c_s_n 2.25%, c_s_p 2.94%)
+      alpha_n        variazione media   12.47% della dev.std. di riferimento (su c_e; c_e 12.47%, c_s_n 5.30%, c_s_p 2.62%)
+      alpha_p        variazione media   46.72% della dev.std. di riferimento (su c_s_p; c_e 2.62%, c_s_n 0.54%, c_s_p 46.72%)
+      alpha_e        variazione media   95.05% della dev.std. di riferimento (su c_e; c_e 95.05%, c_s_n 3.93%, c_s_p 1.05%)
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 7380.60917500041 and h = 2.77783969347553e-60, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 9541.66211216921 and h = 5.65964161012195e-59, the corrector convergence failed repeatedly or with |h| = hmin.
+      mod_amplitude  variazione media   21.00% della dev.std. di riferimento (su c_e; c_e 21.00%, c_s_n 1.50%, c_s_p 2.88%)
+      mod_cycles     variazione media   24.57% della dev.std. di riferimento (su c_e; c_e 24.57%, c_s_n 1.94%, c_s_p 3.27%)
+
+      [?] parametri che non arrivano a qualche canale (sotto il 1% della sua dev.std.):
+          bruggeman      quasi assente da c_s_p
+          c_e_init       quasi assente da c_s_n, c_s_p
+          t_plus_factor  quasi assente da c_s_n, c_s_p
+          alpha_p        quasi assente da c_s_n
+          Non e' un errore: puo' essere la geometria (alpha_p non deve
+          muovere l'anodo) oppure una dipendenza che manca al parameter set.
+          Va deciso parametro per parametro, non ignorato.
+      tutti i parametri campionati modificano la soluzione
+
+[3/4] Disegno di Sobol con scrambling, 4096 punti (seed 42), simulati tutti
+      [!] SolverError al punto 42: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      100/4096 punti simulati  (74 validi, 26 scartati, 8.8 punti/s)
+      300/4096 punti simulati  (224 validi, 76 scartati, 8.9 punti/s)
+      400/4096 punti simulati  (301 validi, 99 scartati, 8.9 punti/s)
+      500/4096 punti simulati  (373 validi, 127 scartati, 8.9 punti/s)
+      600/4096 punti simulati  (450 validi, 150 scartati, 8.9 punti/s)
+      700/4096 punti simulati  (523 validi, 177 scartati, 8.9 punti/s)
+      800/4096 punti simulati  (598 validi, 202 scartati, 8.9 punti/s)
+      900/4096 punti simulati  (675 validi, 225 scartati, 8.9 punti/s)
+      1000/4096 punti simulati  (749 validi, 251 scartati, 8.9 punti/s)
+      1100/4096 punti simulati  (830 validi, 270 scartati, 8.8 punti/s)
+      1200/4096 punti simulati  (905 validi, 295 scartati, 8.8 punti/s)
+      1300/4096 punti simulati  (977 validi, 323 scartati, 8.8 punti/s)
+      1400/4096 punti simulati  (1052 validi, 348 scartati, 8.8 punti/s)
+      1500/4096 punti simulati  (1127 validi, 373 scartati, 8.8 punti/s)
+      1600/4096 punti simulati  (1204 validi, 396 scartati, 8.8 punti/s)
+      1700/4096 punti simulati  (1276 validi, 424 scartati, 8.8 punti/s)
+      1900/4096 punti simulati  (1425 validi, 475 scartati, 8.8 punti/s)
+      2000/4096 punti simulati  (1507 validi, 493 scartati, 8.8 punti/s)
+      2100/4096 punti simulati  (1582 validi, 518 scartati, 8.8 punti/s)
+      2200/4096 punti simulati  (1663 validi, 537 scartati, 8.8 punti/s)
+      2300/4096 punti simulati  (1744 validi, 556 scartati, 8.8 punti/s)
+      2400/4096 punti simulati  (1819 validi, 581 scartati, 8.8 punti/s)
+      2500/4096 punti simulati  (1893 validi, 607 scartati, 8.8 punti/s)
+      2600/4096 punti simulati  (1970 validi, 630 scartati, 8.8 punti/s)
+      2700/4096 punti simulati  (2042 validi, 658 scartati, 8.8 punti/s)
+      [!] SolverError al punto 2761: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      2800/4096 punti simulati  (2117 validi, 683 scartati, 8.8 punti/s)
+      2900/4096 punti simulati  (2187 validi, 713 scartati, 8.8 punti/s)
+      3000/4096 punti simulati  (2265 validi, 735 scartati, 8.8 punti/s)
+      3100/4096 punti simulati  (2337 validi, 763 scartati, 8.8 punti/s)
+      3200/4096 punti simulati  (2410 validi, 790 scartati, 8.8 punti/s)
+      3300/4096 punti simulati  (2487 validi, 813 scartati, 8.8 punti/s)
+      3400/4096 punti simulati  (2562 validi, 838 scartati, 8.8 punti/s)
+      3500/4096 punti simulati  (2636 validi, 864 scartati, 8.8 punti/s)
+      3600/4096 punti simulati  (2711 validi, 889 scartati, 8.8 punti/s)
+      3700/4096 punti simulati  (2787 validi, 913 scartati, 8.8 punti/s)
+      3800/4096 punti simulati  (2858 validi, 942 scartati, 8.8 punti/s)
+      3900/4096 punti simulati  (2933 validi, 967 scartati, 8.8 punti/s)
+
+[4/4] Salvataggio
+====================================================================
+   Disegno     : 4096 punti, tutti simulati
+   Validi      : 3084 (75.3%)
+   Scartati    :   873  concentrazione_irreale
+   Scartati    :   137  elettrolita_esaurito
+   Scartati    :     2  solver:SolverError
+   Tempo       : 467 s (0.11 s per punto)
+   X (3084, 10) float64  Y (3084, 62, 100) float32  I_t (3084, 100) float32
+   Y_s_n (3084, 20, 100)  Y_s_p (3084, 20, 100)  V (3084, 100)  T (3084,)  
+   residuo: N_e (3084, 61, 100)  EPS_C (3084, 60, 100)  SRC (3084, 60, 100)  (campi solidi e osservabile)
+   Salvato in  : dati/dataset_lithium_modulated.npz
+====================================================================
+
+====================================================================
+   DATASET GENERATION - Sodium (Na-ion), corrente constant
+====================================================================
+
+      istantanee per simulazione: 100
+
+[1/4] Capacita' della cella virtuale
+      capacita' misurata a 0.10C nominale: 0.003 Ah (scarica di 31383 s a 0.000 A)
+      C-rate 0.1-0.5 corrisponde a 0.000-0.001 A su questa cella
+
+[2/4] Verifica che ogni parametro campionato agisca davvero
+      nota: al centro del box vengono extrapolati k_n lower
+      c_rate         variazione media   46.29% della dev.std. di riferimento (su c_e; c_e 46.29%, c_s_n 7.38%, c_s_p 4.90%)
+      bruggeman      variazione media   20.79% della dev.std. di riferimento (su c_e; c_e 20.79%, c_s_n 0.09%, c_s_p 1.86%)
+      c_e_init       variazione media  111.48% della dev.std. di riferimento (su c_e; c_e 111.48%, c_s_n 0.02%, c_s_p 0.46%)
+      t_plus_factor  variazione media   15.23% della dev.std. di riferimento (su c_e; c_e 15.23%, c_s_n 0.47%, c_s_p 1.47%)
+      temperature    variazione media   38.22% della dev.std. di riferimento (su c_e; c_e 38.22%, c_s_n 8.71%, c_s_p 7.28%)
+      alpha_n        variazione media   42.21% della dev.std. di riferimento (su c_s_p; c_e 2.61%, c_s_n 24.84%, c_s_p 42.21%)
+      alpha_p        variazione media   29.05% della dev.std. di riferimento (su c_s_p; c_e 1.51%, c_s_n 16.27%, c_s_p 29.05%)
+      alpha_e        variazione media   68.58% della dev.std. di riferimento (su c_e; c_e 68.58%, c_s_n 0.22%, c_s_p 5.32%)
+
+      [?] parametri che non arrivano a qualche canale (sotto il 1% della sua dev.std.):
+          bruggeman      quasi assente da c_s_n
+          c_e_init       quasi assente da c_s_n, c_s_p
+          t_plus_factor  quasi assente da c_s_n
+          alpha_e        quasi assente da c_s_n
+          Non e' un errore: puo' essere la geometria (alpha_p non deve
+          muovere l'anodo) oppure una dipendenza che manca al parameter set.
+          Va deciso parametro per parametro, non ignorato.
+      tutti i parametri campionati modificano la soluzione
+
+[3/4] Disegno di Sobol con scrambling, 4096 punti (seed 42), simulati tutti
+      100/4096 punti simulati  (93 validi, 7 scartati, 4.1 punti/s)
+      200/4096 punti simulati  (184 validi, 16 scartati, 4.0 punti/s)
+      300/4096 punti simulati  (275 validi, 25 scartati, 4.2 punti/s)
+      400/4096 punti simulati  (369 validi, 31 scartati, 4.3 punti/s)
+      500/4096 punti simulati  (460 validi, 40 scartati, 4.2 punti/s)
+      600/4096 punti simulati  (550 validi, 50 scartati, 4.3 punti/s)
+      700/4096 punti simulati  (641 validi, 59 scartati, 4.1 punti/s)
+      800/4096 punti simulati  (734 validi, 66 scartati, 4.1 punti/s)
+      900/4096 punti simulati  (826 validi, 74 scartati, 4.2 punti/s)
+      1000/4096 punti simulati  (919 validi, 81 scartati, 4.2 punti/s)
+      1100/4096 punti simulati  (1011 validi, 89 scartati, 4.2 punti/s)
+      1200/4096 punti simulati  (1099 validi, 101 scartati, 4.2 punti/s)
+      1300/4096 punti simulati  (1193 validi, 107 scartati, 4.2 punti/s)
+      1400/4096 punti simulati  (1286 validi, 114 scartati, 4.2 punti/s)
+      1500/4096 punti simulati  (1381 validi, 119 scartati, 4.2 punti/s)
+      1600/4096 punti simulati  (1471 validi, 129 scartati, 4.2 punti/s)
+      1700/4096 punti simulati  (1562 validi, 138 scartati, 4.2 punti/s)
+      1800/4096 punti simulati  (1655 validi, 145 scartati, 4.2 punti/s)
+      1900/4096 punti simulati  (1744 validi, 156 scartati, 4.2 punti/s)
+      2000/4096 punti simulati  (1834 validi, 166 scartati, 4.2 punti/s)
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 7208.84807817366 and h = 2.92635828897356e-59, the corrector convergence failed repeatedly or with |h| = hmin.
+[ERROR][rank 0][/project/sundials/src/idas/idas.c:5745][IDAHandleFailure] At t = 5356.92749521319 and h = 4.46640197380338e-59, the corrector convergence failed repeatedly or with |h| = hmin.
+      2100/4096 punti simulati  (1922 validi, 178 scartati, 4.2 punti/s)
+      2200/4096 punti simulati  (2015 validi, 185 scartati, 4.2 punti/s)
+      2300/4096 punti simulati  (2108 validi, 192 scartati, 4.2 punti/s)
+      2400/4096 punti simulati  (2200 validi, 200 scartati, 4.2 punti/s)
+      2500/4096 punti simulati  (2289 validi, 211 scartati, 4.2 punti/s)
+      2600/4096 punti simulati  (2381 validi, 219 scartati, 4.2 punti/s)
+      2700/4096 punti simulati  (2468 validi, 232 scartati, 4.2 punti/s)
+      2800/4096 punti simulati  (2557 validi, 243 scartati, 4.2 punti/s)
+      2900/4096 punti simulati  (2649 validi, 251 scartati, 4.2 punti/s)
+      3000/4096 punti simulati  (2741 validi, 259 scartati, 4.2 punti/s)
+      3100/4096 punti simulati  (2832 validi, 268 scartati, 4.2 punti/s)
+      3200/4096 punti simulati  (2925 validi, 275 scartati, 4.2 punti/s)
+      3300/4096 punti simulati  (3015 validi, 285 scartati, 4.2 punti/s)
+      3400/4096 punti simulati  (3107 validi, 293 scartati, 4.2 punti/s)
+      3500/4096 punti simulati  (3199 validi, 301 scartati, 4.2 punti/s)
+      3600/4096 punti simulati  (3291 validi, 309 scartati, 4.2 punti/s)
+      3700/4096 punti simulati  (3385 validi, 315 scartati, 4.2 punti/s)
+      3800/4096 punti simulati  (3476 validi, 324 scartati, 4.2 punti/s)
+      3900/4096 punti simulati  (3568 validi, 332 scartati, 4.2 punti/s)
+      4000/4096 punti simulati  (3657 validi, 343 scartati, 4.1 punti/s)
+
+[4/4] Salvataggio
+====================================================================
+   Disegno     : 4096 punti, tutti simulati
+   Validi      : 3743 (91.4%)
+   Scartati    :   353  elettrolita_esaurito
+   Extrapolati :  2578  k_n lower  (su 3743 campioni accettati)
+   Extrapolati :   524  D_n lower  (su 3743 campioni accettati)
+   Tempo       : 986 s (0.24 s per punto)
+   X (3743, 8) float64  Y (3743, 62, 100) float32  I_t (3743, 100) float32
+   Y_s_n (3743, 20, 100)  Y_s_p (3743, 20, 100)  V (3743, 100)  T (3743,)  
+   residuo: N_e (3743, 61, 100)  EPS_C (3743, 60, 100)  SRC (3743, 60, 100)  (campi solidi e osservabile)
+   Salvato in  : dati/dataset_sodium_constant.npz
+====================================================================
+
+====================================================================
+   DATASET GENERATION - Sodium (Na-ion), corrente modulated
+====================================================================
+
+      istantanee per simulazione: 100  ->  4.0 punti per oscillazione al massimo dei cicli (25)
+      [!] SOTTO 8 PUNTI PER OSCILLAZIONE. Il bersaglio stesso sara' mal risolto
+          in tempo nella fascia alta dei cicli, e nessuna architettura potra'
+          recuperarlo: il controllo sul residuo misurato su questi campi passa
+          da 0.117% a 25 punti per oscillazione a 5.245% a 4. Per 16 punti
+          servono --n-time 400.
+          Si procede comunque: cosi' si riproducono i dataset esistenti.
+
+[1/4] Capacita' della cella virtuale
+      capacita' misurata a 0.10C nominale: 0.003 Ah (scarica di 31383 s a 0.000 A)
+      C-rate 0.1-0.5 corrisponde a 0.000-0.001 A su questa cella
+
+[2/4] Verifica che ogni parametro campionato agisca davvero
+      nota: al centro del box vengono extrapolati k_n lower
+      c_rate         variazione media   45.72% della dev.std. di riferimento (su c_e; c_e 45.72%, c_s_n 10.94%, c_s_p 5.76%)
+      bruggeman      variazione media   20.50% della dev.std. di riferimento (su c_e; c_e 20.50%, c_s_n 0.15%, c_s_p 1.88%)
+      c_e_init       variazione media  109.79% della dev.std. di riferimento (su c_e; c_e 109.79%, c_s_n 0.04%, c_s_p 0.49%)
+      t_plus_factor  variazione media   15.04% della dev.std. di riferimento (su c_e; c_e 15.04%, c_s_n 0.59%, c_s_p 1.54%)
+      temperature    variazione media   37.85% della dev.std. di riferimento (su c_e; c_e 37.85%, c_s_n 10.69%, c_s_p 9.12%)
+      alpha_n        variazione media   43.26% della dev.std. di riferimento (su c_s_p; c_e 14.68%, c_s_n 28.65%, c_s_p 43.26%)
+      alpha_p        variazione media   29.25% della dev.std. di riferimento (su c_s_p; c_e 13.89%, c_s_n 17.00%, c_s_p 29.25%)
+      alpha_e        variazione media   67.68% della dev.std. di riferimento (su c_e; c_e 67.68%, c_s_n 0.31%, c_s_p 5.32%)
+      mod_amplitude  variazione media   12.80% della dev.std. di riferimento (su c_e; c_e 12.80%, c_s_n 4.63%, c_s_p 3.22%)
+      mod_cycles     variazione media   12.49% della dev.std. di riferimento (su c_e; c_e 12.49%, c_s_n 4.98%, c_s_p 3.51%)
+
+      [?] parametri che non arrivano a qualche canale (sotto il 1% della sua dev.std.):
+          bruggeman      quasi assente da c_s_n
+          c_e_init       quasi assente da c_s_n, c_s_p
+          t_plus_factor  quasi assente da c_s_n
+          alpha_e        quasi assente da c_s_n
+          Non e' un errore: puo' essere la geometria (alpha_p non deve
+          muovere l'anodo) oppure una dipendenza che manca al parameter set.
+          Va deciso parametro per parametro, non ignorato.
+      tutti i parametri campionati modificano la soluzione
+
+[3/4] Disegno di Sobol con scrambling, 4096 punti (seed 42), simulati tutti
+      100/4096 punti simulati  (91 validi, 9 scartati, 2.0 punti/s)
+      200/4096 punti simulati  (181 validi, 19 scartati, 2.5 punti/s)
+      300/4096 punti simulati  (269 validi, 31 scartati, 2.8 punti/s)
+      400/4096 punti simulati  (359 validi, 41 scartati, 2.9 punti/s)
+      500/4096 punti simulati  (446 validi, 54 scartati, 3.0 punti/s)
+      600/4096 punti simulati  (534 validi, 66 scartati, 3.1 punti/s)
+      700/4096 punti simulati  (618 validi, 82 scartati, 3.0 punti/s)
+      800/4096 punti simulati  (707 validi, 93 scartati, 3.1 punti/s)
+      900/4096 punti simulati  (795 validi, 105 scartati, 3.1 punti/s)
+      1000/4096 punti simulati  (882 validi, 118 scartati, 3.1 punti/s)
+      1100/4096 punti simulati  (972 validi, 128 scartati, 3.1 punti/s)
+      1200/4096 punti simulati  (1061 validi, 139 scartati, 3.1 punti/s)
+      1300/4096 punti simulati  (1150 validi, 150 scartati, 3.1 punti/s)
+      1400/4096 punti simulati  (1242 validi, 158 scartati, 3.2 punti/s)
+      1500/4096 punti simulati  (1335 validi, 165 scartati, 3.2 punti/s)
+      1600/4096 punti simulati  (1421 validi, 179 scartati, 3.2 punti/s)
+      1700/4096 punti simulati  (1506 validi, 194 scartati, 3.2 punti/s)
+      1800/4096 punti simulati  (1595 validi, 205 scartati, 3.2 punti/s)
+      1900/4096 punti simulati  (1682 validi, 218 scartati, 3.2 punti/s)
+      2000/4096 punti simulati  (1769 validi, 231 scartati, 3.2 punti/s)
+      2100/4096 punti simulati  (1855 validi, 245 scartati, 3.2 punti/s)
+      2200/4096 punti simulati  (1946 validi, 254 scartati, 3.2 punti/s)
+      2300/4096 punti simulati  (2036 validi, 264 scartati, 3.1 punti/s)
+      2400/4096 punti simulati  (2126 validi, 274 scartati, 3.2 punti/s)
+      2500/4096 punti simulati  (2213 validi, 287 scartati, 3.1 punti/s)
+      [!] SolverError al punto 2590: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      2600/4096 punti simulati  (2302 validi, 298 scartati, 3.2 punti/s)
+      2700/4096 punti simulati  (2386 validi, 314 scartati, 3.2 punti/s)
+      2800/4096 punti simulati  (2473 validi, 327 scartati, 3.2 punti/s)
+      2900/4096 punti simulati  (2564 validi, 336 scartati, 3.2 punti/s)
+      [!] SolverError al punto 2914: IDA_CONV_FAIL: Convergence test failures occurred too many times during one step or with |
+      3000/4096 punti simulati  (2655 validi, 345 scartati, 3.2 punti/s)
+      3100/4096 punti simulati  (2743 validi, 357 scartati, 3.2 punti/s)
+      3200/4096 punti simulati  (2833 validi, 367 scartati, 3.2 punti/s)
+      3300/4096 punti simulati  (2921 validi, 379 scartati, 3.2 punti/s)
+      3400/4096 punti simulati  (3009 validi, 391 scartati, 3.2 punti/s)
+      3500/4096 punti simulati  (3100 validi, 400 scartati, 3.2 punti/s)
+      3600/4096 punti simulati  (3189 validi, 411 scartati, 3.2 punti/s)
+      3700/4096 punti simulati  (3277 validi, 423 scartati, 3.2 punti/s)
+      3800/4096 punti simulati  (3362 validi, 438 scartati, 3.2 punti/s)
+      3900/4096 punti simulati  (3452 validi, 448 scartati, 3.2 punti/s)
+      4000/4096 punti simulati  (3538 validi, 462 scartati, 3.2 punti/s)
+
+[4/4] Salvataggio
+====================================================================
+   Disegno     : 4096 punti, tutti simulati
+   Validi      : 3621 (88.4%)
+   Scartati    :   473  elettrolita_esaurito
+   Scartati    :     2  solver:SolverError
+   Extrapolati :  2537  k_n lower  (su 3621 campioni accettati)
+   Extrapolati :   433  D_n lower  (su 3621 campioni accettati)
+   Tempo       : 1263 s (0.31 s per punto)
+   X (3621, 10) float64  Y (3621, 62, 100) float32  I_t (3621, 100) float32
+   Y_s_n (3621, 20, 100)  Y_s_p (3621, 20, 100)  V (3621, 100)  T (3621,)  
+   residuo: N_e (3621, 61, 100)  EPS_C (3621, 60, 100)  SRC (3621, 60, 100)  (campi solidi e osservabile)
+   Salvato in  : dati/dataset_sodium_modulated.npz
+====================================================================
+
+====================================================================
+   RIEPILOGO
+   lithium  constant    3437/4096  validi (83.9%)      367 s   dati/dataset_lithium_constant.npz
+   lithium  modulated   3084/4096  validi (75.3%)      467 s   dati/dataset_lithium_modulated.npz
+   sodium   constant    3743/4096  validi (91.4%)      986 s   dati/dataset_sodium_constant.npz
+   sodium   modulated   3621/4096  validi (88.4%)     1263 s   dati/dataset_sodium_modulated.npz
+   il dataset piu' piccolo ha 3084 campioni: il training set pareggiato sara' di 2467 campioni
+====================================================================

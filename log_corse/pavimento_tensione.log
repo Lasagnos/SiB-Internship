@@ -1,0 +1,23 @@
+pavimento_dati.py sha256 9b3d26ea656a
+===== sodium_modulated, campioni [298, 583, 1896, 3002, 3014], PyBaMM 26.4.3
+
+  dati (x20 r60, dei dati); taglio a 2.000 V
+    campione 298: fine a 5563 s (dataset 5563 s), periodo 400 s; minimi locali (istante, distanza dal taglio): 4581 s +916.5 mV, 4991 s +567.3 mV, 5416 s +113.7 mV; all'ultimo istante -0.0 mV
+    campione 583: fine a 26105 s (dataset 26106 s), periodo 4498 s; minimi locali (istante, distanza dal taglio): 15261 s +1424.9 mV, 20275 s +1119.9 mV, 25088 s +76.5 mV; all'ultimo istante -0.0 mV
+    campione 1896: fine a 4115 s (dataset 4115 s), periodo 757 s; minimi locali (istante, distanza dal taglio): 2593 s +1626.9 mV, 3365 s +935.9 mV; all'ultimo istante -0.0 mV
+    campione 3002: fine a 7276 s (dataset 7275 s), periodo 1024 s; minimi locali (istante, distanza dal taglio): 4510 s +1598.1 mV, 5552 s +920.4 mV, 6614 s +176.9 mV; all'ultimo istante -0.0 mV
+    campione 3014: fine a 5775 s (dataset 5773 s), periodo 352 s; minimi locali (istante, distanza dal taglio): 4806 s +1154.9 mV, 5060 s +777.3 mV, 5416 s +446.3 mV; all'ultimo istante +0.0 mV
+
+  dati_stretta (x20 r60, stretta); taglio a 2.000 V
+    campione 298: fine a 5563 s (dataset 5563 s), periodo 400 s; minimi locali (istante, distanza dal taglio): 4578 s +916.6 mV, 4993 s +566.5 mV, 5412 s +109.5 mV; all'ultimo istante -0.0 mV
+    campione 583: fine a 26101 s (dataset 26106 s), periodo 4498 s; minimi locali (istante, distanza dal taglio): 15238 s +1424.8 mV, 20252 s +1119.5 mV, 25087 s +29.1 mV; all'ultimo istante -0.0 mV
+    campione 1896: fine a 4116 s (dataset 4115 s), periodo 757 s; minimi locali (istante, distanza dal taglio): 2592 s +1627.3 mV, 3360 s +936.7 mV; all'ultimo istante -0.0 mV
+    campione 3002: fine a 7276 s (dataset 7275 s), periodo 1024 s; minimi locali (istante, distanza dal taglio): 4516 s +1597.1 mV, 5548 s +919.6 mV, 6614 s +165.0 mV; all'ultimo istante -0.0 mV
+    campione 3014: fine a 6022 s (dataset 5773 s), periodo 352 s; minimi locali (istante, distanza dal taglio): 5063 s +777.3 mV, 5416 s +446.6 mV, 5780 s +4.7 mV; all'ultimo istante -0.0 mV
+
+  r240 (x20 r240, stretta); taglio a 2.000 V
+    campione 298: fine a 5356 s (dataset 5563 s), periodo 400 s; minimi locali (istante, distanza dal taglio): 4161 s +1102.0 mV, 4575 s +909.0 mV, 4983 s +547.5 mV; all'ultimo istante -0.0 mV
+    campione 583: fine a 24977 s (dataset 26106 s), periodo 4498 s; minimi locali (istante, distanza dal taglio): 15236 s +1424.7 mV, 20242 s +1119.4 mV; all'ultimo istante -0.0 mV
+    campione 1896: fine a 4066 s (dataset 4115 s), periodo 757 s; minimi locali (istante, distanza dal taglio): 2590 s +1626.8 mV, 3354 s +928.0 mV; all'ultimo istante -0.0 mV
+    campione 3002: fine a 6561 s (dataset 7275 s), periodo 1024 s; minimi locali (istante, distanza dal taglio): 4514 s +1596.4 mV, 5541 s +911.1 mV; all'ultimo istante -0.0 mV
+    campione 3014: fine a 5746 s (dataset 5773 s), periodo 352 s; minimi locali (istante, distanza dal taglio): 4703 s +968.2 mV, 5059 s +766.4 mV, 5412 s +430.4 mV; all'ultimo istante -0.0 mV

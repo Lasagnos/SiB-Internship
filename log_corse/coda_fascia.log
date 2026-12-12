@@ -1,0 +1,275 @@
+=== la diagnosi nella fascia di alpha_p, avviata Wed Dec  2 05:37:03 PM CET 2026 ===
+    132 checkpoint (attesi 132)
+132 checkpoint, valutazione su cuda con TF32 spento
+fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.031, c_s_p 1.332 (uguali a valutazione.py)
+fno_lithium_constant_dati_s10_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.040, c_s_p 1.403 (uguali a valutazione.py)
+fno_lithium_constant_dati_s1_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.046, c_s_p 1.450 (uguali a valutazione.py)
+fno_lithium_constant_dati_s2_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.030, c_s_p 1.263 (uguali a valutazione.py)
+fno_lithium_constant_dati_s3_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.026, c_s_p 1.295 (uguali a valutazione.py)
+fno_lithium_constant_dati_s4_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.030, c_s_p 1.333 (uguali a valutazione.py)
+fno_lithium_constant_dati_s5_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.037, c_s_p 1.353 (uguali a valutazione.py)
+fno_lithium_constant_dati_s6_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.034, c_s_p 1.324 (uguali a valutazione.py)
+fno_lithium_constant_dati_s7_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.040, c_s_p 1.389 (uguali a valutazione.py)
+fno_lithium_constant_dati_s8_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.025, c_s_p 1.346 (uguali a valutazione.py)
+fno_lithium_constant_dati_s9_n2455_e400_fp32_finale.pth: rapporto c_s_n 1.031, c_s_p 1.361 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.009 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.034, c_s_p 1.398 (uguali a valutazione.py)
+fno_lithium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s10_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.006 (uguali a valutazione.py)
+fno_lithium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.984 (uguali a valutazione.py)
+fno_lithium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.042, c_s_p 1.267 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.013 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.037, c_s_p 1.308 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.999, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.009 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.984 (uguali a valutazione.py)
+fno_lithium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.034, c_s_p 1.349 (uguali a valutazione.py)
+fno_lithium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.999, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s3_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.013 (uguali a valutazione.py)
+fno_lithium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.986 (uguali a valutazione.py)
+fno_lithium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.022, c_s_p 1.296 (uguali a valutazione.py)
+fno_lithium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s4_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.012 (uguali a valutazione.py)
+fno_lithium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.026, c_s_p 1.197 (uguali a valutazione.py)
+fno_lithium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.999, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s5_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.010 (uguali a valutazione.py)
+fno_lithium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.019, c_s_p 1.239 (uguali a valutazione.py)
+fno_lithium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s6_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.007 (uguali a valutazione.py)
+fno_lithium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.028, c_s_p 1.252 (uguali a valutazione.py)
+fno_lithium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s7_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.006 (uguali a valutazione.py)
+fno_lithium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.027, c_s_p 1.228 (uguali a valutazione.py)
+fno_lithium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s8_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.001 (uguali a valutazione.py)
+fno_lithium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.984 (uguali a valutazione.py)
+fno_lithium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.022, c_s_p 1.214 (uguali a valutazione.py)
+fno_lithium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.999, c_s_p 0.980 (uguali a valutazione.py)
+fno_lithium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.981 (uguali a valutazione.py)
+fno_lithium_constant_h1_s9_n2455_e400_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 1.010 (uguali a valutazione.py)
+fno_lithium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.000, c_s_p 0.985 (uguali a valutazione.py)
+fno_lithium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 1.039, c_s_p 1.248 (uguali a valutazione.py)
+fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth: rapporto c_s_n 3.149, c_s_p 1.111 (uguali a valutazione.py)
+fno_sodium_constant_dati_s10_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.782, c_s_p 1.097 (uguali a valutazione.py)
+fno_sodium_constant_dati_s1_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.941, c_s_p 1.110 (uguali a valutazione.py)
+fno_sodium_constant_dati_s2_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.919, c_s_p 1.094 (uguali a valutazione.py)
+fno_sodium_constant_dati_s3_n2455_e400_fp32_finale.pth: rapporto c_s_n 3.079, c_s_p 1.122 (uguali a valutazione.py)
+fno_sodium_constant_dati_s4_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.928, c_s_p 1.099 (uguali a valutazione.py)
+fno_sodium_constant_dati_s5_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.882, c_s_p 1.098 (uguali a valutazione.py)
+fno_sodium_constant_dati_s6_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.741, c_s_p 1.100 (uguali a valutazione.py)
+fno_sodium_constant_dati_s7_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.983, c_s_p 1.119 (uguali a valutazione.py)
+fno_sodium_constant_dati_s8_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.798, c_s_p 1.092 (uguali a valutazione.py)
+fno_sodium_constant_dati_s9_n2455_e400_fp32_finale.pth: rapporto c_s_n 2.912, c_s_p 1.135 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.981, c_s_p 0.962 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.151, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.019, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s0_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.557, c_s_p 1.068 (uguali a valutazione.py)
+fno_sodium_constant_h1_s10_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s10_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.959 (uguali a valutazione.py)
+fno_sodium_constant_h1_s10_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.147, c_s_p 0.959 (uguali a valutazione.py)
+fno_sodium_constant_h1_s10_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.018, c_s_p 0.961 (uguali a valutazione.py)
+fno_sodium_constant_h1_s10_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.466, c_s_p 1.054 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.973 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.963 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.182, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.015, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s1_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.484, c_s_p 1.086 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.976 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.140, c_s_p 0.971 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.013, c_s_p 0.973 (uguali a valutazione.py)
+fno_sodium_constant_h1_s2_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.350, c_s_p 1.063 (uguali a valutazione.py)
+fno_sodium_constant_h1_s3_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.978 (uguali a valutazione.py)
+fno_sodium_constant_h1_s3_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.964 (uguali a valutazione.py)
+fno_sodium_constant_h1_s3_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.162, c_s_p 0.971 (uguali a valutazione.py)
+fno_sodium_constant_h1_s3_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.016, c_s_p 0.971 (uguali a valutazione.py)
+fno_sodium_constant_h1_s3_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.609, c_s_p 1.082 (uguali a valutazione.py)
+fno_sodium_constant_h1_s4_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s4_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.981, c_s_p 0.961 (uguali a valutazione.py)
+fno_sodium_constant_h1_s4_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.156, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s4_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.016, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s4_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.491, c_s_p 1.071 (uguali a valutazione.py)
+fno_sodium_constant_h1_s5_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s5_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.983, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s5_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.153, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s5_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.018, c_s_p 0.970 (uguali a valutazione.py)
+fno_sodium_constant_h1_s5_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.318, c_s_p 1.078 (uguali a valutazione.py)
+fno_sodium_constant_h1_s6_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.970 (uguali a valutazione.py)
+fno_sodium_constant_h1_s6_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s6_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.143, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s6_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.015, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s6_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.345, c_s_p 1.058 (uguali a valutazione.py)
+fno_sodium_constant_h1_s7_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.981 (uguali a valutazione.py)
+fno_sodium_constant_h1_s7_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s7_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.160, c_s_p 0.966 (uguali a valutazione.py)
+fno_sodium_constant_h1_s7_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.017, c_s_p 0.972 (uguali a valutazione.py)
+fno_sodium_constant_h1_s7_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.278, c_s_p 1.086 (uguali a valutazione.py)
+fno_sodium_constant_h1_s8_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.978, c_s_p 0.975 (uguali a valutazione.py)
+fno_sodium_constant_h1_s8_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.982, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s8_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.131, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s8_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.016, c_s_p 0.967 (uguali a valutazione.py)
+fno_sodium_constant_h1_s8_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.375, c_s_p 1.073 (uguali a valutazione.py)
+fno_sodium_constant_h1_s9_n2455_e400_dcanale_fp32_finale.pth: rapporto c_s_n 0.979, c_s_p 0.968 (uguali a valutazione.py)
+fno_sodium_constant_h1_s9_n2455_e400_dcanale_pd8-1-1_fp32_finale.pth: rapporto c_s_n 0.980, c_s_p 0.958 (uguali a valutazione.py)
+fno_sodium_constant_h1_s9_n2455_e400_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32_finale.pth: rapporto c_s_n 1.130, c_s_p 0.965 (uguali a valutazione.py)
+fno_sodium_constant_h1_s9_n2455_e400_dglobale_fp32_finale.pth: rapporto c_s_n 1.013, c_s_p 0.971 (uguali a valutazione.py)
+fno_sodium_constant_h1_s9_n2455_e400_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32_finale.pth: rapporto c_s_n 2.338, c_s_p 1.078 (uguali a valutazione.py)
+
+salvato in risultati/diagnosi_fascia.json
+
+1. CHE COSA E DOVE (medie sui semi). Onda corta = quota della curvatura sopra la soglia, peso esatto della seconda differenza, errore / vero. Variazione in x e increspatura: RMS sul campo normalizzato, senza passo, quindi confrontabili fra canali.
+gruppo           braccio                            canale  rapp. se-scorr corr(e,v) bordi(unif.) onda corta e/v   var.x   increspatura campo.err
+li/con/2455   dati                               c_s_n   1.03    1.03    -0.00  0.59 (0.22)   0.68 / 0.16     0.0453  5.61e-05   0.000778   [11 semi]
+li/con/2455   dati                               c_s_p   1.35    1.38    -0.05  0.55 (0.22)   0.66 / 0.16     0.0058  4.65e-05    0.00084   [11 semi]
+li/con/2455   h1 globale                         c_s_n   1.00    1.00    -0.02  0.53 (0.22)   0.38 / 0.16     0.0453  7.96e-06   0.000971   [11 semi]
+li/con/2455   h1 globale                         c_s_p   0.98    1.03    -0.18  0.47 (0.22)   0.39 / 0.16     0.0058  9.85e-06   0.000767   [11 semi]
+li/con/2455   h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) c_s_n   1.00    1.00    -0.02  0.55 (0.22)   0.41 / 0.16     0.0453  8.79e-06    0.00102   [11 semi]
+li/con/2455   h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) c_s_p   1.01    1.05    -0.13  0.52 (0.22)   0.47 / 0.16     0.0058  1.49e-05     0.0008   [11 semi]
+li/con/2455   h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_n   1.03    1.03    +0.00  0.69 (0.22)   0.76 / 0.16     0.0453  5.55e-05   0.000921   [11 semi]
+li/con/2455   h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_p   1.27    1.31    -0.05  0.73 (0.22)   0.67 / 0.16     0.0058  4.35e-05   0.000792   [11 semi]
+li/con/2455   h1 uniforme                        c_s_n   1.00    1.00    -0.03  0.51 (0.22)   0.32 / 0.16     0.0453   5.3e-06   0.000815   [11 semi]
+li/con/2455   h1 uniforme                        c_s_p   0.98    1.02    -0.20  0.44 (0.22)   0.37 / 0.16     0.0058  8.31e-06   0.000789   [11 semi]
+li/con/2455   h1 vettore unico (8.0, 1.0, 1.0)   c_s_n   1.00    1.00    -0.02  0.54 (0.22)   0.38 / 0.16     0.0453  8.17e-06   0.000892   [11 semi]
+li/con/2455   h1 vettore unico (8.0, 1.0, 1.0)   c_s_p   0.98    1.02    -0.20  0.45 (0.22)   0.37 / 0.16     0.0058  8.56e-06   0.000752   [11 semi]
+so/con/2455   dati                               c_s_n   2.92    2.94    -0.02  0.61 (0.22)   0.64 / 0.17    0.00594  7.83e-05   0.000924   [11 semi]
+so/con/2455   dati                               c_s_p   1.11    1.21    -0.17  0.52 (0.22)   0.59 / 0.16     0.0318  0.000105    0.00106   [11 semi]
+so/con/2455   h1 globale                         c_s_n   1.02    1.07    -0.15  0.44 (0.22)   0.40 / 0.17    0.00594  9.71e-06    0.00121   [11 semi]
+so/con/2455   h1 globale                         c_s_p   0.97    1.05    -0.26  0.33 (0.22)   0.51 / 0.16     0.0318  4.49e-05    0.00124   [11 semi]
+so/con/2455   h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) c_s_n   1.15    1.20    -0.09  0.59 (0.22)   0.48 / 0.17    0.00594  1.93e-05    0.00118   [11 semi]
+so/con/2455   h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) c_s_p   0.97    1.06    -0.27  0.35 (0.22)   0.48 / 0.16     0.0318  4.68e-05    0.00125   [11 semi]
+so/con/2455   h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_n   2.42    2.45    -0.03  0.77 (0.22)   0.62 / 0.17    0.00594  6.83e-05    0.00107   [11 semi]
+so/con/2455   h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_p   1.07    1.15    -0.15  0.59 (0.22)   0.61 / 0.16     0.0318  9.09e-05    0.00114   [11 semi]
+so/con/2455   h1 uniforme                        c_s_n   0.98    1.03    -0.21  0.31 (0.22)   0.35 / 0.17    0.00594   5.7e-06    0.00128   [11 semi]
+so/con/2455   h1 uniforme                        c_s_p   0.97    1.05    -0.25  0.33 (0.22)   0.53 / 0.16     0.0318  4.44e-05    0.00119   [11 semi]
+so/con/2455   h1 vettore unico (8.0, 1.0, 1.0)   c_s_n   0.98    1.04    -0.21  0.33 (0.22)   0.37 / 0.17    0.00594  6.25e-06    0.00146   [11 semi]
+so/con/2455   h1 vettore unico (8.0, 1.0, 1.0)   c_s_p   0.96    1.06    -0.28  0.33 (0.22)   0.47 / 0.16     0.0318  4.54e-05    0.00137   [11 semi]
+
+2. LUNGO L'ELETTRODO, bracci 'dati': rapporto per nodo interno (dal primo all'ultimo nodo dell'elettrodo, lungo x)
+  li/con/2455  dati                               c_s_n  [1.09 0.99 1.06 0.98 1.06 0.96 1.05 0.98 1.03 1.   1.01 1.03 1.01 1.05 1.02 1.05 1.08 1.14]
+  li/con/2455  dati                               c_s_p  [1.93 1.53 1.33 1.37 1.25 1.27 1.17 1.1  1.11 1.07 1.08 1.14 1.18 1.28 1.24 1.28 1.4  1.93]
+  so/con/2455  dati                               c_s_n  [5.33 3.04 2.82 2.37 2.34 1.91 1.96 1.71 1.78 1.62 1.63 1.96 2.06 2.35 2.51 3.04 3.8  5.78]
+  so/con/2455  dati                               c_s_p  [1.4  1.11 1.05 1.06 0.97 1.   0.97 0.97 1.01 1.01 1.01 1.03 1.02 1.13 1.07 1.16 1.17 1.46]
+
+3. LUNGO LA SCARICA, bracci 'dati' e H1: errore sulla curvatura e curvatura vera per decimo, relativi alla propria RMS complessiva
+  li/con/2455  dati                     c_s_n  errore [1.13 1.04 1.02 0.91 0.9  0.89 0.89 0.96 1.   1.21]
+                                                  vera   [0.37 1.05 1.38 0.97 1.37 1.54 1.16 0.5  0.29 0.04]
+  li/con/2455  dati                     c_s_p  errore [1.35 1.08 0.91 0.77 0.74 0.74 0.82 1.03 1.07 1.26]
+                                                  vera   [1.29 0.85 0.7  0.72 0.71 0.9  1.09 1.21 1.17 1.12]
+  li/con/2455  h1 uniforme              c_s_n  errore [0.66 0.64 1.3  1.48 1.28 1.17 1.01 0.7  0.63 0.59]
+                                                  vera   [0.37 1.05 1.38 0.97 1.37 1.54 1.16 0.5  0.29 0.04]
+  li/con/2455  h1 uniforme              c_s_p  errore [0.96 1.13 0.63 0.48 0.42 0.21 0.65 2.14 1.38 0.21]
+                                                  vera   [1.29 0.85 0.7  0.72 0.71 0.9  1.09 1.21 1.17 1.12]
+  so/con/2455  dati                     c_s_n  errore [1.01 0.94 0.87 0.85 0.87 0.93 0.93 0.97 1.1  1.39]
+                                                  vera   [0.22 0.99 1.37 1.5  1.54 1.35 0.74 0.29 0.09 0.03]
+  so/con/2455  dati                     c_s_p  errore [0.72 0.66 0.66 0.85 1.04 1.02 1.1  1.22 1.2  1.27]
+                                                  vera   [0.45 0.88 1.16 1.29 1.11 0.77 0.84 1.13 1.16 0.93]
+  so/con/2455  h1 uniforme              c_s_n  errore [0.42 1.67 1.48 1.32 1.13 1.   0.74 0.42 0.23 0.23]
+                                                  vera   [0.22 0.99 1.37 1.5  1.54 1.35 0.74 0.29 0.09 0.03]
+  so/con/2455  h1 uniforme              c_s_p  errore [0.21 0.31 0.63 1.08 1.48 1.03 0.8  1.37 1.15 1.09]
+                                                  vera   [0.45 0.88 1.16 1.29 1.11 0.77 0.84 1.13 1.16 0.93]
+
+4. PER CAMPIONE: distribuzione del rapporto, e Spearman con la curvatura vera del campione (un errore uguale in ogni campione darebbe -1) e con i tre parametri piu' forti
+  li/con/2455  dati                               c_s_n  mediana  1.03 p90   1.08 max    1.5 | curv. vera -0.53 | c_rate -0.31, alpha_e +0.28, bruggeman -0.25
+  li/con/2455  dati                               c_s_p  mediana  1.32 p90   2.08 max    5.3 | curv. vera -0.70 | c_rate -0.61, alpha_p -0.13, alpha_e +0.12
+  li/con/2455  h1 globale                         c_s_n  mediana  1.00 p90   1.01 max    1.0 | curv. vera -0.10 | bruggeman -0.21, alpha_n +0.11, c_rate -0.09
+  li/con/2455  h1 globale                         c_s_p  mediana  1.00 p90   1.02 max    1.2 | curv. vera -0.30 | c_rate -0.25, alpha_e +0.09, bruggeman -0.07
+  li/con/2455  h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) c_s_n  mediana  1.00 p90   1.01 max    1.0 | curv. vera -0.12 | bruggeman -0.21, alpha_n +0.11, c_rate -0.08
+  li/con/2455  h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) c_s_p  mediana  1.02 p90   1.11 max    1.6 | curv. vera -0.49 | c_rate -0.47, alpha_e +0.07, bruggeman -0.06
+  li/con/2455  h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_n  mediana  1.03 p90   1.07 max    1.2 | curv. vera -0.37 | alpha_e +0.27, alpha_p -0.18, bruggeman -0.17
+  li/con/2455  h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_p  mediana  1.26 p90   1.82 max    3.6 | curv. vera -0.57 | c_rate -0.52, alpha_p -0.14, alpha_e +0.12
+  li/con/2455  h1 uniforme                        c_s_n  mediana  1.00 p90   1.00 max    1.0 | curv. vera -0.12 | bruggeman -0.17, c_rate -0.15, alpha_p -0.07
+  li/con/2455  h1 uniforme                        c_s_p  mediana  1.00 p90   1.00 max    1.0 | curv. vera -0.03 | alpha_e +0.11, alpha_p +0.07, c_rate +0.05
+  li/con/2455  h1 vettore unico (8.0, 1.0, 1.0)   c_s_n  mediana  1.00 p90   1.01 max    1.0 | curv. vera -0.11 | bruggeman -0.23, alpha_n +0.12, c_rate -0.09
+  li/con/2455  h1 vettore unico (8.0, 1.0, 1.0)   c_s_p  mediana  1.00 p90   1.01 max    1.0 | curv. vera -0.13 | alpha_e +0.11, alpha_p +0.06, bruggeman -0.04
+  so/con/2455  dati                               c_s_n  mediana  3.71 p90  11.33 max   50.5 | curv. vera -0.88 | t_plus_factor +0.58, c_rate -0.39, temperature +0.31
+  so/con/2455  dati                               c_s_p  mediana  1.14 p90   1.76 max    4.9 | curv. vera -0.78 | alpha_e +0.37, c_rate -0.37, t_plus_factor +0.26
+  so/con/2455  h1 globale                         c_s_n  mediana  1.05 p90   1.43 max    5.0 | curv. vera -0.79 | t_plus_factor +0.54, c_rate -0.39, alpha_n +0.26
+  so/con/2455  h1 globale                         c_s_p  mediana  0.99 p90   1.01 max    1.2 | curv. vera -0.66 | alpha_p +0.48, c_rate -0.34, temperature +0.31
+  so/con/2455  h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) c_s_n  mediana  1.26 p90   2.47 max   10.4 | curv. vera -0.83 | t_plus_factor +0.57, c_rate -0.39, temperature +0.27
+  so/con/2455  h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) c_s_p  mediana  0.99 p90   1.03 max    1.3 | curv. vera -0.70 | alpha_p +0.39, c_rate -0.34, temperature +0.33
+  so/con/2455  h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_n  mediana  3.07 p90   8.83 max   34.7 | curv. vera -0.87 | t_plus_factor +0.59, c_rate -0.38, temperature +0.29
+  so/con/2455  h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] c_s_p  mediana  1.09 p90   1.51 max    3.5 | curv. vera -0.76 | alpha_e +0.35, c_rate -0.34, t_plus_factor +0.28
+  so/con/2455  h1 uniforme                        c_s_n  mediana  1.00 p90   1.03 max    1.4 | curv. vera -0.56 | c_rate -0.34, t_plus_factor +0.29, alpha_n +0.27
+  so/con/2455  h1 uniforme                        c_s_p  mediana  0.99 p90   1.00 max    1.1 | curv. vera -0.60 | alpha_p +0.54, c_rate -0.32, temperature +0.26
+  so/con/2455  h1 vettore unico (8.0, 1.0, 1.0)   c_s_n  mediana  1.00 p90   1.07 max    1.9 | curv. vera -0.65 | c_rate -0.38, t_plus_factor +0.37, alpha_n +0.27
+  so/con/2455  h1 vettore unico (8.0, 1.0, 1.0)   c_s_p  mediana  0.99 p90   1.01 max    1.2 | curv. vera -0.70 | alpha_p +0.47, c_rate -0.37, temperature +0.31
+
+5. IL PREZZO, per seme contro il braccio 'dati' dello stesso seme. Onda corta: quota dell'energia dell'errore sui valori sopra la soglia nel braccio 'dati'. Poi, per ogni braccio, quante coppie (variante, seme) vedono SALIRE la parte a onda lunga, e |variazione a onda lunga| / (calo a onda corta), min, mediana e massimo
+  li/con/2455  c_s_n  onda corta nel braccio 'dati': 0.58%
+      h1       onda lunga sale in 40/55, onda corta cala in 51/55; |variazione lunga|/calo corto: min 7, mediana 145, max 9754
+               solo le 40 coppie in cui l'errore sui valori sale: aumento lungo/calo corto min 8, mediana 159, max 9754
+        h1 globale                                   valori  +12.6%  +34.9%  -30.1%  -16.7%  +31.0%  +17.5%  +51.8%   +6.2%  +38.2% +116.4% +104.2% | onda lunga  +27.3%  +82.5%  -50.8%  -30.3%  +72.2%  +38.5% +131.4%  +13.1%  +91.5% +369.5% +317.8% | increspatura x0.13 0.13 0.13 0.15 0.16 0.14 0.14 0.15 0.13 0.16 0.14 (media x0.14)
+        h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) valori  +46.0%  +37.2%  -26.1%  -18.9%  +36.6%  +22.8%  +50.0%  +11.4%  +41.7% +121.5% +110.4% | onda lunga +113.6%  +88.9%  -45.1%  -33.9%  +87.0%  +51.2% +125.8%  +24.4% +101.5% +391.4% +343.5% | increspatura x0.15 0.15 0.15 0.16 0.17 0.15 0.15 0.17 0.14 0.18 0.16 (media x0.16)
+        h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] valori  +41.3%  +16.1%  -26.5%  -23.7%  +21.0%  +13.6%  +28.4%  +16.1%  +38.9% +107.0%  +42.1% | onda lunga  +99.5%  +34.7%  -46.1%  -41.9%  +46.5%  +29.1%  +65.1%  +34.8%  +93.1% +328.5% +101.6% | increspatura x1.05 0.98 1.06 1.12 0.99 0.92 0.80 0.96 0.86 0.98 1.18 (media x0.99)
+        h1 uniforme                                  valori  +25.2%   -3.3%  -29.9%  -22.8%   +6.3%  -16.2%  +43.2%   -9.2%   +8.6%  +46.2%  +69.4% | onda lunga  +57.3%   -5.9%  -50.5%  -40.1%  +13.5%  -29.5% +106.0%  -17.0%  +18.5% +114.8% +187.7% | increspatura x0.09 0.09 0.09 0.10 0.10 0.10 0.09 0.10 0.09 0.11 0.10 (media x0.09)
+        h1 vettore unico (8.0, 1.0, 1.0)             valori   -3.4%  +21.2%  -24.5%   +1.2%  +15.4%  -13.0%  +56.6%   -1.7%  +28.0% +107.3%  +50.0% | onda lunga   -6.1%  +47.4%  -42.7%   +2.8%  +33.6%  -23.9% +146.0%   -3.0%  +64.5% +330.6% +125.7% | increspatura x0.14 0.13 0.13 0.14 0.17 0.15 0.13 0.16 0.13 0.17 0.16 (media x0.15)
+  li/con/2455  c_s_p  onda corta nel braccio 'dati': 0.32%
+      h1       onda lunga sale in 14/55, onda corta cala in 52/55; |variazione lunga|/calo corto: min 0, mediana 77, max 711
+               solo le 13 coppie in cui l'errore sui valori sale: aumento lungo/calo corto min 2, mediana 68, max 711
+        h1 globale                                   valori  -15.5%  -11.4%  -12.4%  -21.8%   -0.5%   +0.7%   -4.0%  -10.8%  -15.9%   +7.3%   -5.3% | onda lunga  -28.3%  -21.1%  -23.0%  -38.7%   -0.7%   +1.7%   -7.6%  -20.1%  -28.9%  +15.7%   -9.9% | increspatura x0.21 0.19 0.20 0.25 0.23 0.22 0.22 0.22 0.20 0.21 0.21 (media x0.21)
+        h1 per direzione x=(0.921, 0.077, 0.002) t=(0.539, 0.267, 0.195) valori  -13.5%   -8.4%   -2.3%  -21.8%   +2.3%   +8.6%   -5.2%   -4.7%  -12.3%  +10.4%   -0.1% | onda lunga  -24.9%  -15.8%   -4.3%  -38.6%   +5.0%  +18.1%  -10.0%   -9.0%  -22.8%  +22.3%   +0.1% | increspatura x0.32 0.29 0.30 0.39 0.35 0.33 0.32 0.32 0.29 0.30 0.33 (media x0.32)
+        h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] valori   -2.4%   -4.9%   -5.2%  -32.2%   +4.0%  -23.9%   -0.2%   -8.2%  -20.7%  +17.3%  +25.3% | onda lunga   -4.8%   -9.4%  -10.0%  -54.1%   +8.2%  -42.0%   -0.3%  -15.7%  -37.1%  +37.7%  +57.0% | increspatura x1.15 0.86 0.89 1.25 1.02 0.85 0.88 0.88 0.81 0.88 0.89 (media x0.94)
+        h1 uniforme                                  valori   -7.6%  -13.0%   -9.1%   -8.5%  +15.0%  -18.9%  -14.7%  -13.2%  -12.5%  +27.6%   +0.1% | onda lunga  -14.3%  -24.0%  -17.2%  -16.1%  +32.4%  -34.0%  -27.0%  -24.3%  -23.1%  +63.2%   +0.6% | increspatura x0.18 0.15 0.17 0.21 0.19 0.18 0.18 0.18 0.17 0.18 0.18 (media x0.18)
+        h1 vettore unico (8.0, 1.0, 1.0)             valori   -2.0%  -26.1%  -24.9%  -19.5%   +7.9%  -23.0%   -7.7%  -13.8%  -10.5%  +23.4%   -5.8% | onda lunga   -3.6%  -45.0%  -43.4%  -35.0%  +16.6%  -40.4%  -14.6%  -25.4%  -19.7%  +52.7%  -10.8% | increspatura x0.19 0.16 0.17 0.22 0.20 0.19 0.19 0.19 0.17 0.19 0.18 (media x0.19)
+  so/con/2455  c_s_n  onda corta nel braccio 'dati': 0.75%
+      h1       onda lunga sale in 54/55, onda corta cala in 55/55; |variazione lunga|/calo corto: min 20, mediana 118, max 1839
+               solo le 54 coppie in cui l'errore sui valori sale: aumento lungo/calo corto min 20, mediana 119, max 1839
+        h1 globale                                   valori  +20.1%   +7.5%  +52.3%  +20.2%  +74.6%  +52.2%  +27.4%  +20.3%  +15.9%  +30.1%  +39.5% | onda lunga  +44.9%  +16.2% +132.9%  +45.0% +205.8% +132.6%  +62.9%  +45.2%  +34.9%  +70.0%  +95.3% | increspatura x0.12 0.13 0.13 0.12 0.12 0.12 0.13 0.13 0.12 0.13 0.12 (media x0.12)
+        h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) valori  +14.5%  +11.7%  +44.9%   +5.7%  +75.6%  +56.0%  +23.1%  +13.3%  +18.9%  +32.0%  +35.7% | onda lunga  +31.7%  +25.3% +110.9%  +12.3% +209.3% +144.3%  +52.0%  +28.8%  +42.1%  +75.0%  +84.7% | increspatura x0.23 0.27 0.26 0.24 0.24 0.24 0.25 0.26 0.25 0.24 0.24 (media x0.25)
+        h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] valori   +5.9%   -1.3%  +40.2%   +3.2%  +53.1%  +41.1%   +4.5%   +2.0%  +13.1%  +28.1%  +10.7% | onda lunga  +12.4%   -2.5%  +96.7%   +6.7% +134.5%  +99.4%   +9.4%   +4.1%  +28.2%  +64.3%  +22.8% | increspatura x0.86 0.90 0.97 0.84 0.88 0.89 0.84 0.90 0.78 0.89 0.85 (media x0.87)
+        h1 uniforme                                  valori  +20.9%   +7.0%  +70.1%  +57.7%  +82.0%  +51.0%  +42.4%  +14.2%  +33.3%  +31.4%  +32.1% | onda lunga  +47.0%  +15.1% +190.3% +149.4% +232.3% +129.1% +103.5%  +30.8%  +78.3%  +73.4%  +75.1% | increspatura x0.07 0.07 0.08 0.07 0.07 0.07 0.07 0.08 0.07 0.08 0.07 (media x0.07)
+        h1 vettore unico (8.0, 1.0, 1.0)             valori  +44.9%  +36.3% +117.8%  +22.2% +105.3%  +61.8%  +60.0%  +31.9%  +71.4%  +56.0%  +61.4% | onda lunga +110.8%  +86.4% +375.2%  +49.9% +322.8% +162.9% +156.5%  +74.5% +194.5% +144.1% +161.1% | increspatura x0.07 0.08 0.08 0.08 0.08 0.08 0.08 0.09 0.08 0.08 0.08 (media x0.08)
+  so/con/2455  c_s_p  onda corta nel braccio 'dati': 1.00%
+      h1       onda lunga sale in 52/55, onda corta cala in 55/55; |variazione lunga|/calo corto: min 4, mediana 53, max 216
+               solo le 52 coppie in cui l'errore sui valori sale: aumento lungo/calo corto min 4, mediana 56, max 216
+        h1 globale                                   valori   +0.9%   +7.7%  +22.1%  +15.3%  +34.6%  +24.0%   +2.8%  +25.8%  +23.3%  +15.9%  +14.3% | onda lunga   +2.5%  +16.5%  +49.9%  +33.7%  +82.4%  +54.6%   +6.2%  +59.0%  +52.9%  +35.0%  +31.6% | increspatura x0.42 0.44 0.43 0.45 0.41 0.45 0.44 0.43 0.42 0.44 0.39 (media x0.43)
+        h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282) valori   +1.9%   +9.3%  +28.3%   +9.3%  +41.2%  +22.4%   +6.8%  +25.5%  +19.8%  +18.2%  +14.0% | onda lunga   +4.5%  +20.1%  +65.6%  +20.2% +100.5%  +50.8%  +14.6%  +58.3%  +44.3%  +40.5%  +30.9% | increspatura x0.44 0.46 0.45 0.46 0.43 0.47 0.46 0.45 0.43 0.47 0.40 (media x0.45)
+        h1 per direzione x=(1.0, 0.0, 0.0) t=(1.0, 1.0, 1.0) [qt=0.75, w=0.666667] valori   -1.7%   +0.2%  +24.1%   -2.5%  +29.3%  +20.4%   +5.2%   +3.4%   +7.4%   +6.5%   -1.2% | onda lunga   -3.0%   +0.6%  +54.5%   -4.6%  +67.6%  +45.3%  +10.8%   +7.2%  +15.6%  +13.6%   -2.0% | increspatura x0.83 0.94 0.83 0.85 0.85 0.90 0.91 0.82 0.89 0.91 0.81 (media x0.87)
+        h1 uniforme                                  valori   +5.5%   +8.0%  +32.7%   +7.1%  +33.3%  +11.9%   +8.2%   +4.4%   +9.8%  +10.0%   +5.3% | onda lunga  +12.0%  +17.3%  +77.0%  +15.5%  +78.8%  +26.1%  +17.7%   +9.7%  +21.4%  +21.7%  +11.9% | increspatura x0.40 0.43 0.42 0.44 0.41 0.45 0.42 0.43 0.44 0.46 0.37 (media x0.42)
+        h1 vettore unico (8.0, 1.0, 1.0)             valori  +16.4%  +10.6%  +52.9%  +16.9%  +58.2%  +31.1%  +18.7%  +24.8%  +35.5%  +28.3%  +31.9% | onda lunga  +36.1%  +22.9% +134.5%  +37.4% +151.4%  +72.7%  +41.4%  +56.5%  +84.3%  +65.4%  +75.0% | increspatura x0.42 0.44 0.44 0.45 0.41 0.45 0.45 0.44 0.42 0.46 0.39 (media x0.43)
+=== [17:39:19] verdetti ===
+campioni nella fascia: {'sodium': {21}, 'lithium': {21}}
+
+PER CANALE E ZONA: coppie (variante, seme) in cui la parte a onda lunga SALE e in cui l'increspatura SCENDE, rispetto ai soli dati dello stesso seme; poi la variazione media dell'onda lunga e dell'errore sul campo, per variante
+  so c_s_n tutti  onda lunga sale 44/44, increspatura scende 44/44 | uniforme +103% (11/11 su), campo +40.2%; vettore unico +169% (11/11 su), campo +60.8%; per direzione +75% (11/11 su), campo +30.1%; globale +81% (11/11 su), campo +32.7%; senza x +44% (10/11 su), campo +18.2%
+  so c_s_n fascia onda lunga sale 40/44, increspatura scende 44/44 | uniforme +124% (9/11 su), campo +45.5%; vettore unico +201% (11/11 su), campo +68.9%; per direzione +72% (10/11 su), campo +27.7%; globale +79% (10/11 su), campo +31.4%; senza x +42% (8/11 su), campo +17.4%
+  so c_s_n resto  onda lunga sale 44/44, increspatura scende 44/44 | uniforme +96% (11/11 su), campo +38.0%; vettore unico +155% (11/11 su), campo +57.1%; per direzione +79% (11/11 su), campo +31.9%; globale +85% (11/11 su), campo +34.0%; senza x +46% (9/11 su), campo +18.5%
+  so c_s_p tutti  onda lunga sale 44/44, increspatura scende 44/44 | uniforme +28% (11/11 su), campo +12.4%; vettore unico +71% (11/11 su), campo +29.6%; per direzione +41% (11/11 su), campo +17.9%; globale +39% (11/11 su), campo +17.0%; senza x +19% (8/11 su), campo +8.3%
+  so c_s_p fascia onda lunga sale 33/44, increspatura scende 44/44 | uniforme +9% (6/11 su), campo +3.6%; vettore unico +35% (9/11 su), campo +15.2%; per direzione +22% (10/11 su), campo +10.2%; globale +16% (8/11 su), campo +7.1%; senza x +18% (11/11 su), campo +8.1%
+  so c_s_p resto  onda lunga sale 44/44, increspatura scende 44/44 | uniforme +38% (11/11 su), campo +16.2%; vettore unico +90% (11/11 su), campo +36.1%; per direzione +51% (11/11 su), campo +21.5%; globale +51% (11/11 su), campo +21.6%; senza x +20% (6/11 su), campo +8.2%
+  li c_s_n tutti  onda lunga sale 31/44, increspatura scende 44/44 | uniforme +33% (6/11 su), campo +10.7%; vettore unico +62% (7/11 su), campo +21.5%; per direzione +114% (9/11 su), campo +39.3%; globale +97% (9/11 su), campo +33.3%; senza x +68% (9/11 su), campo +24.9%
+  li c_s_n fascia onda lunga sale 31/44, increspatura scende 44/44 | uniforme +81% (6/11 su), campo +24.5%; vettore unico +131% (7/11 su), campo +37.3%; per direzione +232% (9/11 su), campo +64.5%; globale +203% (9/11 su), campo +55.8%; senza x +138% (9/11 su), campo +41.5%
+  li c_s_n resto  onda lunga sale 14/44, increspatura scende 44/44 | uniforme -12% (1/11 su), campo -7.2%; vettore unico +8% (6/11 su), campo +2.6%; per direzione -6% (4/11 su), campo -5.2%; globale +0% (3/11 su), campo -2.1%; senza x +2% (6/11 su), campo +0.6%
+  li c_s_p tutti  onda lunga sale 11/44, increspatura scende 44/44 | uniforme -8% (3/11 su), campo -5.0%; vettore unico -15% (2/11 su), campo -9.3%; per direzione -7% (4/11 su), campo -4.3%; globale -15% (2/11 su), campo -8.1%; senza x -6% (3/11 su), campo -4.6%
+  li c_s_p fascia onda lunga sale  5/44, increspatura scende 44/44 | uniforme -17% (2/11 su), campo -10.3%; vettore unico -28% (2/11 su), campo -16.5%; per direzione -22% (1/11 su), campo -12.3%; globale -28% (0/11 su), campo -15.4%; senza x -12% (3/11 su), campo -7.9%
+  li c_s_p resto  onda lunga sale 38/44, increspatura scende 44/44 | uniforme +50% (8/11 su), campo +19.6%; vettore unico +49% (9/11 su), campo +19.7%; per direzione +69% (11/11 su), campo +28.4%; globale +52% (10/11 su), campo +21.7%; senza x +27% (8/11 su), campo +11.4%
+
+LE PREVISIONI (code/coda_fascia.sh), soglia 30 coppie su 44
+  F1: REGGE    fuori dalla fascia la parte a onda lunga sul catodo del litio SALE
+  F2: REGGE    nella fascia la parte a onda lunga sul catodo del litio SCENDE
+  F3: REGGE    fuori dalla fascia la parte a onda lunga sull'anodo del sodio SALE
+  F4: REGGE    l'increspatura scende in almeno 42 coppie su 44 sull'anodo del sodio e sul catodo del litio, in entrambe le zone
+
+LA LETTURA REGISTRATA: sul campione tipico la supervisione peggiora la parte a onda lunga in entrambe le chimiche: la differenza fra chimiche nell'errore aggregato e' della fascia
+
+scritto risultati/riepilogo_fascia.json
+=== [17:39:20] FINITO ===

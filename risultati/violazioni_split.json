@@ -1,0 +1,76 @@
+{
+ "lithium_constant": {
+  "violazioni": [],
+  "split": {},
+  "nel_test": [],
+  "dimensioni": {
+   "train_idx_matched": 2455,
+   "train_idx": 2823,
+   "val_idx": 306,
+   "test_idx": 308
+  }
+ },
+ "lithium_modulated": {
+  "violazioni": [
+   63,
+   719,
+   768,
+   1484,
+   2540,
+   2954
+  ],
+  "split": {
+   "63": "test_idx",
+   "719": "train_idx_matched",
+   "768": "train_idx_matched",
+   "1484": "train_idx_matched",
+   "2540": "val_idx",
+   "2954": "solo train_idx"
+  },
+  "nel_test": [
+   63
+  ],
+  "dimensioni": {
+   "train_idx_matched": 2455,
+   "train_idx": 2470,
+   "val_idx": 306,
+   "test_idx": 308
+  }
+ },
+ "sodium_constant": {
+  "violazioni": [
+   10,
+   763,
+   3350
+  ],
+  "split": {
+   "10": "solo train_idx",
+   "763": "solo train_idx",
+   "3350": "solo train_idx"
+  },
+  "nel_test": [],
+  "dimensioni": {
+   "train_idx_matched": 2455,
+   "train_idx": 3129,
+   "val_idx": 306,
+   "test_idx": 308
+  }
+ },
+ "sodium_modulated": {
+  "violazioni": [
+   186,
+   1687
+  ],
+  "split": {
+   "186": "solo train_idx",
+   "1687": "solo train_idx"
+  },
+  "nel_test": [],
+  "dimensioni": {
+   "train_idx_matched": 2455,
+   "train_idx": 3007,
+   "val_idx": 306,
+   "test_idx": 308
+  }
+ }
+}

@@ -1,0 +1,19 @@
+continuo.py sha256 473acf4601b8
+le voci della replica in risultati/valutazione_fp32.json:
+  sodium_constant    dati_fp32                                                      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_fp32                                                semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_pd8-1-1_fp32                                        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dcanale_pdx0.955-0.002-0.043_pdt0.3-0.418-0.282_fp32        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_dglobale_fp32                                               semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  sodium_constant    h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32             semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   dati_fp32                                                      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_fp32                                                semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_pd8-1-1_fp32                                        semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dcanale_pdx0.921-0.077-0.002_pdt0.539-0.267-0.195_fp32      semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_dglobale_fp32                                               semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  lithium_constant   h1_w0.666667_dcanale_qt0.75_pdx1-0-0_pdt1-1-1_fp32             semi [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+scritto /sessions/rcw-017qkt4xthckkco4fqyyguyl/tmp/continuo_identita_6ugao9xh/valutazione_identita.json (132 voci, sha256 3ce2283afc2b)
+riepilogo_replica.py -B 10000 su /sessions/rcw-017qkt4xthckkco4fqyyguyl/tmp/continuo_identita_6ugao9xh/valutazione_identita.json: confermate 32 su 39; ritirate 0; solo semi 0; solo test 0
+riepilogo_replica.py -B 10000 su risultati/valutazione_fp32.json: confermate 32 su 39; ritirate 0; solo semi 0; solo test 0
+famiglia e letture: scarto relativo massimo sui numeri 2.3e-13 (.letture.O2.uniforme c_s_p.variazioni.9); testi e verdetti diversi: 0
+la prova di identita' passa

@@ -1,0 +1,140 @@
+oscillazioni.py sha256 5d607de94aae; risultati/valutazione_fp32.json (sha256 b582f400aed4), risultati/campioni_test.json (sha256 4a8912feb219); B = 2000
+
+===== sodium_modulated
+  fasce: 2-5 (95 campioni, 33.2 punti per oscillazione)  5-9 (74 campioni, 15.8 punti per oscillazione)  9-16 (82 campioni, 8.4 punti per oscillazione)  16-25 (57 campioni, 5.0 punti per oscillazione)
+
+  solo dati (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.829    0.811    0.766    0.777   crescita x0.94 [0.77, 1.35] (semi 0.94 0.94 1.04)
+           E0 per fascia              4.45e-03 3.95e-03 4.54e-03 7.02e-03   crescita x1.58 [1.03, 2.15] (semi 1.58 1.58 1.54)   Spearman +0.05 (p 4.1e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   11.991    9.245    8.972    8.681   crescita x0.72 [0.57, 0.99] (semi 0.69 0.78 0.72)
+           E0 per fascia              5.99e-03 4.30e-03 3.92e-03 4.35e-03   crescita x0.75 [0.56, 1.00] (semi 0.79 0.75 0.70)   Spearman -0.14 (p 1.7e-02)
+    c_s_p  RMSE mediana in mol/m3 per fascia   10.873    9.571    9.468    8.644   crescita x0.79 [0.63, 0.99] (semi 0.73 0.79 0.81)
+           E0 per fascia              7.94e-03 4.90e-03 5.49e-03 4.80e-03   crescita x0.60 [0.41, 0.94] (semi 0.60 0.60 0.63)   Spearman -0.11 (p 4.6e-02)
+
+  uniforme (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.781    0.709    0.640    0.663   crescita x0.80 [0.65, 1.01] (semi 0.80 0.90 0.78)
+           E0 per fascia              4.01e-03 3.41e-03 3.78e-03 5.33e-03   crescita x1.34 [0.83, 1.94] (semi 1.37 1.33 1.34)   Spearman -0.08 (p 1.6e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   13.569   10.872    8.427    8.504   crescita x0.60 [0.53, 0.90] (semi 0.78 0.59 0.60)
+           E0 per fascia              7.35e-03 4.77e-03 3.99e-03 4.82e-03   crescita x0.64 [0.45, 0.91] (semi 0.75 0.64 0.55)   Spearman -0.21 (p 1.9e-04)
+    c_s_p  RMSE mediana in mol/m3 per fascia   11.712    9.194    8.354    7.963   crescita x0.68 [0.53, 0.87] (semi 0.74 0.68 0.60)
+           E0 per fascia              7.91e-03 5.03e-03 4.72e-03 4.26e-03   crescita x0.53 [0.38, 0.83] (semi 0.69 0.53 0.46)   Spearman -0.20 (p 3.0e-04)
+
+  vettore unico (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.585    0.515    0.458    0.504   crescita x0.86 [0.66, 1.07] (semi 0.83 0.86 0.95)
+           E0 per fascia              3.34e-03 2.40e-03 2.78e-03 4.68e-03   crescita x1.37 [0.78, 2.05] (semi 1.35 1.37 1.52)   Spearman -0.08 (p 1.6e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   16.314   12.516   11.139   11.648   crescita x0.74 [0.56, 0.89] (semi 0.79 0.67 0.74)
+           E0 per fascia              8.11e-03 5.38e-03 5.45e-03 5.25e-03   crescita x0.66 [0.49, 0.89] (semi 0.61 0.72 0.66)   Spearman -0.19 (p 5.9e-04)
+    c_s_p  RMSE mediana in mol/m3 per fascia   13.987   11.801   10.629    9.812   crescita x0.74 [0.55, 0.98] (semi 0.74 0.70 0.76)
+           E0 per fascia              8.91e-03 6.22e-03 5.20e-03 5.37e-03   crescita x0.60 [0.43, 0.87] (semi 0.67 0.60 0.50)   Spearman -0.17 (p 2.9e-03)
+
+  per direzione (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.569    0.479    0.446    0.486   crescita x0.88 [0.71, 1.12] (semi 0.83 0.88 0.93)
+           E0 per fascia              3.02e-03 2.28e-03 2.65e-03 4.48e-03   crescita x1.48 [0.78, 2.21] (semi 1.48 1.45 1.56)   Spearman -0.07 (p 2.2e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   13.089   10.171    9.284   10.184   crescita x0.78 [0.59, 0.94] (semi 0.78 0.79 0.71)
+           E0 per fascia              6.90e-03 4.58e-03 4.37e-03 4.46e-03   crescita x0.61 [0.47, 0.86] (semi 0.67 0.60 0.61)   Spearman -0.18 (p 1.2e-03)
+    c_s_p  RMSE mediana in mol/m3 per fascia   12.045    8.986    8.874    8.249   crescita x0.71 [0.57, 0.94] (semi 0.77 0.64 0.71)
+           E0 per fascia              8.61e-03 5.33e-03 5.03e-03 4.60e-03   crescita x0.53 [0.35, 0.79] (semi 0.50 0.53 0.54)   Spearman -0.18 (p 1.5e-03)
+
+  globale (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.573    0.498    0.458    0.507   crescita x0.91 [0.72, 1.12] (semi 0.88 0.91 0.92)
+           E0 per fascia              3.15e-03 2.45e-03 2.84e-03 4.56e-03   crescita x1.44 [0.80, 2.14] (semi 1.42 1.44 1.54)   Spearman -0.06 (p 3.1e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   12.577    9.554    9.332    9.655   crescita x0.77 [0.61, 0.95] (semi 0.78 0.77 0.70)
+           E0 per fascia              6.93e-03 4.56e-03 4.20e-03 4.55e-03   crescita x0.62 [0.47, 0.93] (semi 0.72 0.62 0.58)   Spearman -0.17 (p 2.5e-03)
+    c_s_p  RMSE mediana in mol/m3 per fascia   11.415    8.514    7.833    8.339   crescita x0.72 [0.56, 0.95] (semi 0.73 0.72 0.72)
+           E0 per fascia              8.74e-03 5.28e-03 4.66e-03 4.61e-03   crescita x0.53 [0.35, 0.86] (semi 0.53 0.57 0.50)   Spearman -0.17 (p 2.2e-03)
+
+  senza x (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.576    0.517    0.485    0.502   crescita x0.90 [0.71, 1.16] (semi 0.93 0.86 0.90)
+           E0 per fascia              3.31e-03 2.41e-03 2.87e-03 4.53e-03   crescita x1.37 [0.81, 2.05] (semi 1.34 1.47 1.37)   Spearman -0.06 (p 3.3e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   12.723    9.337    7.951    8.249   crescita x0.68 [0.54, 0.91] (semi 0.68 0.65 0.68)
+           E0 per fascia              6.18e-03 4.30e-03 3.96e-03 4.26e-03   crescita x0.63 [0.46, 0.90] (semi 0.63 0.77 0.60)   Spearman -0.21 (p 2.3e-04)
+    c_s_p  RMSE mediana in mol/m3 per fascia    9.890    9.347    7.879    7.718   crescita x0.74 [0.57, 0.94] (semi 0.78 0.74 0.72)
+           E0 per fascia              7.43e-03 4.64e-03 4.29e-03 3.93e-03   crescita x0.53 [0.36, 0.77] (semi 0.53 0.53 0.48)   Spearman -0.18 (p 1.4e-03)
+
+  dati senza canale (TF32) (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    2.714    5.176    8.519   11.349   crescita x4.18 [3.23, 5.03] (semi 3.64 4.22 4.18)
+           E0 per fascia              2.09e-02 3.52e-02 6.28e-02 6.68e-02   crescita x3.26 [2.42, 4.60] (semi 3.58 3.19 3.26)   Spearman +0.58 (p 6.1e-29)
+    c_s_n  RMSE mediana in mol/m3 per fascia   31.899   45.449   98.354  104.024   crescita x3.15 [2.43, 3.99] (semi 3.26 3.15 3.13)
+           E0 per fascia              3.94e-02 4.62e-02 6.09e-02 4.89e-02   crescita x1.24 [0.71, 2.61] (semi 1.35 1.12 1.24)   Spearman +0.44 (p 4.1e-16)
+    c_s_p  RMSE mediana in mol/m3 per fascia   27.955   41.228   79.613   75.408   crescita x2.78 [2.03, 3.44] (semi 2.81 2.78 2.46)
+           E0 per fascia              4.09e-02 3.52e-02 4.53e-02 3.57e-02   crescita x0.87 [0.52, 2.00] (semi 0.93 0.85 0.87)   Spearman +0.41 (p 5.2e-14)
+
+  dati con canale (TF32) (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.831    0.808    0.765    0.779   crescita x0.94 [0.77, 1.32] (semi 0.94 0.92 1.04)
+           E0 per fascia              4.46e-03 3.95e-03 4.54e-03 7.03e-03   crescita x1.58 [1.02, 2.16] (semi 1.58 1.58 1.54)   Spearman +0.05 (p 4.0e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   12.007    9.252    8.916    8.612   crescita x0.72 [0.57, 0.98] (semi 0.69 0.79 0.72)
+           E0 per fascia              6.00e-03 4.32e-03 3.92e-03 4.36e-03   crescita x0.75 [0.55, 0.99] (semi 0.79 0.75 0.70)   Spearman -0.14 (p 1.7e-02)
+    c_s_p  RMSE mediana in mol/m3 per fascia   10.886    9.587    9.498    8.633   crescita x0.79 [0.63, 0.96] (semi 0.72 0.79 0.82)
+           E0 per fascia              7.96e-03 4.90e-03 5.49e-03 4.80e-03   crescita x0.60 [0.41, 0.93] (semi 0.60 0.60 0.64)   Spearman -0.11 (p 4.9e-02)
+
+  variazione dell'E0 rispetto ai soli dati, fascia per fascia (mediana fra i semi delle variazioni per seme), c_e | c_s_n | c_s_p
+    uniforme         -6.9   -8.8  -12.6  -18.6 |  +18.6  +18.1   +2.5   +1.7 |   -1.4   +2.8  -13.2  -13.0
+    vettore unico   -25.0  -38.4  -38.5  -34.0 |  +42.8  +24.4  +37.8  +10.7 |  +11.1  +18.3   -6.6  +11.8
+    per direzione   -30.8  -41.7  -37.7  -36.1 |  +15.1   +7.5   +7.7   -2.1 |   +9.3   +1.3  -13.4   -5.7
+    globale         -28.4  -37.9  -35.4  -35.3 |  +11.8  +11.2   +7.0   -3.7 |  +10.2   +0.3  -18.2   -2.7
+    senza x         -25.1  -39.0  -32.3  -32.8 |   -0.2   -0.0   -1.7   -4.6 |   -5.0  -11.8  -21.2  -18.0
+
+===== lithium_modulated
+  fasce: 2-5 (95 campioni, 33.2 punti per oscillazione)  5-9 (74 campioni, 15.8 punti per oscillazione)  9-16 (82 campioni, 8.4 punti per oscillazione)  16-25 (57 campioni, 5.0 punti per oscillazione)
+
+  solo dati (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.747    0.584    0.615    0.671   crescita x0.95 [0.72, 1.21] (semi 0.95 0.97 0.89)
+           E0 per fascia              4.00e-03 3.13e-03 3.86e-03 5.45e-03   crescita x1.42 [1.03, 1.86] (semi 1.49 1.42 1.36)   Spearman +0.00 (p 9.4e-01)
+    c_s_n  RMSE mediana in mol/m3 per fascia   15.811   12.282   12.201   12.466   crescita x0.79 [0.65, 0.96] (semi 0.79 0.75 0.79)
+           E0 per fascia              2.94e-03 1.84e-03 4.08e-03 2.23e-03   crescita x0.78 [0.56, 1.05] (semi 0.79 0.70 0.78)   Spearman -0.14 (p 1.6e-02)
+    c_s_p  RMSE mediana in mol/m3 per fascia   19.755   17.196   17.073   15.784   crescita x0.84 [0.62, 1.11] (semi 0.84 0.86 0.76)
+           E0 per fascia              2.73e-03 1.91e-03 3.94e-03 2.40e-03   crescita x0.85 [0.63, 1.15] (semi 0.85 0.79 0.91)   Spearman -0.09 (p 9.7e-02)
+
+  uniforme (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.706    0.506    0.481    0.538   crescita x0.78 [0.64, 1.02] (semi 0.74 0.78 0.84)
+           E0 per fascia              3.55e-03 2.59e-03 3.33e-03 3.86e-03   crescita x1.09 [0.80, 1.37] (semi 1.09 1.09 1.03)   Spearman -0.10 (p 8.7e-02)
+    c_s_n  RMSE mediana in mol/m3 per fascia   13.766   10.326    9.829    9.983   crescita x0.73 [0.59, 0.94] (semi 0.76 0.70 0.73)
+           E0 per fascia              2.42e-03 1.65e-03 3.41e-03 1.72e-03   crescita x0.65 [0.55, 0.84] (semi 0.65 0.77 0.65)   Spearman -0.21 (p 2.4e-04)
+    c_s_p  RMSE mediana in mol/m3 per fascia   20.058   16.546   15.019   14.067   crescita x0.75 [0.51, 0.98] (semi 0.78 0.75 0.67)
+           E0 per fascia              3.09e-03 2.04e-03 3.52e-03 2.09e-03   crescita x0.75 [0.55, 1.02] (semi 0.65 0.75 0.86)   Spearman -0.19 (p 6.0e-04)
+
+  vettore unico (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.534    0.442    0.398    0.451   crescita x0.81 [0.63, 1.02] (semi 0.81 0.78 0.85)
+           E0 per fascia              3.17e-03 2.13e-03 3.06e-03 2.89e-03   crescita x0.95 [0.72, 1.22] (semi 0.97 0.95 0.91)   Spearman -0.12 (p 3.6e-02)
+    c_s_n  RMSE mediana in mol/m3 per fascia   17.750   13.322   12.136   11.773   crescita x0.70 [0.57, 0.88] (semi 0.66 0.72 0.70)
+           E0 per fascia              3.11e-03 2.12e-03 3.71e-03 1.97e-03   crescita x0.70 [0.54, 0.88] (semi 0.63 0.70 0.72)   Spearman -0.24 (p 1.4e-05)
+    c_s_p  RMSE mediana in mol/m3 per fascia   23.119   20.277   18.239   17.435   crescita x0.71 [0.58, 0.99] (semi 0.69 0.84 0.71)
+           E0 per fascia              3.22e-03 2.39e-03 3.57e-03 2.45e-03   crescita x0.74 [0.54, 0.96] (semi 0.76 0.63 0.74)   Spearman -0.16 (p 5.8e-03)
+
+  per direzione (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.514    0.423    0.391    0.436   crescita x0.86 [0.64, 1.03] (semi 0.88 0.86 0.84)
+           E0 per fascia              2.90e-03 2.14e-03 3.05e-03 2.92e-03   crescita x0.98 [0.75, 1.24] (semi 1.06 0.98 0.93)   Spearman -0.12 (p 3.5e-02)
+    c_s_n  RMSE mediana in mol/m3 per fascia   17.636   14.453   11.999   11.830   crescita x0.63 [0.53, 0.88] (semi 0.63 0.62 0.82)
+           E0 per fascia              2.97e-03 2.16e-03 3.87e-03 1.98e-03   crescita x0.67 [0.53, 0.83] (semi 0.62 0.67 0.70)   Spearman -0.23 (p 3.7e-05)
+    c_s_p  RMSE mediana in mol/m3 per fascia   25.277   20.789   20.031   17.679   crescita x0.71 [0.55, 0.94] (semi 0.71 0.63 0.76)
+           E0 per fascia              3.56e-03 2.55e-03 3.31e-03 2.44e-03   crescita x0.67 [0.50, 0.92] (semi 0.67 0.63 0.69)   Spearman -0.21 (p 2.8e-04)
+
+  globale (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.555    0.412    0.403    0.458   crescita x0.83 [0.65, 1.05] (semi 0.80 0.84 0.83)
+           E0 per fascia              2.98e-03 2.21e-03 3.08e-03 3.00e-03   crescita x0.97 [0.76, 1.23] (semi 1.06 0.97 0.94)   Spearman -0.12 (p 3.3e-02)
+    c_s_n  RMSE mediana in mol/m3 per fascia   16.843   13.183   11.686   11.943   crescita x0.67 [0.55, 0.89] (semi 0.67 0.66 0.92)
+           E0 per fascia              2.87e-03 2.06e-03 3.82e-03 1.85e-03   crescita x0.65 [0.53, 0.82] (semi 0.63 0.65 0.69)   Spearman -0.23 (p 6.4e-05)
+    c_s_p  RMSE mediana in mol/m3 per fascia   23.939   18.862   18.518   17.250   crescita x0.74 [0.56, 0.92] (semi 0.74 0.62 0.79)
+           E0 per fascia              3.46e-03 2.36e-03 3.28e-03 2.36e-03   crescita x0.65 [0.47, 0.92] (semi 0.71 0.59 0.65)   Spearman -0.21 (p 1.8e-04)
+
+  senza x (3 semi)
+    c_e    RMSE mediana in mol/m3 per fascia    0.564    0.470    0.431    0.503   crescita x0.82 [0.64, 1.10] (semi 0.90 0.79 0.82)
+           E0 per fascia              3.12e-03 2.28e-03 2.99e-03 3.31e-03   crescita x1.02 [0.78, 1.32] (semi 1.08 1.00 1.02)   Spearman -0.10 (p 7.5e-02)
+    c_s_n  RMSE mediana in mol/m3 per fascia   14.640   12.096   11.199   11.491   crescita x0.78 [0.61, 0.98] (semi 0.78 0.69 0.84)
+           E0 per fascia              2.77e-03 2.04e-03 3.42e-03 1.82e-03   crescita x0.66 [0.53, 0.87] (semi 0.66 0.75 0.66)   Spearman -0.20 (p 3.5e-04)
+    c_s_p  RMSE mediana in mol/m3 per fascia   18.977   15.693   15.597   16.121   crescita x0.81 [0.67, 1.07] (semi 0.79 0.97 0.81)
+           E0 per fascia              3.13e-03 1.92e-03 3.84e-03 2.34e-03   crescita x0.73 [0.46, 1.19] (semi 0.79 0.65 0.73)   Spearman -0.14 (p 1.1e-02)
+
+  variazione dell'E0 rispetto ai soli dati, fascia per fascia (mediana fra i semi delle variazioni per seme), c_e | c_s_n | c_s_p
+    uniforme        -13.2  -16.7  -18.0  -34.4 |  -24.1   -8.6  -25.0  -22.5 |   +3.2  +10.5   -6.8   -7.2
+    vettore unico   -18.6  -29.6  -20.7  -47.1 |  +11.4  +17.7  -15.3  -11.3 |  +25.9  +21.3   -9.3   +9.7
+    per direzione   -25.1  -30.6  -22.5  -46.5 |   +6.5  +19.8   -5.3  -14.0 |  +36.2  +30.0  -12.4   +9.0
+    globale         -22.7  -29.4  -23.4  -45.9 |   +2.7  +14.2   -6.6  -17.8 |  +29.3  +22.7  -16.6   -1.9
+    senza x         -16.4  -24.7  -22.6  -40.1 |   -3.5  +10.8  -16.3  -17.9 |  +15.3   +0.3   -4.9   +0.3
+
+previsioni (fissate il 9 dicembre 2026, testata di questo script):
+  S1: REGGE  {"crescite": {"sodium_modulated": 0.94110099313334, "lithium_modulated": 0.9513463486901904}}
+  S2: REGGE  {"senza_canale": 4.184953337206597, "con_canale": 0.9378776544338424}
+  S3: REGGE  {"variazioni_c_e": {"sodium_modulated": {"vettore unico": [-25.01690867380416, -38.39250599688404, -38.47883380603654, -34.00333195893782], "per direzione": [-30.78499577682463, -41.68196802432199, -37.67178797087365, -36.10416714712211], "globale": [-28.428003427204473, -37.920233153712445, -35.38471218381557, -35.3086759338934], "senza x": [-25.08238804427263, -38.96296689458195, -32.32456358803495, -32.77385901634868]}, "lithium_modulated": {"vettore unico": [-18.643556837993913, -29.573752295400467, -20.69488796346143, -47.08800844959073], "per direzione": [-25.06183694289118, -30.60784477491042, -22.510915690186028, -46.47741512843487], "globale": [-22.737657996297667, -29.37561576923344, -23.42860526689956, -45.8982473781553], "senza x": [-16.399371640731452, -24.69869465746466, -22.596213923273833, -40.09350816377025]}}}
+
+scritto risultati/oscillazioni.json (sha256 f9db0571b48c)

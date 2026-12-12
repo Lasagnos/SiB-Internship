@@ -1,0 +1,16 @@
+=== rivalutazione con i pezzi per campione, avviata Wed Nov 18 01:47:52 PM CET 2026 ===
+502 checkpoint su 502; 0 non trovati, 0 con copie diverse
+checkpoint da rivalutare: 502
+=================== [13:48:17] cancello: tre checkpoint, confronto con il canonico
+canonico 3 voci, rivalutato 3 (0 solo nel rivalutato)
+tutti i numeri del canonico tornano entro 1e-6 relativo, e ogni voce ha i suoi pezzi per campione
+cancello passato
+=================== [13:48:26] rivalutazione, a lotti di 25 (salva() unisce le voci)
+uscita della valutazione: 0 (dettagli in risultati/rivalutazione/valutazione.log)
+=================== [13:59:01] verifica
+canonico 502 voci, rivalutato 502 (0 solo nel rivalutato)
+tutti i numeri del canonico tornano entro 1e-6 relativo, e ogni voce ha i suoi pezzi per campione
+=== [13:59:01] FINITO: risultati/valutazione_fp32.json sostituito, il precedente e' in 
+    risultati/valutazione_fp32_prima_della_rivalutazione.json ===
+faa87f5c
+98dc8f50

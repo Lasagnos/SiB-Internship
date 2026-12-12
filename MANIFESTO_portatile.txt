@@ -1,0 +1,195 @@
+# manifesto scritto il 2026-12-12T16:30:58 su AURORAPC, dalla cartella C:\Users\angel\Desktop\Tirocinio
+# gruppo | percorso | byte | sha256 (primi 16)
+dataset normalizzati | (nessun file su questa macchina) | - | -
+risultati | risultati/campioni_test.json | 2349097 | 4a8912feb2199323
+risultati | risultati/conservazione_sale.json | 545957 | f513458281aee3e4
+risultati | risultati/conservazione_sale_val.json | 559540 | f1dc7a364717f796
+risultati | risultati/continuo.json | 23453 | 22fb45070ef2326d
+risultati | risultati/diagnosi_capacita_larga.json | 89253 | 873ab486a2db9563
+risultati | risultati/diagnosi_capacita_rif_li.json | 196784 | db3fa1e6c0b651d9
+risultati | risultati/diagnosi_capacita_stretta.json | 89574 | abf601058c48d5d5
+risultati | risultati/diagnosi_capacita_stretta_li.json | 90064 | 1b4ee7714e19ddba
+risultati | risultati/diagnosi_convergenza.json | 251332 | e86f511cc32c727c
+risultati | risultati/diagnosi_curvatura.json | 881259 | 5833b031ea35e053
+risultati | risultati/diagnosi_curvatura_canali.json | 1163269 | eed1fddbd70ca8eb
+risultati | risultati/diagnosi_curvatura_curva.json | 858738 | f05bfd4086577748
+risultati | risultati/diagnosi_curvatura_senzax.json | 1708084 | 1c66e1c7e5238f55
+risultati | risultati/diagnosi_curvatura_solidi.json | 1598902 | a8988412ce565645
+risultati | risultati/diagnosi_fascia.json | 3574655 | eb25b9d3613d9326
+risultati | risultati/diagnosi_larga80_lithium.json | 496200 | 3de0d46a2cd0560d
+risultati | risultati/diagnosi_larga80_sodium.json | 493602 | 735a01c02a975a56
+risultati | risultati/diagnosi_larghezza_lithium_h24.json | 44578 | e76108890b8d4048
+risultati | risultati/diagnosi_larghezza_lithium_h45.json | 44689 | 38445f8019ecffef
+risultati | risultati/diagnosi_larghezza_lithium_h55.json | 44690 | 23d82009f7a5db03
+risultati | risultati/diagnosi_larghezza_lithium_h64.json | 44686 | 2c0fa30f118cc776
+risultati | risultati/diagnosi_larghezza_lithium_h80.json | 44707 | 7381b347a4c8802e
+risultati | risultati/diagnosi_larghezza_sodium_h24.json | 44409 | 9c13a7271df5548c
+risultati | risultati/diagnosi_larghezza_sodium_h45.json | 44459 | 2183fa30914a1cac
+risultati | risultati/diagnosi_larghezza_sodium_h64.json | 44496 | 34b93105c2c95454
+risultati | risultati/diagnosi_larghezza_sodium_h80.json | 44474 | c5df2b2813fd64db
+risultati | risultati/diagnosi_libreria.json | 53405 | b0dc9694f5c7f6b6
+risultati | risultati/diagnosi_regioni_noreg.json | 53526 | b3ee46c9867224e3
+risultati | risultati/diagnosi_regioni_noreg_rifl.json | 53737 | 7e545fe16341c9b5
+risultati | risultati/diagnosi_regioni_rif.json | 53398 | 3e5f91f7dfb3979c
+risultati | risultati/diagnosi_regioni_rifl.json | 53590 | 53d34847957f9a8a
+risultati | risultati/diagnosi_reti_rif.json | 195896 | edb2fb99fe408f88
+risultati | risultati/diagnosi_reti_rpc.json | 89440 | ecc5321fd852f128
+risultati | risultati/diagnosi_reti_rpp.json | 89212 | 1ebf4274123b1f21
+risultati | risultati/efficienza_controlli_aurorapc.json | 10203 | c2c0679b2cebff50
+risultati | risultati/efficienza_fno_aurorapc.json | 8283 | 679364f465912ac8
+risultati | risultati/efficienza_fno_aurorapc_h80.json | 4341 | 0a574548db45f7eb
+risultati | risultati/efficienza_riassunto.json | 22079 | 4c019484e8814ba9
+risultati | risultati/efficienza_riassunto_h80.json | 11245 | 85c99278d8c086ce
+risultati | risultati/efficienza_solutore_aurorapc.json | 53709 | 581cc0efe83075ab
+risultati | risultati/famiglia.json | 58470 | 99b5250217f0afde
+risultati | risultati/famiglia_val.json | 58449 | a99a5a158ae03c02
+risultati | risultati/fascia_alpha_p.json | 10147 | fade8f579e0eeaee
+risultati | risultati/finestra.json | 12059 | b91edf1b4d13f990
+risultati | risultati/finestra_densa.json | 6200429 | a00576985d7e58e7
+risultati | risultati/incognite_solutore.json | 2365 | 02d6dc407713930a
+risultati | risultati/n100_griglia.json | 1644 | 6ef81ee49f96ed50
+risultati | risultati/n400.json | 14255 | 7bb7adcba401e3b4
+risultati | risultati/oscillazioni.json | 40640 | f9db0571b48c16a2
+risultati | risultati/pavimento_dati.json | 66338 | 6f0db8e14ba1bf37
+risultati | risultati/potenza_larga80.json | 7056 | 311927b0d38c78e6
+risultati | risultati/proiezione_sale.json | 231564 | e5aed861f92708db
+risultati | risultati/quote_libreria.json | 3052 | 8bcb9e4aecf2175e
+risultati | risultati/replica.json | 155583 | ac7b2756294ee335
+risultati | risultati/replica_continuo.json | 155722 | e8e00783432f6ef2
+risultati | risultati/riepilogo_capacita.json | 11095 | 4a26fc99c465b793
+risultati | risultati/riepilogo_fascia.json | 11053 | 77ec85c031bb710d
+risultati | risultati/riepilogo_larga80.json | 178367 | faffa188522a43b2
+risultati | risultati/riepilogo_larghezza.json | 16463 | 4b0fad6dee1b0539
+risultati | risultati/riepilogo_punti_sale.json | 12619 | c11c372a2478693f
+risultati | risultati/riepilogo_reti.json | 5810 | 5fe5c4cb77dce4d2
+risultati | risultati/riepilogo_solo_elettrolita.json | 146897 | 9ab158d584aff1ef
+risultati | risultati/riepilogo_validazione.json | 279693 | 66803f4c9acbfea8
+risultati | risultati/riproduzione.json | 19756 | d3ca8bd7797f6129
+risultati | risultati/risoluzione.json | 180625 | 8e6232460a0ae2b2
+risultati | risultati/risoluzione_convenzioni.json | 673654 | fd0ab82a0c5aab12
+risultati | risultati/scale_dataset.json | 1003 | 59bb929dd25f69aa
+risultati | risultati/tabelle_replica.json | 106333 | c32d03a1100aaba0
+risultati | risultati/tolleranza.json | 8426 | fc959d4ee52904dd
+risultati | risultati/validazione_fp32.json | 4478717 | 58b6adf80facc28e
+risultati | risultati/valutazione.json | 121206 | c44e769fc6a7e872
+risultati | risultati/valutazione_continuo.json | 188914 | fc89b346e2bdc903
+risultati | risultati/valutazione_fp32.json | 4610977 | b582f400aed4ceb8
+risultati | risultati/valutazione_scatola.json | 139063 | ac6fe55b81618bc9
+risultati | risultati/valutazione_senza_violazioni.json | 69256 | b41a474e38775e0d
+risultati | risultati/violazioni_split.json | 1189 | bfd7f1018c57ef84
+codice | script/battery_setup.py | 71377 | f6d7a99041914f63
+codice | script/calibra_residuo.py | 6321 | f25fbec92055ae1e
+codice | script/campi.py | 10196 | 7daec8b6d072fa55
+codice | script/campioni_test.py | 8722 | 621e543af64e0568
+codice | script/confronta_log.py | 2546 | 72c6b8d51bdf80f9
+codice | script/confronta_riproduzione.py | 2649 | 4e4b77bd012c410e
+codice | script/confronto.py | 21915 | 42c6375d188f55cd
+codice | script/confronto_esclusione.py | 3949 | c8a996aeb475d32d
+codice | script/confronto_scatola.py | 4524 | 3b68463b9a87f152
+codice | script/conservazione_sale.py | 23479 | 7828772822e1aca9
+codice | script/continuo.py | 33549 | 987b23811230d97c
+codice | script/controlla_dataset.py | 12058 | 28083ed6df3b21c1
+codice | script/costitutivo.py | 9786 | 31d1b2ceeff67339
+codice | script/Dataset_Generator.py | 26877 | 3efeb5467bc110f3
+codice | script/Dataset_Normalizer.py | 30146 | 997280a15cd95fe8
+codice | script/diagnosi_curvatura.py | 27492 | fa40a680abdc86f1
+codice | script/diagnosi_residuo.py | 8576 | f9b0a05dd28c6a03
+codice | script/efficienza.py | 36192 | 1c1fb3f4a7c128ef
+codice | script/estrai_campi.py | 8579 | 2235a8d41636d83d
+codice | script/famiglia.py | 23306 | 61758a97b0462fe6
+codice | script/fascia_alpha_p.py | 4549 | 4c5bc8a5a0eaf088
+codice | script/fig_campi.py | 7836 | 48c79d13c38dcd70
+codice | script/fig_efficienza.py | 15963 | a32defb8819fb212
+codice | script/fig_famiglia.py | 10485 | 4cd3b4ab7324fa48
+codice | script/fig_fascia.py | 6346 | df5db589cd702844
+codice | script/fig_increspatura.py | 10134 | 939fda1637902533
+codice | script/fig_isocompito.py | 20599 | 84905359a46c0698
+codice | script/fig_larghezza.py | 6444 | 565e2bd35038daeb
+codice | script/fig_residuo.py | 8707 | a73990642294a32c
+codice | script/finestra.py | 12783 | 61a15c81b2aceba4
+codice | script/finestra_densa.py | 13075 | 52e57a0b165c9a5e
+codice | script/impronta.py | 11358 | dc8c687a33449fd1
+codice | script/inventario.py | 13429 | 153b976173cf1f87
+codice | script/manifesto.py | 3469 | 49df18f625478c1a
+codice | script/nomi.py | 37322 | 4da6a7e5fbb725c3
+codice | script/oscillazioni.py | 14240 | afb72c957cd2d84f
+codice | script/pavimento_dati.py | 41283 | 0babfbe9d8216323
+codice | script/punti_sale.py | 14388 | 95ed301ce607ae85
+codice | script/quote_globale.py | 8627 | f1b6b4795cb75f00
+codice | script/quote_libreria.py | 3759 | 60bbfaeb338989e2
+codice | script/residuo.py | 23719 | 78f2fbc9de3effbc
+codice | script/riepilogo_capacita.py | 15312 | c2b0a648ba00bf47
+codice | script/riepilogo_convergenza.py | 8690 | 4b882bd0b7b58996
+codice | script/riepilogo_fascia.py | 7900 | 2b329f0ceca4f748
+codice | script/riepilogo_larga80.py | 33978 | 60856aa9b5839c64
+codice | script/riepilogo_larghezza.py | 16323 | eeeadc73e3d75c78
+codice | script/riepilogo_libreria.py | 6343 | 654d977fd5aca9c8
+codice | script/riepilogo_punti_sale.py | 19045 | 3f1e3d05c4864888
+codice | script/riepilogo_regioni.py | 12025 | 9cebe7a191f0b4e1
+codice | script/riepilogo_replica.py | 25122 | 53cdf47cad768d48
+codice | script/riepilogo_reti.py | 19821 | 0da2c087c1586719
+codice | script/riepilogo_sale.py | 11207 | b5808854c2f5df10
+codice | script/riepilogo_solo_elettrolita.py | 15666 | c641cd9e7a4da0e8
+codice | script/riepilogo_validazione.py | 21701 | bc77a878f154d8eb
+codice | script/risoluzione.py | 33057 | 60f776b109fffc15
+codice | script/stratifica.py | 25078 | 9239b5a1207e3458
+codice | script/struttura_solutore.py | 2822 | 1d57bd2d4e117bf3
+codice | script/tabella_allocazione.py | 11420 | 90ce54ea8569d6c5
+codice | script/tabelle_larga80.py | 6704 | 8f07d1dfbb0c9451
+codice | script/tabelle_replica.py | 18467 | c582911ee24ba057
+codice | script/tempi_diffusione.py | 5503 | 73bc8d49b56eb8ed
+codice | script/tolleranza.py | 7295 | 2eb55cb350597a46
+codice | script/training_loop.py | 117206 | 8aea5e522773aa95
+codice | script/valutazione.py | 99639 | 3b176a2249545687
+codice | script/verifica_braccio.py | 13611 | ab49662b13b0616d
+codice | script/verifica_librerie.py | 6651 | 4a7628a992eec823
+codice | script/verifica_perdita_residuo.py | 14604 | d0787e2000b495c7
+codice | script/verifica_perdite_libreria.py | 7071 | 51ea1352d0d484bf
+codice | script/verifica_residuo.py | 12935 | 981dce254874d9bf
+codice | script/verifica_rivalutazione.py | 6072 | ebb1ccb989efc779
+codice | script/verifica_torch.py | 17289 | 3b3e7f97bff255d7
+codice | script/violazioni_split.py | 3238 | a370333ec597572f
+code di lancio | code/coda_ablazione.sh | 4393 | baab0c4fdeb5149e
+code di lancio | code/coda_campagna.sh | 5360 | 26e008dc2d5c9b8c
+code di lancio | code/coda_capacita.sh | 9734 | f611ba0bd48f9f8a
+code di lancio | code/coda_comune.sh | 3151 | da701507cef36a29
+code di lancio | code/coda_convergenza.sh | 8258 | 073d3fb232cc4d94
+code di lancio | code/coda_curvatura.sh | 1296 | 8967ba7c4c7dee23
+code di lancio | code/coda_fascia.sh | 5421 | 0ad9f4a9aa467fec
+code di lancio | code/coda_fp32.sh | 3130 | 582a510052bc03fe
+code di lancio | code/coda_isocompito.sh | 5740 | e2f105bb1a85d5f8
+code di lancio | code/coda_larga80.sh | 16717 | dfc15b27dd4d8c80
+code di lancio | code/coda_larghezza.sh | 8591 | 914d5f08706e9929
+code di lancio | code/coda_libreria.sh | 7108 | f3a28bd4400de5d5
+code di lancio | code/coda_lunghe_h1.sh | 2806 | 6f4a52fe9cf67a17
+code di lancio | code/coda_modulato.sh | 5176 | d51476800166f5f2
+code di lancio | code/coda_nodale_fp32.sh | 925 | 969c9b951667d837
+code di lancio | code/coda_pesi_h1.sh | 4033 | 552b8998ea8f1711
+code di lancio | code/coda_punti_sale.sh | 14815 | 486f832ba52954f6
+code di lancio | code/coda_regioni.sh | 8776 | 7f73bf34c59a2118
+code di lancio | code/coda_replica.sh | 9620 | ae98be65b2645026
+code di lancio | code/coda_residuo.sh | 4763 | bbec8012ae540731
+code di lancio | code/coda_residuo153_alto.sh | 2101 | e176bec6912be3c2
+code di lancio | code/coda_residuo_alto.sh | 2998 | 1120d6c6704a021e
+code di lancio | code/coda_residuo_verifiche.sh | 4545 | 2e9eab2db17f6ed9
+code di lancio | code/coda_reti.sh | 13437 | 0a77178f307345d8
+code di lancio | code/coda_riproduci.sh | 2784 | 94b5423f745234dc
+code di lancio | code/coda_riproduci2.sh | 4775 | d483ac0ecc4384a8
+code di lancio | code/coda_rivaluta.sh | 5286 | 5fcf83bd46c11445
+code di lancio | code/coda_scatola.sh | 5042 | 7e67fd909b294adf
+code di lancio | code/coda_semi.sh | 1448 | 7f6dfa14259532da
+code di lancio | code/coda_senza_x.sh | 5081 | 7a5d391994cdcaed
+code di lancio | code/coda_senzax_curva.sh | 5421 | 13fcabd6dff7946a
+code di lancio | code/coda_solidi_divisi.sh | 6640 | 4087805136390052
+code di lancio | code/coda_solo_canali.sh | 5869 | 3c98ed875ce13db5
+code di lancio | code/coda_solo_elettrolita.sh | 13828 | a3e76b515fe3cf50
+code di lancio | code/coda_validazione.sh | 11569 | 6c42e83ee952c8f3
+code di lancio | code/coda_violazioni.sh | 2146 | e458551885dc0e7a
+code di lancio | code/controllo_fp32.sh | 1093 | fa4b2182c4a0d61d
+code di lancio | code/controllo_tf32_curva.sh | 2989 | 2197f4903f2e5d8b
+code di lancio | code/dopo_fase2.sh | 1361 | 2e413b3f13333d48
+code di lancio | code/lancia_curva.sh | 7664 | 6f59fa135f27921b
+code di lancio | code/prepara_residuo.sh | 2713 | 5ca73e78acd40816
+code di lancio | code/verifiche_task2.sh | 1980 | c57b30ee8af270af
+requisiti | requisiti_addestramento.txt | 299 | 985bc8e480175d1f
+requisiti | requisiti_generazione.txt | 595 | 7e40d9c3ccdf2954

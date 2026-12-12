@@ -1,0 +1,93 @@
+continuo.py sha256 c2c3997f4ac6
+risultati/replica.json (sha256 ac7b2756294e) contro risultati/replica_continuo.json (sha256 e8e00783432f), B = 10000
+
+LA FAMIGLIA: media delle variazioni su undici semi contro i dati e contro il riferimento, il loro rapporto, i due verdetti
+  E1   c_e    dati  -28.0%  riferimento  -25.8%  rapporto  0.92   CONFERMATA -> CONFERMATA   per direzione migliora c_e, sodio
+  E2   c_e    dati  -26.2%  riferimento  -24.1%  rapporto  0.92   CONFERMATA -> CONFERMATA   globale migliora c_e, sodio
+  E3   c_e    dati  -26.8%  riferimento  -25.0%  rapporto  0.93   CONFERMATA -> CONFERMATA   vettore unico migliora c_e, sodio
+  E4   c_e    dati  -27.5%  riferimento  -25.4%  rapporto  0.92   CONFERMATA -> CONFERMATA   senza x migliora c_e, sodio
+  E5   c_e    dati  -10.8%  riferimento  -10.1%  rapporto  0.94   CONFERMATA -> CONFERMATA   uniforme migliora c_e, sodio
+  E6   c_e    dati  -19.0%  riferimento  -14.0%  rapporto  0.74   CONFERMATA -> CONFERMATA   per direzione migliora c_e, litio
+  E7   c_e    dati  -18.3%  riferimento  -13.5%  rapporto  0.74   CONFERMATA -> CONFERMATA   globale migliora c_e, litio
+  E8   c_e    dati  -18.3%  riferimento  -13.8%  rapporto  0.76   CONFERMATA -> CONFERMATA   vettore unico migliora c_e, litio
+  E9   c_e    dati  -17.3%  riferimento  -13.2%  rapporto  0.76   CONFERMATA -> CONFERMATA   senza x migliora c_e, litio
+  U1   c_e    dati  -17.0%  riferimento  -15.3%  rapporto  0.90   CONFERMATA -> CONFERMATA   globale batte uniforme su c_e, sodio
+  U2   c_e    dati  -19.0%  riferimento  -17.2%  rapporto  0.90   CONFERMATA -> CONFERMATA   per direzione batte uniforme su c_e, sodio
+  U3   c_e    dati  -11.7%  riferimento   -8.1%  rapporto  0.69   CONFERMATA -> CONFERMATA   globale batte uniforme su c_e, litio
+  U4   c_e    dati  -12.3%  riferimento   -8.6%  rapporto  0.69   CONFERMATA -> CONFERMATA   per direzione batte uniforme su c_e, litio
+  U5   c_e    dati  -18.6%  riferimento  -16.8%  rapporto  0.91   CONFERMATA -> CONFERMATA   senza x batte uniforme su c_e, sodio
+  U6   c_e    dati  -10.7%  riferimento   -7.8%  rapporto  0.73   CONFERMATA -> CONFERMATA   senza x batte uniforme su c_e, litio
+  K1   c_e    dati   -2.4%  riferimento   -2.2%  rapporto  0.92   CONFERMATA -> CONFERMATA   per direzione riproduce globale su c_e, sodio
+  K2   c_e    dati   -0.7%  riferimento   -0.5%  rapporto  0.70   CONFERMATA -> CONFERMATA   per direzione riproduce globale su c_e, litio
+  P1   c_s_n  dati  +40.2%  riferimento   +7.0%  rapporto  0.17   CONFERMATA -> CONFERMATA   uniforme peggiora l'anodo, sodio
+  P2   c_s_n  dati  +60.8%  riferimento  +11.6%  rapporto  0.19   CONFERMATA -> CONFERMATA   vettore unico peggiora l'anodo, sodio
+  P3   c_s_n  dati  +30.1%  riferimento   +4.9%  rapporto  0.16   CONFERMATA -> CONFERMATA   per direzione peggiora l'anodo, sodio
+  P4   c_s_n  dati  +32.7%  riferimento   +5.3%  rapporto  0.16   CONFERMATA -> CONFERMATA   globale peggiora l'anodo, sodio
+  P5   c_s_p  dati  +12.4%  riferimento   +5.4%  rapporto  0.43   CONFERMATA -> CONFERMATA   uniforme peggiora il catodo, sodio
+  P6   c_s_p  dati  +29.6%  riferimento  +12.0%  rapporto  0.41   CONFERMATA -> CONFERMATA   vettore unico peggiora il catodo, sodio
+  P7   c_s_p  dati  +17.9%  riferimento   +8.0%  rapporto  0.45   CONFERMATA -> CONFERMATA   per direzione peggiora il catodo, sodio
+  P8   c_s_p  dati  +17.0%  riferimento   +7.3%  rapporto  0.43   CONFERMATA -> CONFERMATA   globale peggiora il catodo, sodio
+  N1   c_s_n  dati  +18.2%  riferimento   +2.6%  rapporto  0.14   non conf.  -> solo test    <- cambia   senza x non paga sull'anodo oltre il 5%, sodio
+  N2   c_s_p  dati   +8.3%  riferimento   +3.7%  rapporto  0.44   non conf.  -> non conf.    senza x non paga sul catodo oltre il 5%, sodio
+  X1   c_s_n  dati  -15.1%  riferimento   -4.0%  rapporto  0.26   CONFERMATA -> solo test    <- cambia   senza x batte uniforme sull'anodo, sodio
+  X2   c_s_p  dati   -3.6%  riferimento   -1.6%  rapporto  0.45   non conf.  -> RITIRATA     <- cambia   senza x batte uniforme sul catodo, sodio
+  Q1   sale   dati  +26.6%  riferimento  +26.6%  rapporto  1.00   CONFERMATA -> CONFERMATA   uniforme peggiora il sale, sodio
+  Q2   sale   dati  +17.3%  riferimento  +17.3%  rapporto  1.00   CONFERMATA -> CONFERMATA   vettore unico peggiora il sale, sodio
+  Q3   sale   dati  +12.4%  riferimento  +12.4%  rapporto  1.00   non conf.  -> non conf.    per direzione peggiora il sale, sodio
+  Q4   sale   dati  +12.7%  riferimento  +12.7%  rapporto  1.00   non conf.  -> non conf.    globale peggiora il sale, sodio
+  Q5   sale   dati  +34.1%  riferimento  +34.1%  rapporto  1.00   CONFERMATA -> CONFERMATA   uniforme peggiora il sale, litio
+  Q6   sale   dati  +24.2%  riferimento  +24.2%  rapporto  1.00   CONFERMATA -> CONFERMATA   vettore unico peggiora il sale, litio
+  Q7   sale   dati  +26.0%  riferimento  +26.0%  rapporto  1.00   CONFERMATA -> CONFERMATA   per direzione peggiora il sale, litio
+  Q8   sale   dati  +26.0%  riferimento  +26.0%  rapporto  1.00   CONFERMATA -> CONFERMATA   globale peggiora il sale, litio
+  N3   sale   dati   -0.2%  riferimento   -0.2%  rapporto  1.00   non conf.  -> non conf.    senza x non peggiora il sale oltre il 10%, sodio
+  N4   sale   dati  +12.7%  riferimento  +12.7%  rapporto  1.00   non conf.  -> non conf.    senza x non peggiora il sale oltre il 10%, litio
+
+E0 PER BRACCIO, mediana fra i semi, contro i dati | contro il riferimento; e la variazione media sui semi contro i soli dati, nei due bersagli
+  sodium_constant
+    solo dati      (11 semi) c_e 1.83e-03|1.93e-03   c_s_n 1.92e-03|4.70e-03   c_s_p 2.01e-03|3.47e-03
+    uniforme       (11 semi) c_e 1.63e-03|1.73e-03 (-10.8%|-10.1%)   c_s_n 2.45e-03|4.98e-03 (+40.2%| +7.0%)   c_s_p 2.28e-03|3.67e-03 (+12.4%| +5.4%)
+    vettore unico  (11 semi) c_e 1.34e-03|1.45e-03 (-26.8%|-25.0%)   c_s_n 2.91e-03|5.22e-03 (+60.8%|+11.6%)   c_s_p 2.58e-03|3.94e-03 (+29.6%|+12.0%)
+    per direzione  (11 semi) c_e 1.31e-03|1.42e-03 (-28.0%|-25.8%)   c_s_n 2.29e-03|4.91e-03 (+30.1%| +4.9%)   c_s_p 2.41e-03|3.78e-03 (+17.9%| +8.0%)
+    globale        (11 semi) c_e 1.33e-03|1.46e-03 (-26.2%|-24.1%)   c_s_n 2.33e-03|4.88e-03 (+32.7%| +5.3%)   c_s_p 2.35e-03|3.71e-03 (+17.0%| +7.3%)
+    senza x        (11 semi) c_e 1.33e-03|1.45e-03 (-27.5%|-25.4%)   c_s_n 2.10e-03|4.80e-03 (+18.2%| +2.6%)   c_s_p 2.18e-03|3.61e-03 ( +8.3%| +3.7%)
+  lithium_constant
+    solo dati      (11 semi) c_e 1.34e-03|1.59e-03   c_s_n 1.35e-03|1.34e-03   c_s_p 1.76e-03|1.78e-03
+    uniforme       (11 semi) c_e 1.26e-03|1.49e-03 ( -7.3%| -5.7%)   c_s_n 1.36e-03|1.36e-03 (+10.7%|+11.1%)   c_s_p 1.58e-03|1.58e-03 ( -5.0%| -6.2%)
+    vettore unico  (11 semi) c_e 1.07e-03|1.37e-03 (-18.3%|-13.8%)   c_s_n 1.54e-03|1.54e-03 (+21.5%|+22.5%)   c_s_p 1.53e-03|1.54e-03 ( -9.3%|-10.3%)
+    per direzione  (11 semi) c_e 1.09e-03|1.37e-03 (-19.0%|-14.0%)   c_s_n 1.83e-03|1.84e-03 (+39.3%|+40.6%)   c_s_p 1.61e-03|1.61e-03 ( -4.3%| -5.1%)
+    globale        (11 semi) c_e 1.11e-03|1.37e-03 (-18.3%|-13.5%)   c_s_n 1.70e-03|1.70e-03 (+33.3%|+34.5%)   c_s_p 1.56e-03|1.56e-03 ( -8.1%| -8.9%)
+    senza x        (11 semi) c_e 1.11e-03|1.37e-03 (-17.3%|-13.2%)   c_s_n 1.61e-03|1.62e-03 (+24.9%|+25.8%)   c_s_p 1.67e-03|1.68e-03 ( -4.6%| -5.3%)
+  sodium_modulated
+    solo dati      ( 3 semi) c_e 4.90e-03|1.72e-02   c_s_n 4.81e-03|2.14e-02   c_s_p 6.18e-03|1.36e-02
+    uniforme       ( 3 semi) c_e 4.04e-03|1.69e-02 (-13.6%| -1.6%)   c_s_n 5.39e-03|2.15e-02 (+13.8%| +0.5%)   c_s_p 6.05e-03|1.34e-02 ( -1.2%| -1.1%)
+    vettore unico  ( 3 semi) c_e 3.26e-03|1.69e-02 (-32.3%| -2.1%)   c_s_n 6.41e-03|2.16e-02 (+29.5%| +0.7%)   c_s_p 6.80e-03|1.40e-02 (+10.1%| +2.3%)
+    per direzione  ( 3 semi) c_e 3.10e-03|1.68e-02 (-35.2%| -2.3%)   c_s_n 5.34e-03|2.14e-02 (+12.3%| -0.0%)   c_s_p 6.35e-03|1.38e-02 ( +3.4%| -0.2%)
+    globale        ( 3 semi) c_e 3.20e-03|1.69e-02 (-32.9%| -2.2%)   c_s_n 5.33e-03|2.15e-02 (+10.5%| -0.0%)   c_s_p 6.21e-03|1.38e-02 ( +1.4%| -0.5%)
+    senza x        ( 3 semi) c_e 3.26e-03|1.69e-02 (-31.6%| -2.3%)   c_s_n 4.65e-03|2.13e-02 ( +1.0%| -0.3%)   c_s_p 5.47e-03|1.33e-02 (-10.1%| -2.5%)
+  lithium_modulated
+    solo dati      ( 3 semi) c_e 4.09e-03|4.24e-03   c_s_n 2.98e-03|3.00e-03   c_s_p 2.91e-03|2.96e-03
+    uniforme       ( 3 semi) c_e 3.35e-03|3.53e-03 (-19.6%|-17.4%)   c_s_n 2.52e-03|2.54e-03 (-20.0%|-19.7%)   c_s_p 2.95e-03|2.97e-03 ( -2.4%| -3.0%)
+    vettore unico  ( 3 semi) c_e 2.86e-03|3.12e-03 (-28.8%|-25.7%)   c_s_n 2.91e-03|2.93e-03 ( +0.0%| +0.1%)   c_s_p 3.03e-03|3.04e-03 ( +7.8%| +7.5%)
+    per direzione  ( 3 semi) c_e 2.74e-03|2.99e-03 (-32.0%|-28.6%)   c_s_n 2.97e-03|2.99e-03 ( -2.0%| -1.7%)   c_s_p 3.17e-03|3.20e-03 ( +9.4%| +9.3%)
+    globale        ( 3 semi) c_e 2.81e-03|3.06e-03 (-30.8%|-27.5%)   c_s_n 2.93e-03|2.95e-03 ( -4.2%| -3.9%)   c_s_p 2.96e-03|3.00e-03 ( +3.9%| +3.8%)
+    senza x        ( 3 semi) c_e 2.91e-03|3.19e-03 (-26.9%|-24.0%)   c_s_n 2.65e-03|2.67e-03 (-10.6%|-10.3%)   c_s_p 3.03e-03|3.06e-03 ( +2.7%| +2.5%)
+
+SENZA I 5 CAMPIONI CON UN SALTO DI DURATA (sodium_modulated: [298, 583, 1896, 3002, 3014]), stessa tabella
+    solo dati      ( 3 semi) c_e 4.77e-03|5.87e-03   c_s_n 4.75e-03|6.99e-03   c_s_p 6.06e-03|6.72e-03
+    uniforme       ( 3 semi) c_e 3.92e-03|5.17e-03 (-13.5%| -9.1%)   c_s_n 5.32e-03|7.32e-03 (+14.2%| +7.4%)   c_s_p 5.95e-03|6.66e-03 ( -0.5%| -0.4%)
+    vettore unico  ( 3 semi) c_e 3.19e-03|4.61e-03 (-31.8%|-20.0%)   c_s_n 6.31e-03|8.16e-03 (+29.5%|+16.2%)   c_s_p 6.65e-03|7.39e-03 (+10.9%|+10.3%)
+    per direzione  ( 3 semi) c_e 3.04e-03|4.50e-03 (-34.9%|-22.6%)   c_s_n 5.27e-03|7.43e-03 (+12.3%| +6.8%)   c_s_p 6.27e-03|6.93e-03 ( +4.4%| +4.1%)
+    globale        ( 3 semi) c_e 3.13e-03|4.54e-03 (-32.8%|-21.4%)   c_s_n 5.27e-03|7.46e-03 (+10.9%| +6.3%)   c_s_p 6.10e-03|6.78e-03 ( +2.2%| +2.5%)
+    senza x        ( 3 semi) c_e 3.18e-03|4.59e-03 (-31.8%|-20.6%)   c_s_n 4.57e-03|6.95e-03 ( +0.9%| +0.9%)   c_s_p 5.42e-03|6.19e-03 ( -9.0%| -6.7%)
+
+previsioni (fissate l'8 dicembre 2026, testata di questo script):
+  C1: CADE  {"perse": ["X1"], "X2": "RITIRATA"}
+  C2: REGGE  {"rapporti": {"P1": 0.17349056991198494, "P2": 0.19126356713337403, "P3": 0.16224719721278466, "P4": 0.16131269259776904}}
+  C3: REGGE  {"rapporti": {"E6": 0.7366847290684513, "E7": 0.7365166988025302, "E8": 0.7557463576318038, "E9": 0.7643974294548505}}
+  C4: REGGE  {"rapporti": {"E1": 0.9215727805689665, "E2": 0.9197663881501233, "E3": 0.9314739309412402, "E4": 0.9239442279610881, "E5": 0.9433273463725865}}
+
+letture:
+  L1: P1-P4 contro il riferimento: P1 CONFERMATA (+7.0% contro +40.2%), P2 CONFERMATA (+11.6% contro +60.8%), P3 CONFERMATA (+4.9% contro +30.1%), P4 CONFERMATA (+5.3% contro +32.7%) -> il prezzo sull'anodo del sodio regge anche contro il riferimento
+  L2: N1 +18.2% contro i dati, +2.6% contro il riferimento (rapporto 0.14; esito non conf. -> solo test, non letto come un cambio del prezzo); N2 +8.3% contro i dati, +3.7% contro il riferimento (rapporto 0.44; esito non conf. -> non conf., non letto come un cambio del prezzo)
+
+scritto risultati/continuo.json (sha256 22fb45070ef2)

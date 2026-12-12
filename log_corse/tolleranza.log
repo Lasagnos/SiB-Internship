@@ -1,0 +1,53 @@
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3; durata della scarica entro 1.1e-04 (campione 442)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 1e-06/2e-04  c_e.max 3e-06/4e-04  c_s_n.min 1e-06/1e-05  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 2e-06/2e-04
+   il peggiore: c_e.max del campione 442, 3.7e-04 dell'escursione
+===== lithium_modulated, 10 campioni (32 s); tolleranza stretta {'rtol': 1e-06, 'atol': 1e-08}
+  dati_stretta  contro dati           E0 in tau: c_e 1.1e-03 c_s_n 1.5e-04 c_s_p 3.5e-04   c_e in tempo assoluto 2.2e-04   |dt_max| 5.3e-05   (10 campioni)
+  r30           contro dati           E0 in tau: c_e 6.5e-04 c_s_n 2.0e-04 c_s_p 1.1e-03   c_e in tempo assoluto 2.6e-04   |dt_max| 5.6e-05   (10 campioni)
+  r30_stretta   contro dati_stretta   E0 in tau: c_e 1.6e-04 c_s_n 1.0e-04 c_s_p 1.0e-03   c_e in tempo assoluto 4.2e-05   |dt_max| 1.5e-05   (10 campioni)
+  r120          contro dati           E0 in tau: c_e 9.7e-04 c_s_n 2.7e-04 c_s_p 5.9e-04   c_e in tempo assoluto 4.3e-04   |dt_max| 7.1e-05   (10 campioni)
+  r120_stretta  contro dati_stretta   E0 in tau: c_e 3.8e-05 c_s_n 2.7e-05 c_s_p 2.7e-04   c_e in tempo assoluto 1.2e-05   |dt_max| 4.2e-06   (10 campioni)
+  x40           contro dati           E0 in tau: c_e 9.9e-04 c_s_n 1.8e-04 c_s_p 4.1e-04   c_e in tempo assoluto 8.1e-04   |dt_max| 8.7e-05   (10 campioni)
+  x40_stretta   contro dati_stretta   E0 in tau: c_e 7.5e-04 c_s_n 3.1e-05 c_s_p 1.9e-05   c_e in tempo assoluto 7.5e-04   |dt_max| 5.3e-06   (10 campioni)
+scritto risultati/tolleranza.json
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3; durata della scarica entro 4.8e-06 (campione 58)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 8e-08/8e-07  c_e.max 9e-08/2e-06  c_s_n.min 6e-07/2e-05  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 6e-08/5e-06
+   il peggiore: c_s_n.min del campione 58, 1.9e-05 dell'escursione
+===== lithium_constant, 10 campioni (22 s); tolleranza stretta {'rtol': 1e-06, 'atol': 1e-08}
+  dati_stretta  contro dati           E0 in tau: c_e 1.3e-04 c_s_n 1.1e-04 c_s_p 1.3e-04   c_e in tempo assoluto 1.3e-04   |dt_max| 1.7e-06   (10 campioni)
+  r30           contro dati           E0 in tau: c_e 1.6e-04 c_s_n 1.4e-04 c_s_p 3.8e-04   c_e in tempo assoluto 1.6e-04   |dt_max| 8.3e-06   (10 campioni)
+  r30_stretta   contro dati_stretta   E0 in tau: c_e 6.3e-06 c_s_n 3.1e-05 c_s_p 3.3e-04   c_e in tempo assoluto 5.7e-06   |dt_max| 6.8e-06   (10 campioni)
+  r120          contro dati           E0 in tau: c_e 1.8e-04 c_s_n 1.4e-04 c_s_p 2.1e-04   c_e in tempo assoluto 1.9e-04   |dt_max| 2.9e-06   (10 campioni)
+  r120_stretta  contro dati_stretta   E0 in tau: c_e 3.6e-06 c_s_n 8.1e-06 c_s_p 8.2e-05   c_e in tempo assoluto 3.0e-06   |dt_max| 1.7e-06   (10 campioni)
+  x40           contro dati           E0 in tau: c_e 5.6e-04 c_s_n 1.2e-04 c_s_p 2.1e-04   c_e in tempo assoluto 5.6e-04   |dt_max| 5.7e-06   (10 campioni)
+  x40_stretta   contro dati_stretta   E0 in tau: c_e 5.3e-04 c_s_n 2.1e-05 c_s_p 1.0e-05   c_e in tempo assoluto 5.3e-04   |dt_max| 4.6e-06   (10 campioni)
+scritto risultati/tolleranza.json
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3; durata della scarica entro 2.1e-05 (campione 112)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 2e-04/7e-04  c_e.max 1e-05/9e-05  c_s_n.min 1e-06/2e-05  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 6e-06/6e-05
+   il peggiore: c_e.min del campione 528, 6.8e-04 dell'escursione
+===== sodium_constant, 10 campioni (108 s); tolleranza stretta {'rtol': 1e-06, 'atol': 1e-08}
+  dati_stretta  contro dati           E0 in tau: c_e 1.8e-04 c_s_n 2.7e-04 c_s_p 1.9e-04   c_e in tempo assoluto 1.8e-04   |dt_max| 1.9e-05   (10 campioni)
+  r30           contro dati           E0 in tau: c_e 5.4e-04 c_s_n 1.1e-02 c_s_p 5.8e-03   c_e in tempo assoluto 1.2e-04   |dt_max| 2.3e-03   (10 campioni)
+  r30_stretta   contro dati_stretta   E0 in tau: c_e 5.4e-04 c_s_n 1.1e-02 c_s_p 5.8e-03   c_e in tempo assoluto 6.2e-05   |dt_max| 2.3e-03   (10 campioni)
+  r120          contro dati           E0 in tau: c_e 2.9e-04 c_s_n 3.9e-03 c_s_p 2.6e-03   c_e in tempo assoluto 9.8e-05   |dt_max| 9.5e-04   (10 campioni)
+  r120_stretta  contro dati_stretta   E0 in tau: c_e 2.8e-04 c_s_n 3.9e-03 c_s_p 2.5e-03   c_e in tempo assoluto 1.8e-05   |dt_max| 9.4e-04   (10 campioni)
+  x40           contro dati           E0 in tau: c_e 3.2e-04 c_s_n 2.2e-04 c_s_p 1.8e-04   c_e in tempo assoluto 3.1e-04   |dt_max| 1.2e-05   (10 campioni)
+  x40_stretta   contro dati_stretta   E0 in tau: c_e 3.1e-04 c_s_n 5.0e-06 c_s_p 1.4e-05   c_e in tempo assoluto 3.1e-04   |dt_max| 4.5e-07   (10 campioni)
+scritto risultati/tolleranza.json
+  controlli: estrazione contro battery_setup.simulate, scarto massimo 0.0e+00 mol/m3; durata della scarica entro 2.1e-04 (campione 592)
+  estremi dei campi contro il dataset, in frazione dell'escursione (mediana, massimo):
+   c_e.min 2e-04/8e-04  c_e.max 4e-05/1e-04  c_s_n.min 1e-06/8e-05  c_s_n.max 1e-16/1e-16  c_s_p.min 0e+00/0e+00  c_s_p.max 1e-05/4e-05
+   il peggiore: c_e.min del campione 418, 8.4e-04 dell'escursione
+===== sodium_modulated, 10 campioni (132 s); tolleranza stretta {'rtol': 1e-06, 'atol': 1e-08}
+  dati_stretta  contro dati           E0 in tau: c_e 5.0e-04 c_s_n 7.3e-04 c_s_p 5.2e-04   c_e in tempo assoluto 3.5e-04   |dt_max| 9.5e-05   (10 campioni)
+  r30           contro dati           E0 in tau: c_e 1.0e-02 c_s_n 1.7e-02 c_s_p 8.1e-03   c_e in tempo assoluto 4.1e-04   |dt_max| 2.1e-03   (10 campioni)
+  r30_stretta   contro dati_stretta   E0 in tau: c_e 1.0e-02 c_s_n 1.7e-02 c_s_p 8.1e-03   c_e in tempo assoluto 2.9e-04   |dt_max| 2.1e-03   (10 campioni)
+  r120          contro dati           E0 in tau: c_e 3.6e-03 c_s_n 5.5e-03 c_s_p 2.9e-03   c_e in tempo assoluto 3.1e-04   |dt_max| 7.6e-04   (10 campioni)
+  r120_stretta  contro dati_stretta   E0 in tau: c_e 3.4e-03 c_s_n 5.4e-03 c_s_p 2.7e-03   c_e in tempo assoluto 3.5e-05   |dt_max| 7.1e-04   (10 campioni)
+  x40           contro dati           E0 in tau: c_e 5.7e-04 c_s_n 7.3e-04 c_s_p 5.5e-04   c_e in tempo assoluto 4.2e-04   |dt_max| 1.0e-04   (10 campioni)
+  x40_stretta   contro dati_stretta   E0 in tau: c_e 3.2e-04 c_s_n 2.4e-05 c_s_p 2.2e-05   c_e in tempo assoluto 3.1e-04   |dt_max| 2.9e-06   (10 campioni)
+scritto risultati/tolleranza.json
+FINE

@@ -1,0 +1,53 @@
+  aritmetica: FP32 pieno (TF32 spento)
+lithium/constant  perdita 'h1'  seme 2  su cuda
+  addestramento 2455 (train_idx_matched), validazione 306
+  maschera: [62 20 20] punti fisici per canale su 62, 54.8% del tensore
+  modello: modi 32x62, hidden 80, 4 strati, padding [0.125, 0.125] (zero) -> 26.295M parametri
+  termine sulle derivate: normalizzato 'canale', peso 0.333333, ripartizione x/t 0.5/0.5
+  pesi DICHIARATI sul solo termine delle derivate: c_e 1 (100%)  c_s_n 0 (0%)  c_s_p 0 (0%)
+  validazione ogni 10 epoche (piu' l'ultima): e' osservativa, non guida niente
+  ep     1/400  train 0.33195  val 0.04454   RMSE mol/m3: c_e  16.507  c_s_n   213.94  c_s_p   585.04   L2rel: 0.05744 0.02533 0.05085   (0.2 min)
+  ep    10/400  train 0.02838  val 0.01850   RMSE mol/m3: c_e   4.785  c_s_n   146.41  c_s_p   248.82   L2rel: 0.01625 0.01740 0.02185   (1.6 min)
+  ep    20/400  train 0.02171  val 0.01522   RMSE mol/m3: c_e   3.983  c_s_n   141.91  c_s_p   169.81   L2rel: 0.01391 0.01689 0.01484   (3.2 min)
+  ep    30/400  train 0.01816  val 0.01200   RMSE mol/m3: c_e   4.012  c_s_n    75.18  c_s_p   150.70   L2rel: 0.01384 0.00895 0.01319   (4.8 min)
+  ep    40/400  train 0.01721  val 0.00889   RMSE mol/m3: c_e   2.692  c_s_n    68.57  c_s_p   104.37   L2rel: 0.00936 0.00815 0.00916   (6.4 min)
+  ep    50/400  train 0.01528  val 0.00735   RMSE mol/m3: c_e   3.433  c_s_n    36.48  c_s_p    65.84   L2rel: 0.01213 0.00429 0.00562   (7.9 min)
+  ep    60/400  train 0.01470  val 0.00797   RMSE mol/m3: c_e   1.828  c_s_n    47.40  c_s_p   134.43   L2rel: 0.00647 0.00565 0.01180   (9.5 min)
+  ep    70/400  train 0.01473  val 0.00828   RMSE mol/m3: c_e   2.353  c_s_n    52.96  c_s_p   118.38   L2rel: 0.00815 0.00626 0.01044   (11.1 min)
+  ep    80/400  train 0.01366  val 0.00917   RMSE mol/m3: c_e   3.415  c_s_n    67.43  c_s_p    86.82   L2rel: 0.01212 0.00803 0.00738   (12.7 min)
+  ep    90/400  train 0.01166  val 0.00591   RMSE mol/m3: c_e   1.769  c_s_n    26.73  c_s_p    94.65   L2rel: 0.00626 0.00317 0.00831   (14.3 min)
+  ep   100/400  train 0.01076  val 0.00686   RMSE mol/m3: c_e   1.946  c_s_n    58.74  c_s_p    78.82   L2rel: 0.00684 0.00697 0.00679   (15.9 min)
+  ep   110/400  train 0.01108  val 0.00588   RMSE mol/m3: c_e   2.086  c_s_n    43.10  c_s_p    59.03   L2rel: 0.00734 0.00513 0.00518   (17.4 min)
+  ep   120/400  train 0.01090  val 0.00604   RMSE mol/m3: c_e   2.620  c_s_n    28.86  c_s_p    61.70   L2rel: 0.00930 0.00344 0.00537   (19.0 min)
+  ep   130/400  train 0.00926  val 0.00757   RMSE mol/m3: c_e   2.634  c_s_n    41.06  c_s_p    98.29   L2rel: 0.00936 0.00489 0.00847   (20.6 min)
+  ep   140/400  train 0.00887  val 0.00537   RMSE mol/m3: c_e   1.367  c_s_n    31.15  c_s_p    87.62   L2rel: 0.00473 0.00370 0.00769   (22.2 min)
+  ep   150/400  train 0.00818  val 0.00605   RMSE mol/m3: c_e   2.068  c_s_n    35.37  c_s_p    75.59   L2rel: 0.00736 0.00420 0.00660   (23.8 min)
+  ep   160/400  train 0.00745  val 0.00314   RMSE mol/m3: c_e   1.256  c_s_n    15.44  c_s_p    38.03   L2rel: 0.00436 0.00179 0.00326   (25.4 min)
+  ep   170/400  train 0.00752  val 0.00577   RMSE mol/m3: c_e   1.847  c_s_n    39.22  c_s_p    69.25   L2rel: 0.00652 0.00468 0.00610   (26.9 min)
+  ep   180/400  train 0.00689  val 0.00308   RMSE mol/m3: c_e   1.184  c_s_n    18.45  c_s_p    33.47   L2rel: 0.00417 0.00219 0.00290   (28.5 min)
+  ep   190/400  train 0.00607  val 0.00344   RMSE mol/m3: c_e   1.395  c_s_n    20.02  c_s_p    34.40   L2rel: 0.00492 0.00238 0.00302   (30.1 min)
+  ep   200/400  train 0.00590  val 0.00295   RMSE mol/m3: c_e   1.166  c_s_n    13.90  c_s_p    36.24   L2rel: 0.00413 0.00165 0.00308   (31.7 min)
+  ep   210/400  train 0.00547  val 0.00412   RMSE mol/m3: c_e   1.175  c_s_n    24.86  c_s_p    59.64   L2rel: 0.00417 0.00295 0.00523   (33.3 min)
+  ep   220/400  train 0.00529  val 0.00321   RMSE mol/m3: c_e   1.411  c_s_n    13.68  c_s_p    34.14   L2rel: 0.00502 0.00161 0.00300   (34.9 min)
+  ep   230/400  train 0.00474  val 0.00325   RMSE mol/m3: c_e   1.328  c_s_n    12.46  c_s_p    41.39   L2rel: 0.00472 0.00144 0.00358   (36.4 min)
+  ep   240/400  train 0.00423  val 0.00208   RMSE mol/m3: c_e   0.576  c_s_n    15.91  c_s_p    27.82   L2rel: 0.00197 0.00187 0.00239   (38.0 min)
+  ep   250/400  train 0.00407  val 0.00219   RMSE mol/m3: c_e   0.677  c_s_n    15.19  c_s_p    28.19   L2rel: 0.00238 0.00178 0.00240   (39.6 min)
+  ep   260/400  train 0.00369  val 0.00169   RMSE mol/m3: c_e   0.516  c_s_n    14.87  c_s_p    18.27   L2rel: 0.00182 0.00173 0.00151   (41.2 min)
+  ep   270/400  train 0.00365  val 0.00234   RMSE mol/m3: c_e   0.583  c_s_n    19.02  c_s_p    32.36   L2rel: 0.00201 0.00224 0.00277   (42.8 min)
+  ep   280/400  train 0.00297  val 0.00215   RMSE mol/m3: c_e   0.607  c_s_n    16.95  c_s_p    26.66   L2rel: 0.00216 0.00196 0.00232   (44.3 min)
+  ep   290/400  train 0.00255  val 0.00114   RMSE mol/m3: c_e   0.359  c_s_n     9.27  c_s_p    14.15   L2rel: 0.00126 0.00101 0.00114   (45.9 min)
+  ep   300/400  train 0.00241  val 0.00128   RMSE mol/m3: c_e   0.494  c_s_n    10.57  c_s_p    13.66   L2rel: 0.00173 0.00109 0.00102   (47.5 min)
+  ep   310/400  train 0.00202  val 0.00117   RMSE mol/m3: c_e   0.354  c_s_n     6.66  c_s_p    18.45   L2rel: 0.00123 0.00068 0.00159   (49.1 min)
+  ep   320/400  train 0.00189  val 0.00089   RMSE mol/m3: c_e   0.270  c_s_n     8.94  c_s_p    12.62   L2rel: 0.00092 0.00081 0.00092   (50.7 min)
+  ep   330/400  train 0.00177  val 0.00085   RMSE mol/m3: c_e   0.276  c_s_n     7.65  c_s_p    11.33   L2rel: 0.00095 0.00076 0.00085   (52.3 min)
+  ep   340/400  train 0.00160  val 0.00080   RMSE mol/m3: c_e   0.247  c_s_n     7.43  c_s_p    12.50   L2rel: 0.00084 0.00070 0.00087   (53.9 min)
+  ep   350/400  train 0.00148  val 0.00079   RMSE mol/m3: c_e   0.257  c_s_n     7.21  c_s_p    12.00   L2rel: 0.00089 0.00066 0.00083   (55.5 min)
+  ep   360/400  train 0.00137  val 0.00067   RMSE mol/m3: c_e   0.186  c_s_n     6.68  c_s_p    11.31   L2rel: 0.00063 0.00060 0.00077   (57.0 min)
+  ep   370/400  train 0.00134  val 0.00067   RMSE mol/m3: c_e   0.192  c_s_n     6.72  c_s_p    11.00   L2rel: 0.00066 0.00060 0.00075   (58.6 min)
+  ep   380/400  train 0.00127  val 0.00063   RMSE mol/m3: c_e   0.172  c_s_n     6.47  c_s_p    10.73   L2rel: 0.00058 0.00058 0.00072   (60.2 min)
+  ep   390/400  train 0.00125  val 0.00061   RMSE mol/m3: c_e   0.173  c_s_n     6.43  c_s_p    10.27   L2rel: 0.00058 0.00057 0.00069   (61.8 min)
+  ep   400/400  train 0.00123  val 0.00060   RMSE mol/m3: c_e   0.168  c_s_n     6.44  c_s_p    10.34   L2rel: 0.00056 0.00057 0.00068   (63.4 min)
+
+  ultima epoca      val 0.00060  -> fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32_finale.pth   [IL NUMERO RIPORTATO]
+  migliore valid.   val 0.00060  all'epoca 400  -> fno_lithium_constant_h1_s2_n2455_e400_h80_w0.333333_dcanale_pd1-0-0_fp32.pth
+  (63.4 min)

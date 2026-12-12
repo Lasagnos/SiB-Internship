@@ -1,0 +1,4 @@
+sodium_constant: 50 campioni in 538 s -> /home/claude/pavimento/risoluzione_verita/verita_sodium_constant.npz (29.6 MB); livello dei dati contro il dataset: durata entro 4.1e-05, estremi mediana 3.5e-06 massimo 1.0e-03 dell'escursione
+lithium_constant: 50 campioni in 68 s -> /home/claude/pavimento/risoluzione_verita/verita_lithium_constant.npz (29.8 MB); livello dei dati contro il dataset: durata entro 4.8e-06, estremi mediana 1.2e-08 massimo 6.2e-04 dell'escursione
+sodium_modulated: 50 campioni in 669 s -> /home/claude/pavimento/risoluzione_verita/verita_sodium_modulated.npz (30.3 MB); livello dei dati contro il dataset: durata entro 3.7e-04, estremi mediana 4.9e-06 massimo 1.9e-03 dell'escursione
+lithium_modulated: 50 campioni in 114 s -> /home/claude/pavimento/risoluzione_verita/verita_lithium_modulated.npz (30.5 MB); livello dei dati contro il dataset: durata entro 2.5e-04, estremi mediana 2.6e-08 massimo 2.3e-03 dell'escursione
