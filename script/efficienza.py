@@ -3,7 +3,7 @@ QUANTO COSTA UNA RISPOSTA: il solutore contro il surrogato, al crescere della co
 solutore. Lo studio di efficienza del Task 4 del tirocinio, e la proposta di Mercuri di misurare
 il guadagno di velocita' in funzione del livello del solutore.
 
-Quattro sottocomandi, ciascuno con le sole dipendenze che gli servono, cosi' che solutore e rete
+Cinque sottocomandi, ciascuno con le sole dipendenze che gli servono, cosi' che solutore e rete
 si possano cronometrare sulla STESSA macchina anche se vivono in ambienti diversi:
 
   scale       (numpy; su icarus, dove stanno i dataset) scrive risultati/scale_dataset.json con
@@ -24,6 +24,10 @@ si possano cronometrare sulla STESSA macchina anche se vivono in ambienti divers
               al tensore d'ingresso, la rete, i campi in mol/m3 tornati sulla CPU), con lotto
               unitario e pieno, sulla GPU e sulla CPU (con tutti i thread e con uno solo).
 
+  risposta    (torch, neuraloperator) il costo della risposta intera del surrogato: i tre campi,
+              la tensione e la durata, con le reti di tensione_durata.py accanto a quella dei
+              campi (22 dicembre 2026). Stesso protocollo di fno.
+
   riassunto   (numpy) mette insieme i due JSON: accelerazione per livello, punto di pareggio
               contando generazione e addestramento, e il confronto a parita' di accuratezza con
               l'E0 del surrogato sugli STESSI campioni di test (dagli errori per campione).
@@ -39,8 +43,10 @@ CHE COSA SI CRONOMETRA, e che cosa no.
     controlli di battery_setup.simulate, che servono al generatore e non a chi interroga.
   - Surrogato: l'ingresso si costruisce da un vettore di parametri gia' normalizzato; i valori
     sono sintetici, perche' il costo della rete non dipende dai valori (nessun ramo dipende dai
-    dati). Il surrogato restituisce i campi in tempo normalizzato e NON la durata della scarica
-    ne' la tensione: il confronto vale sui campi, e va scritto cosi'.
+    dati). La rete dei campi restituisce i campi in tempo normalizzato e NON la durata della
+    scarica ne' la tensione: con fno il confronto vale sui campi, e va scritto cosi'. Dal 22
+    dicembre 2026 risposta aggiunge le due reti di tensione_durata.py e cronometra la risposta
+    intera, che contiene le stesse tre cose di una risposta del solutore.
   - Una macchina sola per entrambi, libera da altri lavori; la macchina e le versioni finiscono
     nel JSON.
 
@@ -357,6 +363,23 @@ def comando_solutore(a):
 # ----------------------------------------------------------------------------------------------
 # fno (torch)
 # ----------------------------------------------------------------------------------------------
+def ingresso_campi(torch, dev, regioni, nx, corrente):
+    """
+    Dai parametri normalizzati (lotto, n_feat) e dalla corrente (lotto, N_TEMPO) al tensore
+    d'ingresso della rete dei campi: i parametri diffusi su tutta la griglia, i tre canali di
+    regione e, se la rete la prende, la corrente come canale. Una funzione sola per fno e
+    risposta, cosi' i due sottocomandi cronometrano la stessa costruzione.
+    """
+    def costruisci(X, I):
+        x = torch.as_tensor(X, device=dev)[:, :, None, None].expand(-1, -1, nx, N_TEMPO)
+        pezzi = [x, regioni[None].expand(len(X), -1, -1, -1)]
+        if corrente:
+            c = torch.as_tensor(I, device=dev)
+            pezzi.append(c[:, None, None, :].expand(-1, 1, nx, -1))
+        return torch.cat(pezzi, dim=1)
+    return costruisci
+
+
 def comando_fno(a):
     import torch
     import campi
@@ -406,13 +429,7 @@ def comando_fno(a):
                 X = gen.uniform(-1, 1, size=(lotto, n_feat)).astype(np.float32)
                 I = gen.uniform(-1, 1, size=(lotto, N_TEMPO)).astype(np.float32)
 
-                def costruisci_ingresso(X, I):
-                    x = torch.as_tensor(X, device=dev)[:, :, None, None].expand(-1, -1, nx, N_TEMPO)
-                    pezzi = [x, regioni[None].expand(len(X), -1, -1, -1)]
-                    if corrente:
-                        c = torch.as_tensor(I, device=dev)
-                        pezzi.append(c[:, None, None, :].expand(-1, 1, nx, -1))
-                    return torch.cat(pezzi, dim=1)
+                costruisci_ingresso = ingresso_campi(torch, dev, regioni, nx, corrente)
 
                 def interroga():
                     with torch.no_grad():
@@ -456,6 +473,148 @@ def comando_fno(a):
                 torch.set_num_threads(vecchi)
         risultati["checkpoint"][Path(p).name] = {"canale_corrente": corrente, "misure": voce}
     salva_json(a.uscita or f"risultati/efficienza_fno_{nome_macchina(macchina)}.json", risultati)
+
+
+# ----------------------------------------------------------------------------------------------
+# risposta (torch): campi, tensione e durata
+# ----------------------------------------------------------------------------------------------
+def comando_risposta(a):
+    """
+    Il costo della risposta intera del surrogato: i tre campi dalla rete dei campi, la tensione e
+    la durata dalle due reti di tensione_durata.py (22 dicembre 2026). Una risposta del solutore
+    le contiene gia' tutte e tre, quindi e' questa la risposta da confrontare con la sua.
+
+    Stesso protocollo di fno: ingressi sintetici (il costo non dipende dai valori), FP32 senza
+    TF32, riscaldamento, mediana delle ripetizioni, GPU, CPU con tutti i thread e con uno, lotti
+    1, 32 e 308. Si cronometrano le tre interrogazioni da sole e la risposta intera, cioe' le tre
+    in fila, dai parametri normalizzati ai campi in mol/m3, alla tensione in volt e alla durata in
+    secondi, tutte tornate sulla CPU. Una rete dei campi per profilo (--campi); le altre due si
+    cercano in --reti con la sua chimica, il suo profilo e il seme --seme.
+    """
+    import torch
+    import campi
+    import valutazione as va
+    import tensione_durata as td
+
+    percorsi = sorted({p for pat in a.campi for p in glob.glob(pat)})
+    if not percorsi:
+        raise SystemExit(f"nessun checkpoint per {a.campi}")
+    gpu = torch.cuda.is_available()
+    macchina = descrivi_macchina({"torch": torch.__version__,
+                                  "gpu": torch.cuda.get_device_name(0) if gpu else None,
+                                  "thread_torch": torch.get_num_threads(),
+                                  "misura": "FP32, TF32 spento"})
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.backends.cudnn.allow_tf32 = False
+    print(f"macchina: {macchina}")
+    var_pts = {"x_n": 20, "x_s": 20, "x_p": 20}
+    regioni_np = campi.canali_di_regione(var_pts, N_TEMPO)
+    nx = regioni_np.shape[1]
+    risultati = {"macchina": macchina, "seme_reti": a.seme, "checkpoint": {}}
+
+    def sincronizza(dev):
+        if dev.type == "cuda":
+            torch.cuda.synchronize()
+
+    for p in percorsi:
+        parti = Path(p).name.split("_")           # fno_<chimica>_<profilo>_...
+        chimica, profilo = parti[1], parti[2]
+        nomi_td = {m: Path(a.reti) / f"{m}_{chimica}_{profilo}_s{a.seme}_n2455_e400.pth"
+                   for m in ("tensione", "durata")}
+        for f in nomi_td.values():
+            if not f.exists():
+                raise SystemExit(f"manca {f}")
+        voce = {}
+        for nome_dev, dev, thread in ([("gpu", torch.device("cuda"), None)] if gpu else []) + \
+                [("cpu", torch.device("cpu"), None), ("cpu_1thread", torch.device("cpu"), 1)]:
+            vecchi = torch.get_num_threads()
+            if thread:
+                torch.set_num_threads(thread)
+            # un'istanza per dispositivo, ricaricata, come in fno
+            rete_c, ck = va.carica_modello(p, dev)
+            n_feat = int(ck["model_kwargs"]["in_channels"]) - 3
+            corrente = bool((ck.get("config") or {}).get("current_input_channel"))
+            ck_v = torch.load(nomi_td["tensione"], map_location="cpu", weights_only=False)
+            ck_t = torch.load(nomi_td["durata"], map_location="cpu", weights_only=False)
+            c_in_v = int(ck_v["stato"]["lifting.fcs.0.weight"].shape[1]) - 1   # meno la griglia
+            if c_in_v != n_feat + (1 if corrente else 0):
+                raise SystemExit(f"{p}: la rete della tensione prende {c_in_v} canali, quella dei "
+                                 f"campi {n_feat} parametri{' piu la corrente' if corrente else ''}")
+            rete_v = td.rete_tensione(c_in_v)
+            rete_v.load_state_dict(ck_v["stato"], strict=True)
+            rete_v = rete_v.to(dev).eval()
+            rete_t = td.rete_durata(int(ck_t["stato"]["0.weight"].shape[1]))
+            rete_t.load_state_dict(ck_t["stato"], strict=True)
+            rete_t = rete_t.to(dev).eval()
+            sv, st = ck_v["scale"], ck_t["scale"]
+            regioni = torch.as_tensor(regioni_np, device=dev)
+            scala = torch.ones(1, 3, 1, 1, device=dev)
+            zero = torch.zeros(1, 3, 1, 1, device=dev)
+            ingresso_c = ingresso_campi(torch, dev, regioni, nx, corrente)
+            gen = np.random.default_rng(0)
+            for lotto in a.lotti:
+              try:
+                X = gen.uniform(-1, 1, size=(lotto, n_feat)).astype(np.float32)
+                I = gen.uniform(-1, 1, size=(lotto, N_TEMPO)).astype(np.float32)
+
+                def ingresso_v(X, I):
+                    x = torch.as_tensor(X, device=dev)[:, :, None].expand(-1, -1, N_TEMPO)
+                    pezzi = [x]
+                    if corrente:
+                        pezzi.append(torch.as_tensor(I, device=dev)[:, None, :])
+                    return torch.cat(pezzi, dim=1)
+
+                def campi_():
+                    with torch.no_grad():
+                        y = rete_c(ingresso_c(X, I))
+                        return ((y + 1.0) * scala + zero).cpu().numpy()
+
+                def tensione_():
+                    with torch.no_grad():
+                        y = rete_v(ingresso_v(X, I))
+                        y = (y + 1.0) / 2.0 * (sv["v_hi"] - sv["v_lo"]) + sv["v_lo"]
+                        return y.cpu().numpy()
+
+                def durata_():
+                    with torch.no_grad():
+                        y = rete_t(torch.as_tensor(X, device=dev))
+                        return torch.exp(y * st["logt_sd"] + st["logt_mu"]).cpu().numpy()
+
+                def risposta():
+                    return campi_(), tensione_(), durata_()
+
+                prove = (("campi", campi_), ("tensione", tensione_), ("durata", durata_),
+                         ("risposta", risposta))
+                for _, f in prove:
+                    for _ in range(a.riscaldamento):
+                        f()
+                sincronizza(dev)
+                rip = max(3, a.ripetizioni // lotto)
+                misure = {}
+                for nome_f, f in prove:
+                    tempi = []
+                    for _ in range(rip):
+                        t0 = time.perf_counter()
+                        f()
+                        sincronizza(dev)
+                        tempi.append((time.perf_counter() - t0) / lotto)
+                    misure[nome_f] = stat(tempi)
+                voce[f"{nome_dev}_lotto_{lotto}"] = misure
+                print(f"  {chimica} {profilo:9s} {nome_dev:11s} lotto {lotto:4d}: " + ", ".join(
+                    f"{k} {v['mediana'] * 1e3:8.3f}" for k, v in misure.items()) + " ms per campione")
+              except torch.cuda.OutOfMemoryError:
+                voce[f"{nome_dev}_lotto_{lotto}"] = {"esito": "memoria insufficiente"}
+                print(f"  {chimica} {profilo:9s} {nome_dev:11s} lotto {lotto:4d}: memoria "
+                      f"insufficiente sulla GPU")
+                torch.cuda.empty_cache()
+            del rete_c, rete_v, rete_t
+            if thread:
+                torch.set_num_threads(vecchi)
+        risultati["checkpoint"][Path(p).name] = {
+            "tensione": nomi_td["tensione"].name, "durata": nomi_td["durata"].name,
+            "canale_corrente": corrente, "misure": voce}
+    salva_json(a.uscita or f"risultati/efficienza_risposta_{nome_macchina(macchina)}.json",
+               risultati)
 
 
 # ----------------------------------------------------------------------------------------------
@@ -622,6 +781,16 @@ def main():
     s.add_argument("--ripetizioni", type=int, default=200)
     s.add_argument("--riscaldamento", type=int, default=5)
     s.add_argument("--uscita")
+    s = sub.add_parser("risposta")
+    s.add_argument("--campi", nargs="+", required=True,
+                   help="le reti dei campi, una per profilo (fno_<chimica>_<profilo>_...)")
+    s.add_argument("--reti", default="corse_locali/tensione",
+                   help="la cartella con le reti di tensione e durata di tensione_durata.py")
+    s.add_argument("--seme", type=int, default=0)
+    s.add_argument("--lotti", nargs="+", type=int, default=[1, 32, 308])
+    s.add_argument("--ripetizioni", type=int, default=200)
+    s.add_argument("--riscaldamento", type=int, default=5)
+    s.add_argument("--uscita")
     s = sub.add_parser("riassunto")
     s.add_argument("--solutore", required=True)
     s.add_argument("--fno", required=True)
@@ -635,7 +804,7 @@ def main():
     s.add_argument("--uscita", default="risultati/efficienza_riassunto.json")
     a = ap.parse_args()
     {"scale": comando_scale, "solutore": comando_solutore, "fno": comando_fno,
-     "riassunto": comando_riassunto}[a.comando](a)
+     "risposta": comando_risposta, "riassunto": comando_riassunto}[a.comando](a)
 
 
 if __name__ == "__main__":

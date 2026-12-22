@@ -52,6 +52,7 @@ Uso, dalla radice:
     python script/tensione_durata.py addestra tensione sodium constant --seme 0
     python script/tensione_durata.py addestra durata sodium constant --seme 0
     python script/tensione_durata.py riepilogo --ridotti risultati/tensione_ridotti.json
+    python script/tensione_durata.py rivaluta --corse corse_locali/tensione   # controllo, su CPU
 La coda e' code/coda_tensione.sh. Prova veloce: --epoche 1 --n-train 64.
 """
 from __future__ import annotations
@@ -377,18 +378,94 @@ def riepilogo(a):
                  f"{np.mean(vr):.2f} mV [{min(vr):.2f}, {max(vr):.2f}]  max p95 "
                  f"{np.mean(vm):.1f} mV")
         if ridotti:
-            for m in ("SPMe", "SPM"):
+            # il DFN, quando c'e', e' la riproduzione del dataset sulla macchina di
+            # tensione_ridotti.py: il pavimento sotto cui nessuna differenza sulla tensione conta
+            for m in [m for m in ("DFN", "SPMe", "SPM") if m in ridotti[k]["modelli"]]:
                 rr = ridotti[k]["modelli"][m]
                 righe[k][m] = {"rmse_mediana_mV": rr["rmse_mV"]["mediana"],
                                "max_p95_mV": rr["max_mV"]["p95"],
                                "durata_rel_mediana": rr["durata_rel"]["mediana"]}
                 testo += (f"   {m} {rr['rmse_mV']['mediana']:.2f} mV, durata "
-                          f"{100 * rr['durata_rel']['mediana']:.2f}%")
+                          f"{100 * rr['durata_rel']['mediana']:.4f}%")
         print(testo)
     out = {"scritto_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "soglie": SOGLIE, "esito": esito, "per_dataset": righe}
     Path(a.json).write_text(json.dumps(out, indent=1))
     print(f"\nscritto {a.json}")
+
+
+def rivaluta(a):
+    """
+    Il controllo indipendente delle corse: ricarica ogni checkpoint, ricostruisce la rete da zero,
+    ricalcola sul test le misure per campione (su CPU, qualunque sia stata la macchina
+    dell'addestramento) e le confronta con quelle scritte nel JSON della corsa e con le previsioni
+    salvate. Controlla anche che le scale nel checkpoint siano quelle che il dataset da' oggi, e
+    che i riassunti del JSON tornino dai suoi valori per campione.
+    """
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.backends.cudnn.allow_tf32 = False
+    file = sorted(Path(a.corse).glob("*.pth"))
+    if not file:
+        raise SystemExit(f"nessun checkpoint in {a.corse}")
+    cache, righe, tutto_ok = {}, [], True
+    for f in file:
+        # weights_only=False come in valutazione.py: lo stato di neuraloperator porta fra i
+        # metadati le classi della rete (SpectralConv, F.gelu), e i file sono quelli di addestra
+        ck = torch.load(f, map_location="cpu", weights_only=False)
+        modello_, chimica, profilo = ck["nome"].split("_")[:3]
+        if (chimica, profilo) not in cache:
+            cache[(chimica, profilo)] = carica(a.dir, chimica, profilo)
+        d = cache[(chimica, profilo)]
+        s = ck["scale"]
+        s_oggi = scale(d)
+        scale_ok = all(abs(s[k] - s_oggi[k]) <= 1e-12 * max(1.0, abs(s_oggi[k])) for k in s_oggi)
+        te = d["test_idx"]
+        if modello_ == "tensione":
+            x = ingressi_tensione(d, te, profilo)
+            rete = rete_tensione(x.shape[1])
+        else:
+            x = torch.as_tensor(d["X_norm"][te], dtype=torch.float32)
+            rete = rete_durata(x.shape[1])
+        rete.load_state_dict(ck["stato"], strict=True)
+        rete.eval()
+        with torch.no_grad():
+            out = rete(x).numpy().astype(np.float64)
+        if modello_ == "tensione":
+            prev = v_fisica(out[:, 0, :], s)
+            m = misure_tensione(prev, d["V_raw"][te])
+        else:
+            prev = np.exp(out[:, 0] * s["logt_sd"] + s["logt_mu"])
+            m = misure_durata(prev, d["T_raw"][te])
+        js = json.loads((Path(a.risultati) / f"{ck['nome']}.json").read_text())
+        npz = np.load(Path(a.risultati) / f"{ck['nome']}_previsioni.npz")
+        # scarti fra la rivalutazione e quello che la corsa ha scritto
+        d_misure = max(float(np.max(np.abs(np.asarray(js["test"]["per_campione"][k]) - v)))
+                       for k, v in m.items())
+        if modello_ == "tensione":
+            d_prev = float(np.max(np.abs(npz["test"] - prev))) * 1e3          # mV
+            tol = 0.01                                                        # mV
+        else:
+            d_prev = float(np.max(np.abs(npz["test"] / prev - 1.0)))         # relativo
+            tol = 1e-5
+        riass_ok = all(abs(js["test"][k][q] - riassunto({k: js["test"]["per_campione"][k]})[k][q])
+                       <= 1e-12 for k in m for q in ("mediana", "p95", "max"))
+        split_ok = bool(np.array_equal(npz["test_idx"], te))
+        ok = scale_ok and riass_ok and split_ok and d_prev <= tol and d_misure <= tol
+        tutto_ok &= ok
+        riga = {"nome": ck["nome"], "scale_ok": scale_ok, "riassunti_ok": riass_ok,
+                "split_ok": split_ok, "scarto_previsioni": d_prev, "scarto_misure": d_misure,
+                "tolleranza": tol, "ok": ok, "n_train": js["n_train"], "epoche": js["epoche"],
+                "addestrato_su": js["versioni"].get("gpu", js["versioni"]["dispositivo"])}
+        righe.append(riga)
+        unita = "mV" if modello_ == "tensione" else "rel"
+        print(f"  {ck['nome']:40s} {'ok' if ok else 'NON TORNA'}  previsioni {d_prev:.2e} {unita}, "
+              f"misure {d_misure:.2e}, scale {'ok' if scale_ok else 'DIVERSE'}, riassunti "
+              f"{'ok' if riass_ok else 'DIVERSI'}, split {'ok' if split_ok else 'DIVERSO'}")
+    print(f"\n{len(righe)} checkpoint, {'tutti tornano' if tutto_ok else 'ALCUNI NON TORNANO'}")
+    out = {"scritto_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+           "versioni": versioni(torch.device("cpu")), "tutti_ok": tutto_ok, "corse": righe}
+    Path(a.json).write_text(json.dumps(out, indent=1))
+    print(f"scritto {a.json}")
 
 
 def main(argv=None):
@@ -411,8 +488,13 @@ def main(argv=None):
     r.add_argument("--json", default="risultati/tensione_durata.json")
     r.add_argument("--n", type=int, default=2455)
     r.add_argument("--epoche", type=int, default=STANDARD["epoche"])
+    v = sp.add_parser("rivaluta")
+    v.add_argument("--corse", default="corse_locali/tensione")
+    v.add_argument("--risultati", default="risultati/tensione_durata")
+    v.add_argument("--dir", default="dati")
+    v.add_argument("--json", default="risultati/tensione_durata_rivalutazione.json")
     a = p.parse_args(argv)
-    addestra(a) if a.cmd == "addestra" else riepilogo(a)
+    {"addestra": addestra, "riepilogo": riepilogo, "rivaluta": rivaluta}[a.cmd](a)
 
 
 if __name__ == "__main__":

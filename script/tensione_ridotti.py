@@ -16,19 +16,38 @@ Il confronto in tau separa le due cose: la forma della curva e quanto dura.
 Controllo prima di misurare: con il DFN stesso, sui primi campioni di test, la tensione e la
 durata devono tornare quelle del dataset (stessa pipeline, battery_setup.py). Se non tornano,
 lo script si ferma, perche' un confronto con i ridotti presupporrebbe parametri sbagliati.
+Dopo il controllo il DFN si risolve su TUTTI i campioni di test e compare nel JSON come un
+modello in piu': sulla macchina che ha generato i dati deve dare scarti nulli, su un'altra misura
+quanto la soluzione del dataset si riproduce, cioe' il pavimento sotto cui nessun confronto sulla
+tensione ha senso.
 
-La capacita' che converte il C-rate in ampere e' quella di Dataset_Generator.py:
-bs.measure_capacity(chimica), misurata ai parametri nominali.
+La capacita' che converte il C-rate in ampere e' quella con cui Dataset_Generator.py ha generato
+il dataset, letta dai suoi metadati (measured_capacity_Ah); la si rimisura con
+bs.measure_capacity soltanto per riportare quanto le due differiscono.
 
-L'AMBIENTE e' quello della generazione (requisiti_generazione.txt). Non per scrupolo: sul sodio
-la stessa simulazione con numpy 2.x invece di 1.26.4 parte da condizioni iniziali che differiscono
-di 2e-6 in relativo, il solutore fa passi diversi e la tensione si sposta fino a 1.4 mV verso la
-fine della scarica (prova del 22 dicembre 2026 su cinque campioni; sul litio 0.0002 mV). Con un
-ambiente diverso il controllo puo' quindi fallire senza che i parametri siano sbagliati.
+L'AMBIENTE. I metadati dei dataset dicono dove sono stati generati: su icarus, il 1 novembre
+2026, con Python 3.10.20, pybamm 26.6.2.0, numpy 2.2.6 e scipy 1.15.3. Lo script si lancia li', e
+li' il controllo deve passare. Altrove, anche con le stesse versioni, i dati non si
+riproducono sempre cifra per cifra (22 dicembre 2026, container Linux con quelle quattro
+versioni, tutti i 308 campioni di test; risultati/tensione_ridotti_altra_macchina.json). Il litio
+a corrente costante torna identico (sotto 0.001 mV di RMSE nel 99.7 % dei campioni, al massimo
+0.02 mV); a corrente modulata nell'81 %, e negli altri si sposta fino a 0.7 mV di RMSE. Il sodio
+torna identico in meno del 2 % dei campioni: RMSE mediana 0.06 mV a corrente costante (scarto massimo fino a
+1.4 mV, verso la fine della scarica) e 0.24 mV a corrente modulata, con la durata che si sposta di
+1e-5 - 1e-4 in relativo. Nel modulato lo scarto e' in gran parte uno sfasamento: le istantanee
+stanno a tau fissi, la corrente oscilla in tempo vero, e una durata diversa di una parte su
+diecimila sposta l'ultima istantanea di circa un secondo. E su due campioni di test del sodio
+modulato su 308 la scarica finisce a un minimo diverso dell'oscillazione, con la durata che cambia
+del 4 % e RMSE fino a 188 mV: quando un minimo della tensione sfiora il limite di 2 V,
+l'arrotondamento decide se la scarica si ferma li' o al minimo
+successivo (risultati/tensione_ridotti_altra_macchina.json). Con
+--continua lo script prosegue anche se il controllo non passa e lo scrive nel JSON: i numeri dei
+ridotti si leggono allora accanto a quelli del DFN, che dicono quanto ne e' rumore.
 
 Uso, dalla radice:
     python script/tensione_ridotti.py --dir dati --json risultati/tensione_ridotti.json
     python script/tensione_ridotti.py --dir dati --solo sodium constant --limite 20   # prova
+    python script/tensione_ridotti.py --dir dati --continua --json X.json   # fuori da icarus
 """
 from __future__ import annotations
 
@@ -48,6 +67,7 @@ import battery_setup as bs   # noqa: E402
 DATASET = [("sodium", "constant"), ("sodium", "modulated"),
            ("lithium", "constant"), ("lithium", "modulated")]
 RIDOTTI = ("SPMe", "SPM")
+MODELLI = ("DFN",) + RIDOTTI   # il DFN: la riproduzione del dataset su questa macchina
 N_CONTROLLO = 5            # campioni di test risolti anche con il DFN, per il controllo
 TOL_V_CONTROLLO = 1e-3     # V: massimo scarto ammesso nel controllo, 1 mV
 TOL_T_CONTROLLO = 1e-4     # durata: errore relativo massimo ammesso nel controllo
@@ -83,50 +103,67 @@ def riassunto(m):
     return out
 
 
-def un_dataset(cartella, chimica, profilo, limite=None):
+def risolvi_tutti(sim, X, nomi, profilo, capacita, forma_V):
+    """Un modello su tutti i campioni: tensione sulle cento istantanee, durata, fallimenti."""
+    V, T, falliti = np.full(forma_V, np.nan), np.full(forma_V[0], np.nan), 0
+    for i in range(len(X)):
+        try:
+            r = bs.simulate(sim, ingressi(X[i], nomi, profilo, capacita))
+        except Exception:                          # noqa: BLE001 - un fallimento e' un dato
+            falliti += 1
+            continue
+        V[i], T[i] = np.asarray(r["voltage"]), r["t_max"]
+    return V, T, falliti
+
+
+def un_dataset(cartella, chimica, profilo, limite=None, continua=False):
     d = np.load(Path(cartella) / f"dataset_{chimica}_{profilo}_normalized.npz",
                 allow_pickle=False)
     nomi = [str(v) for v in d["feature_names"]]
     if nomi != bs.DESIGN_NAMES[:len(nomi)]:
         raise SystemExit(f"{chimica}/{profilo}: feature_names {nomi} non sono il prefisso di "
                          f"DESIGN_NAMES {bs.DESIGN_NAMES}")
+    meta = json.loads(str(d["metadata"][()]))
     idx = np.asarray(d["test_idx"])
     if limite:
         idx = idx[:limite]
     X = np.asarray(d["X_raw"], dtype=np.float64)[idx]
     V_rif = np.asarray(d["V_raw"], dtype=np.float64)[idx]
     T_rif = np.asarray(d["T_raw"], dtype=np.float64)[idx]
-    capacita = bs.measure_capacity(chimica, verbose=False)
-    print(f"\n== {chimica} {profilo}: {len(idx)} campioni di test, capacita' {capacita:.6g} Ah")
-
-    # controllo: il DFN della pipeline ridà la tensione e la durata del dataset
-    sim = bs.build_simulation(chimica, profile=profilo, variant="DFN")
-    peggio_v, peggio_t = 0.0, 0.0
-    for i in range(min(N_CONTROLLO, len(idx))):
-        r = bs.simulate(sim, ingressi(X[i], nomi, profilo, capacita))
-        peggio_v = max(peggio_v, float(np.max(np.abs(np.asarray(r["voltage"]) - V_rif[i]))))
-        peggio_t = max(peggio_t, abs(r["t_max"] / T_rif[i] - 1.0))
-    print(f"   controllo DFN su {min(N_CONTROLLO, len(idx))} campioni: |dV| max "
-          f"{peggio_v * 1e3:.4f} mV, durata {peggio_t:.2e}")
-    if peggio_v > TOL_V_CONTROLLO or peggio_t > TOL_T_CONTROLLO:
-        raise SystemExit("   il DFN non riproduce il dataset: parametri o pipeline diversi, "
-                         "il confronto con i ridotti non avrebbe senso")
-
+    capacita = float(meta["measured_capacity_Ah"])
+    rimisurata = bs.measure_capacity(chimica, verbose=False)
+    print(f"\n== {chimica} {profilo}: {len(idx)} campioni di test, capacita' {capacita:.10g} Ah "
+          f"(rimisurata qui: {rimisurata / capacita - 1:+.2e} in relativo)")
     risultato = {"n_test": int(len(idx)), "capacita_Ah": capacita,
-                 "controllo_dfn": {"campioni": min(N_CONTROLLO, len(idx)),
-                                   "dV_max_mV": peggio_v * 1e3, "durata_rel_max": peggio_t},
+                 "capacita_rimisurata_Ah": rimisurata,
+                 "generazione": {k: meta.get(k) for k in ("versioni", "generated_utc")},
                  "modelli": {}}
-    for nome in RIDOTTI:
+
+    for nome in MODELLI:
         sim = bs.build_simulation(chimica, profile=profilo, variant=nome)
-        V, T, falliti = np.full_like(V_rif, np.nan), np.full_like(T_rif, np.nan), 0
         t0 = time.perf_counter()
-        for i in range(len(idx)):
-            try:
-                r = bs.simulate(sim, ingressi(X[i], nomi, profilo, capacita))
-            except Exception:                      # noqa: BLE001 - un fallimento e' un dato
-                falliti += 1
-                continue
-            V[i], T[i] = np.asarray(r["voltage"]), r["t_max"]
+        if nome == "DFN":
+            # il controllo, sui primi campioni, prima di spendere il resto del tempo
+            n_c = min(N_CONTROLLO, len(idx))
+            Vc, Tc, _ = risolvi_tutti(sim, X[:n_c], nomi, profilo, capacita, V_rif[:n_c].shape)
+            peggio_v = float(np.nanmax(np.abs(Vc - V_rif[:n_c])))
+            peggio_t = float(np.nanmax(np.abs(Tc / T_rif[:n_c] - 1.0)))
+            passa = peggio_v <= TOL_V_CONTROLLO and peggio_t <= TOL_T_CONTROLLO
+            print(f"   controllo DFN su {n_c} campioni: |dV| max {peggio_v * 1e3:.4f} mV, durata "
+                  f"{peggio_t:.2e} -> {'passa' if passa else 'NON PASSA'}")
+            risultato["controllo_dfn"] = {"campioni": n_c, "dV_max_mV": peggio_v * 1e3,
+                                          "durata_rel_max": peggio_t, "passa": passa,
+                                          "tolleranze": {"dV_mV": TOL_V_CONTROLLO * 1e3,
+                                                         "durata_rel": TOL_T_CONTROLLO}}
+            if not passa and not continua:
+                raise SystemExit("   il DFN non riproduce il dataset: parametri o pipeline diversi, "
+                                 "il confronto con i ridotti non avrebbe senso (fuori dalla "
+                                 "macchina della generazione: --continua, vedi testata)")
+            Vr, Tr, falliti = risolvi_tutti(sim, X[n_c:], nomi, profilo, capacita,
+                                            V_rif[n_c:].shape)
+            V, T = np.concatenate([Vc, Vr]), np.concatenate([Tc, Tr])
+        else:
+            V, T, falliti = risolvi_tutti(sim, X, nomi, profilo, capacita, V_rif.shape)
         ok = np.isfinite(T)
         m = misure(V[ok], T[ok], V_rif[ok], T_rif[ok])
         risultato["modelli"][nome] = {"falliti": falliti, "secondi": time.perf_counter() - t0,
@@ -135,9 +172,10 @@ def un_dataset(cartella, chimica, profilo, limite=None):
         r_ = risultato["modelli"][nome]
         print(f"   {nome:5s}: tensione RMSE mediana {r_['rmse_mV']['mediana']:.3f} mV "
               f"(p95 {r_['rmse_mV']['p95']:.3f}, max {r_['rmse_mV']['max']:.3f}); scarto max "
-              f"mediano {r_['max_mV']['mediana']:.3f} mV; durata |err| mediano "
-              f"{100 * r_['durata_rel']['mediana']:.3f}% (p95 {100 * r_['durata_rel']['p95']:.3f}%)"
-              f"; falliti {falliti}; {r_['secondi']:.0f} s")
+              f"mediano {r_['max_mV']['mediana']:.3f} mV (p95 {r_['max_mV']['p95']:.3f}); durata "
+              f"|err| mediano {100 * r_['durata_rel']['mediana']:.4f}% (p95 "
+              f"{100 * r_['durata_rel']['p95']:.4f}%); falliti {falliti}; {r_['secondi']:.0f} s",
+              flush=True)
     # la stima elementare della durata, 3600/C-rate: e' quella che usa period_from_cycles
     c = X[:, nomi.index("c_rate")]
     m = misure(np.zeros_like(V_rif), 3600.0 / c, np.zeros_like(V_rif), T_rif)
@@ -168,6 +206,8 @@ def main(argv=None):
     p.add_argument("--json", default="risultati/tensione_ridotti.json")
     p.add_argument("--solo", nargs=2, metavar=("CHIMICA", "PROFILO"))
     p.add_argument("--limite", type=int, default=None, help="solo i primi N campioni (prova)")
+    p.add_argument("--continua", action="store_true",
+                   help="prosegue anche se il controllo del DFN non passa (fuori da icarus)")
     a = p.parse_args(argv)
     warnings.filterwarnings("ignore")
     import pybamm
@@ -175,7 +215,11 @@ def main(argv=None):
            "versioni": versioni(pybamm),
            "dataset": {}}
     for chimica, profilo in ([tuple(a.solo)] if a.solo else DATASET):
-        out["dataset"][f"{chimica}_{profilo}"] = un_dataset(a.dir, chimica, profilo, a.limite)
+        out["dataset"][f"{chimica}_{profilo}"] = un_dataset(a.dir, chimica, profilo, a.limite,
+                                                            a.continua)
+        # scritto dopo ogni dataset: un'interruzione non butta quelli gia' finiti
+        Path(a.json).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.json).write_text(json.dumps(out, indent=1))
     Path(a.json).parent.mkdir(parents=True, exist_ok=True)
     Path(a.json).write_text(json.dumps(out, indent=1))
     print(f"\nscritto {a.json}")

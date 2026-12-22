@@ -1,0 +1,17 @@
+# tensione_durata.py riepilogo, 2026-12-22T19:26Z: corse di coda_tensione.sh (icarus, 22 dicembre 2026) e modelli ridotti di risultati/tensione_ridotti.json (icarus, stessa data)
+
+VERDETTI (soglie in testata):
+  D1: cade
+  D2: cade
+  V1: regge
+  V2: cade
+  R1: regge
+  L1: {'sodium_constant': "surrogato piu' accurato dell'SPMe", 'sodium_modulated': "SPMe piu' accurato del surrogato", 'lithium_constant': "surrogato piu' accurato dell'SPMe", 'lithium_modulated': "surrogato piu' accurato dell'SPMe"}
+
+PER DATASET (test, media e intervallo dei tre semi):
+  sodium_constant    durata 0.108% [0.106, 0.109]  3600/C 5.4%   tensione RMSE 0.73 mV [0.72, 0.74]  max p95 14.3 mV   DFN 0.00 mV, durata 0.0000%   SPMe 0.98 mV, durata 0.0048%   SPM 9.96 mV, durata 0.0087%
+  sodium_modulated   durata 1.266% [1.263, 1.272]  3600/C 6.4%   tensione RMSE 2.69 mV [2.59, 2.76]  max p95 77.0 mV   DFN 0.00 mV, durata 0.0000%   SPMe 1.33 mV, durata 0.0100%   SPM 10.42 mV, durata 0.0172%
+  lithium_constant   durata 0.071% [0.067, 0.074]  3600/C 0.5%   tensione RMSE 0.12 mV [0.11, 0.12]  max p95 1.0 mV   DFN 0.00 mV, durata 0.0000%   SPMe 1.14 mV, durata 0.0004%   SPM 16.30 mV, durata 0.0712%
+  lithium_modulated  durata 0.554% [0.552, 0.555]  3600/C 1.2%   tensione RMSE 0.51 mV [0.50, 0.52]  max p95 8.3 mV   DFN 0.00 mV, durata 0.0000%   SPMe 1.24 mV, durata 0.0061%   SPM 17.00 mV, durata 0.0638%
+
+scritto /mnt/user-data/outputs/codice/tensione_durata.json

@@ -1,11 +1,19 @@
-# Ambiente con cui i dataset di questo progetto sono stati generati.
+# Ambiente con cui sono stati generati i dataset attuali, come lo registrano i loro metadati
+# (metadata["versioni"]): su icarus, il 1 novembre 2026, Python 3.10.20, Linux. Corretto il
+# 22 dicembre 2026: prima questo file riportava pybamm 26.4.3, numpy 1.26.4 e scipy 1.12.0, che
+# non sono le versioni dei dati (lo conferma anche la riproduzione: con 26.6.2 il litio torna
+# cifra per cifra, con 26.4.3 no).
 #
-# pybamm 26.4.3 NON e' una scelta di comodo: in quella versione la diffusivita' del
-# catodo del parameter set Chayambuka2022 e' ancorata alla concentrazione
-# nell'elettrolita invece che a quella del solido, e battery_setup.py la corregge.
-# Dalla 26.10 in poi la libreria lo corregge da se' (issue #5885, PR #5889) e la
-# correzione locale diventa idempotente: i campi generati sono gli stessi, ma la
-# versione va dichiarata perche' il comportamento della libreria e' cambiato.
-pybamm==26.4.3
-numpy==1.26.4
-scipy==1.12.0
+# pybamm NON e' una scelta di comodo: fino alla 26.10.0 la diffusivita' del catodo del parameter
+# set Chayambuka2022 e' ancorata alla concentrazione nell'elettrolita invece che a quella del
+# solido, e battery_setup.py la corregge. Dalla 26.10.1 in poi la libreria lo corregge da se'
+# (issue #5885, PR #5889) e la correzione locale diventa idempotente: i campi generati sono gli
+# stessi, ma la versione va dichiarata perche' il comportamento della libreria e' cambiato.
+#
+# Anche con queste versioni, su un'altra macchina il sodio non si riproduce cifra per cifra (il
+# litio si'): scarti di tensione fino a 1.4 mV a corrente costante, e nel modulato due
+# campioni di test su 308 finiscono la scarica a un'oscillazione diversa
+# (log_corse/tensione_ridotti_altra_macchina.log).
+pybamm==26.6.2.0
+numpy==2.2.6
+scipy==1.15.3

@@ -1,0 +1,156 @@
+{
+ "scritto_utc": "2026-12-22T19:26:30+00:00",
+ "soglie": {
+  "D1_durata_rel_mediana": 0.005,
+  "D2_fattore_su_3600C": 10.0,
+  "V1_rmse_mediana_mV": 5.0,
+  "V2_max_p95_mV": 20.0
+ },
+ "esito": {
+  "D1": false,
+  "D2": false,
+  "V1": true,
+  "V2": false,
+  "R1": true,
+  "L1": {
+   "sodium_constant": "surrogato piu' accurato dell'SPMe",
+   "sodium_modulated": "SPMe piu' accurato del surrogato",
+   "lithium_constant": "surrogato piu' accurato dell'SPMe",
+   "lithium_modulated": "surrogato piu' accurato dell'SPMe"
+  }
+ },
+ "per_dataset": {
+  "sodium_constant": {
+   "durata_rel_mediana": [
+    0.00109388041924241,
+    0.0010605446928776963,
+    0.0010720052711897798
+   ],
+   "tensione_rmse_mediana_mV": [
+    0.7353924127597068,
+    0.7360908675105882,
+    0.721182518615664
+   ],
+   "tensione_max_p95_mV": [
+    12.679201981202919,
+    14.592872924954024,
+    15.71559913189232
+   ],
+   "durata_3600_su_C_mediana": 0.053926033778955995,
+   "DFN": {
+    "rmse_mediana_mV": 6.894236541469913e-05,
+    "max_p95_mV": 0.00022407509652211388,
+    "durata_rel_mediana": 0.0
+   },
+   "SPMe": {
+    "rmse_mediana_mV": 0.9822583220569664,
+    "max_p95_mV": 15.452158485345171,
+    "durata_rel_mediana": 4.79016273777777e-05
+   },
+   "SPM": {
+    "rmse_mediana_mV": 9.962509434540852,
+    "max_p95_mV": 39.73973085044461,
+    "durata_rel_mediana": 8.724499859957824e-05
+   }
+  },
+  "sodium_modulated": {
+   "durata_rel_mediana": [
+    0.012640352388890386,
+    0.012723078406438881,
+    0.01262502225475276
+   ],
+   "tensione_rmse_mediana_mV": [
+    2.7340242810268536,
+    2.7552047639040254,
+    2.5897541205401486
+   ],
+   "tensione_max_p95_mV": [
+    79.66007579872458,
+    81.25677299591409,
+    70.05663832837888
+   ],
+   "durata_3600_su_C_mediana": 0.06435661962941253,
+   "DFN": {
+    "rmse_mediana_mV": 6.949375232988872e-05,
+    "max_p95_mV": 0.0002307453892846922,
+    "durata_rel_mediana": 0.0
+   },
+   "SPMe": {
+    "rmse_mediana_mV": 1.331201978804649,
+    "max_p95_mV": 18.295977368751252,
+    "durata_rel_mediana": 0.00010047747471747526
+   },
+   "SPM": {
+    "rmse_mediana_mV": 10.417939172179977,
+    "max_p95_mV": 46.25883045884,
+    "durata_rel_mediana": 0.0001715192850810232
+   }
+  },
+  "lithium_constant": {
+   "durata_rel_mediana": [
+    0.0007423727265958302,
+    0.000712595830842877,
+    0.0006652917176825923
+   ],
+   "tensione_rmse_mediana_mV": [
+    0.11618275069576697,
+    0.11377266142227366,
+    0.1205996490463217
+   ],
+   "tensione_max_p95_mV": [
+    0.984419691287996,
+    0.9543694285405023,
+    0.9445264049105611
+   ],
+   "durata_3600_su_C_mediana": 0.00482973677503773,
+   "DFN": {
+    "rmse_mediana_mV": 8.153528986663339e-05,
+    "max_p95_mV": 0.00023735292620230553,
+    "durata_rel_mediana": 0.0
+   },
+   "SPMe": {
+    "rmse_mediana_mV": 1.1429894008117087,
+    "max_p95_mV": 6.370511014870005,
+    "durata_rel_mediana": 4.319339274472256e-06
+   },
+   "SPM": {
+    "rmse_mediana_mV": 16.300267912798596,
+    "max_p95_mV": 36.10584652880226,
+    "durata_rel_mediana": 0.0007117909976097625
+   }
+  },
+  "lithium_modulated": {
+   "durata_rel_mediana": [
+    0.005538301760749764,
+    0.005545589016441144,
+    0.005523959179146609
+   ],
+   "tensione_rmse_mediana_mV": [
+    0.5127997358994637,
+    0.5157857208312892,
+    0.5046794108727282
+   ],
+   "tensione_max_p95_mV": [
+    8.77863312226593,
+    7.504315978945671,
+    8.694827259356666
+   ],
+   "durata_3600_su_C_mediana": 0.011544788005626194,
+   "DFN": {
+    "rmse_mediana_mV": 8.018033269151059e-05,
+    "max_p95_mV": 0.0002373980490855132,
+    "durata_rel_mediana": 0.0
+   },
+   "SPMe": {
+    "rmse_mediana_mV": 1.240929131511351,
+    "max_p95_mV": 7.110349525901145,
+    "durata_rel_mediana": 6.132005221270997e-05
+   },
+   "SPM": {
+    "rmse_mediana_mV": 17.001687509981387,
+    "max_p95_mV": 45.77314264029746,
+    "durata_rel_mediana": 0.0006384936967058774
+   }
+  }
+ }
+}

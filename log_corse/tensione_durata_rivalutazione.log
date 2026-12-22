@@ -1,0 +1,28 @@
+# tensione_durata.py rivaluta, 2026-12-22T19:20Z, container Linux, CPU, torch 2.6.0 e neuraloperator 2.0.0: i checkpoint di icarus (corse/tensione, copiati in corse_locali/tensione) contro i JSON delle corse
+  durata_lithium_constant_s0_n2455_e400    ok  previsioni 2.65e-07 rel, misure 2.66e-07, scale ok, riassunti ok, split ok
+  durata_lithium_constant_s1_n2455_e400    ok  previsioni 2.12e-07 rel, misure 2.13e-07, scale ok, riassunti ok, split ok
+  durata_lithium_constant_s2_n2455_e400    ok  previsioni 1.59e-07 rel, misure 1.59e-07, scale ok, riassunti ok, split ok
+  durata_lithium_modulated_s0_n2455_e400   ok  previsioni 1.59e-07 rel, misure 1.66e-07, scale ok, riassunti ok, split ok
+  durata_lithium_modulated_s1_n2455_e400   ok  previsioni 1.59e-07 rel, misure 1.60e-07, scale ok, riassunti ok, split ok
+  durata_lithium_modulated_s2_n2455_e400   ok  previsioni 2.12e-07 rel, misure 2.13e-07, scale ok, riassunti ok, split ok
+  durata_sodium_constant_s0_n2455_e400     ok  previsioni 1.18e-07 rel, misure 1.18e-07, scale ok, riassunti ok, split ok
+  durata_sodium_constant_s1_n2455_e400     ok  previsioni 2.35e-07 rel, misure 2.37e-07, scale ok, riassunti ok, split ok
+  durata_sodium_constant_s2_n2455_e400     ok  previsioni 1.76e-07 rel, misure 1.76e-07, scale ok, riassunti ok, split ok
+  durata_sodium_modulated_s0_n2455_e400    ok  previsioni 2.37e-07 rel, misure 2.39e-07, scale ok, riassunti ok, split ok
+  durata_sodium_modulated_s1_n2455_e400    ok  previsioni 1.78e-07 rel, misure 1.82e-07, scale ok, riassunti ok, split ok
+  durata_sodium_modulated_s2_n2455_e400    ok  previsioni 2.37e-07 rel, misure 2.39e-07, scale ok, riassunti ok, split ok
+  tensione_lithium_constant_s0_n2455_e400  ok  previsioni 2.98e-04 mV, misure 2.98e-04, scale ok, riassunti ok, split ok
+  tensione_lithium_constant_s1_n2455_e400  ok  previsioni 3.97e-04 mV, misure 2.98e-04, scale ok, riassunti ok, split ok
+  tensione_lithium_constant_s2_n2455_e400  ok  previsioni 2.98e-04 mV, misure 1.99e-04, scale ok, riassunti ok, split ok
+  tensione_lithium_modulated_s0_n2455_e400 ok  previsioni 3.97e-04 mV, misure 1.99e-04, scale ok, riassunti ok, split ok
+  tensione_lithium_modulated_s1_n2455_e400 ok  previsioni 2.98e-04 mV, misure 1.99e-04, scale ok, riassunti ok, split ok
+  tensione_lithium_modulated_s2_n2455_e400 ok  previsioni 2.98e-04 mV, misure 2.48e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_constant_s0_n2455_e400   ok  previsioni 5.50e-04 mV, misure 3.67e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_constant_s1_n2455_e400   ok  previsioni 4.89e-04 mV, misure 3.97e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_constant_s2_n2455_e400   ok  previsioni 3.97e-04 mV, misure 3.97e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_modulated_s0_n2455_e400  ok  previsioni 7.48e-04 mV, misure 4.36e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_modulated_s1_n2455_e400  ok  previsioni 6.23e-04 mV, misure 4.67e-04, scale ok, riassunti ok, split ok
+  tensione_sodium_modulated_s2_n2455_e400  ok  previsioni 4.98e-04 mV, misure 4.98e-04, scale ok, riassunti ok, split ok
+
+24 checkpoint, tutti tornano
+scritto /mnt/user-data/outputs/codice/tensione_durata_rivalutazione.json

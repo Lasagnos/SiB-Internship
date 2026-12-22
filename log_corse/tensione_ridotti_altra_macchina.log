@@ -1,0 +1,37 @@
+# tensione_ridotti.py --continua, 22 dicembre 2026, container Linux (vedi la nota nel JSON tensione_ridotti_altra_macchina.json)
+
+== sodium constant: 308 campioni di test, capacita' 0.002700424669 Ah (rimisurata qui: -2.17e-06 in relativo)
+   controllo DFN su 5 campioni: |dV| max 0.5241 mV, durata 1.78e-05 -> passa
+   DFN  : tensione RMSE mediana 0.061 mV (p95 0.129, max 0.196); scarto max mediano 0.352 mV (p95 1.004); durata |err| mediano 0.0005% (p95 0.0026%); falliti 0; 128 s
+   SPMe : tensione RMSE mediana 0.982 mV (p95 3.253, max 8.016); scarto max mediano 5.016 mV (p95 15.452); durata |err| mediano 0.0048% (p95 0.0202%); falliti 0; 11 s
+   SPM  : tensione RMSE mediana 9.963 mV (p95 23.891, max 43.384); scarto max mediano 15.526 mV (p95 39.740); durata |err| mediano 0.0087% (p95 0.0809%); falliti 0; 8 s
+   3600/C: durata |err| mediano 5.39% (p95 35.67%)
+
+scritto risultati/ridotti_sodium_constant.json
+
+== sodium modulated: 308 campioni di test, capacita' 0.002700424669 Ah (rimisurata qui: -2.17e-06 in relativo)
+   controllo DFN su 5 campioni: |dV| max 4.2492 mV, durata 1.09e-04 -> NON PASSA
+   DFN  : tensione RMSE mediana 0.244 mV (p95 0.927, max 188.372); scarto max mediano 1.217 mV (p95 5.125); durata |err| mediano 0.0051% (p95 0.0246%); falliti 0; 159 s
+   SPMe : tensione RMSE mediana 1.331 mV (p95 4.955, max 188.989); scarto max mediano 6.301 mV (p95 18.296); durata |err| mediano 0.0100% (p95 0.0415%); falliti 0; 15 s
+   SPM  : tensione RMSE mediana 10.418 mV (p95 25.357, max 185.395); scarto max mediano 17.989 mV (p95 46.259); durata |err| mediano 0.0172% (p95 0.0855%); falliti 0; 10 s
+   3600/C: durata |err| mediano 6.44% (p95 45.01%)
+
+scritto risultati/ridotti_sodium_modulated.json
+
+== lithium constant: 308 campioni di test, capacita' 5.077456509 Ah (rimisurata qui: -1.39e-11 in relativo)
+   controllo DFN su 5 campioni: |dV| max 0.0002 mV, durata 1.10e-11 -> passa
+   DFN  : tensione RMSE mediana 0.000 mV (p95 0.000, max 0.019); scarto max mediano 0.000 mV (p95 0.000); durata |err| mediano 0.0000% (p95 0.0000%); falliti 0; 50 s
+   SPMe : tensione RMSE mediana 1.143 mV (p95 2.625, max 3.788); scarto max mediano 3.524 mV (p95 6.371); durata |err| mediano 0.0004% (p95 0.0011%); falliti 0; 7 s
+   SPM  : tensione RMSE mediana 16.300 mV (p95 29.309, max 37.916); scarto max mediano 20.381 mV (p95 36.106); durata |err| mediano 0.0712% (p95 0.1441%); falliti 0; 4 s
+   3600/C: durata |err| mediano 0.48% (p95 2.74%)
+
+scritto risultati/ridotti_lithium_constant.json
+
+== lithium modulated: 308 campioni di test, capacita' 5.077456509 Ah (rimisurata qui: -1.39e-11 in relativo)
+   controllo DFN su 5 campioni: |dV| max 1.5418 mV, durata 1.81e-04 -> NON PASSA
+   DFN  : tensione RMSE mediana 0.000 mV (p95 0.141, max 0.679); scarto max mediano 0.000 mV (p95 0.659); durata |err| mediano 0.0000% (p95 0.0047%); falliti 0; 63 s
+   SPMe : tensione RMSE mediana 1.241 mV (p95 2.889, max 5.364); scarto max mediano 3.798 mV (p95 7.110); durata |err| mediano 0.0061% (p95 0.0319%); falliti 0; 9 s
+   SPM  : tensione RMSE mediana 17.002 mV (p95 30.307, max 57.155); scarto max mediano 24.625 mV (p95 45.773); durata |err| mediano 0.0638% (p95 0.1478%); falliti 0; 5 s
+   3600/C: durata |err| mediano 1.15% (p95 4.97%)
+
+scritto risultati/ridotti_lithium_modulated.json

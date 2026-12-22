@@ -1,0 +1,193 @@
+{
+ "scritto_utc": "2026-12-22T19:19:59+00:00",
+ "dataset": {
+  "sodium": {
+   "n_campioni": 3621,
+   "fase": {
+    "a_sotto_0.05": {
+     "n": 231,
+     "istogramma_decimi": [
+      31,
+      26,
+      23,
+      26,
+      19,
+      27,
+      20,
+      23,
+      17,
+      19
+     ],
+     "quota_fra_0.5_e_0.8": 0.30303030303030304
+    },
+    "a_sopra_0.2": {
+     "n": 2692,
+     "istogramma_decimi": [
+      469,
+      668,
+      620,
+      394,
+      114,
+      33,
+      22,
+      34,
+      103,
+      235
+     ],
+     "quota_fra_0.5_e_0.8": 0.033060921248142645
+    }
+   },
+   "errori": {
+    "per_ampiezza": [
+     {
+      "da": 0.0,
+      "a": 0.2,
+      "n": 87,
+      "durata_rel_mediana": 0.007279586551618644,
+      "tensione_rmse_mediana_mV": 1.702400615438674
+     },
+     {
+      "da": 0.2,
+      "a": 0.4,
+      "n": 80,
+      "durata_rel_mediana": 0.012006869836150716,
+      "tensione_rmse_mediana_mV": 2.4333148136296057
+     },
+     {
+      "da": 0.4,
+      "a": 0.6,
+      "n": 72,
+      "durata_rel_mediana": 0.019072394963007316,
+      "tensione_rmse_mediana_mV": 2.842584807784461
+     },
+     {
+      "da": 0.6,
+      "a": 0.8,
+      "n": 69,
+      "durata_rel_mediana": 0.01910915186881808,
+      "tensione_rmse_mediana_mV": 4.883493469288322
+     }
+    ],
+    "per_oscillazioni": [
+     {
+      "da": 2.0,
+      "a": 5.0,
+      "n": 95,
+      "durata_rel_mediana": 0.017186905393922165,
+      "tensione_rmse_mediana_mV": 3.2065839003954895
+     },
+     {
+      "da": 5.0,
+      "a": 10.0,
+      "n": 93,
+      "durata_rel_mediana": 0.013248339566997632,
+      "tensione_rmse_mediana_mV": 2.64951977543757
+     },
+     {
+      "da": 10.0,
+      "a": 25.0,
+      "n": 120,
+      "durata_rel_mediana": 0.010276660757552014,
+      "tensione_rmse_mediana_mV": 2.596500568481205
+     }
+    ],
+    "correlazione_durata_ampiezza": 0.36740800364047416,
+    "correlazione_durata_oscillazioni": -0.28912382657065183
+   }
+  },
+  "lithium": {
+   "n_campioni": 3084,
+   "fase": {
+    "a_sotto_0.05": {
+     "n": 215,
+     "istogramma_decimi": [
+      25,
+      20,
+      24,
+      22,
+      24,
+      27,
+      13,
+      17,
+      18,
+      25
+     ],
+     "quota_fra_0.5_e_0.8": 0.2651162790697674
+    },
+    "a_sopra_0.2": {
+     "n": 2233,
+     "istogramma_decimi": [
+      342,
+      369,
+      328,
+      296,
+      194,
+      146,
+      88,
+      87,
+      160,
+      223
+     ],
+     "quota_fra_0.5_e_0.8": 0.14375279892521273
+    }
+   },
+   "errori": {
+    "per_ampiezza": [
+     {
+      "da": 0.0,
+      "a": 0.2,
+      "n": 87,
+      "durata_rel_mediana": 0.0019627957619503165,
+      "tensione_rmse_mediana_mV": 0.31427887332319415
+     },
+     {
+      "da": 0.2,
+      "a": 0.4,
+      "n": 80,
+      "durata_rel_mediana": 0.005570902601185701,
+      "tensione_rmse_mediana_mV": 0.4261694403182217
+     },
+     {
+      "da": 0.4,
+      "a": 0.6,
+      "n": 72,
+      "durata_rel_mediana": 0.007456447897296011,
+      "tensione_rmse_mediana_mV": 0.6351999784305971
+     },
+     {
+      "da": 0.6,
+      "a": 0.8,
+      "n": 69,
+      "durata_rel_mediana": 0.010863668848416644,
+      "tensione_rmse_mediana_mV": 0.8981428600558589
+     }
+    ],
+    "per_oscillazioni": [
+     {
+      "da": 2.0,
+      "a": 5.0,
+      "n": 95,
+      "durata_rel_mediana": 0.010640431500866946,
+      "tensione_rmse_mediana_mV": 0.5976153044677114
+     },
+     {
+      "da": 5.0,
+      "a": 10.0,
+      "n": 93,
+      "durata_rel_mediana": 0.006209188372737984,
+      "tensione_rmse_mediana_mV": 0.4744033194837165
+     },
+     {
+      "da": 10.0,
+      "a": 25.0,
+      "n": 120,
+      "durata_rel_mediana": 0.0035413534717181707,
+      "tensione_rmse_mediana_mV": 0.5358314631935782
+     }
+    ],
+    "correlazione_durata_ampiezza": 0.5089457021850506,
+    "correlazione_durata_oscillazioni": -0.3657272936266551
+   }
+  }
+ }
+}

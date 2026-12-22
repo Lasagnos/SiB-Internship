@@ -1,0 +1,27 @@
+# fine_scarica.py, 2026-12-22T19:20Z, container Linux, sui dataset del manifesto e sui JSON delle corse di coda_tensione.sh
+
+== sodium modulato (3621 campioni)
+   fase finale, a_sotto_0.05 (n=231): [31, 26, 23, 26, 19, 27, 20, 23, 17, 19]  quota fra 0.5 e 0.8: 30.3%
+   fase finale, a_sopra_0.2 (n=2692): [469, 668, 620, 394, 114, 33, 22, 34, 103, 235]  quota fra 0.5 e 0.8: 3.3%
+   a in [0.0, 0.2): n= 87  durata 0.728%  tensione 1.70 mV
+   a in [0.2, 0.4): n= 80  durata 1.201%  tensione 2.43 mV
+   a in [0.4, 0.6): n= 72  durata 1.907%  tensione 2.84 mV
+   a in [0.6, 0.8): n= 69  durata 1.911%  tensione 4.88 mV
+   oscillazioni in [2, 5): n= 95  durata 1.719%  tensione 3.21 mV
+   oscillazioni in [5, 10): n= 93  durata 1.325%  tensione 2.65 mV
+   oscillazioni in [10, 25): n=120  durata 1.028%  tensione 2.60 mV
+   correlazione dell'errore di durata con l'ampiezza +0.37, con le oscillazioni -0.29
+
+== lithium modulato (3084 campioni)
+   fase finale, a_sotto_0.05 (n=215): [25, 20, 24, 22, 24, 27, 13, 17, 18, 25]  quota fra 0.5 e 0.8: 26.5%
+   fase finale, a_sopra_0.2 (n=2233): [342, 369, 328, 296, 194, 146, 88, 87, 160, 223]  quota fra 0.5 e 0.8: 14.4%
+   a in [0.0, 0.2): n= 87  durata 0.196%  tensione 0.31 mV
+   a in [0.2, 0.4): n= 80  durata 0.557%  tensione 0.43 mV
+   a in [0.4, 0.6): n= 72  durata 0.746%  tensione 0.64 mV
+   a in [0.6, 0.8): n= 69  durata 1.086%  tensione 0.90 mV
+   oscillazioni in [2, 5): n= 95  durata 1.064%  tensione 0.60 mV
+   oscillazioni in [5, 10): n= 93  durata 0.621%  tensione 0.47 mV
+   oscillazioni in [10, 25): n=120  durata 0.354%  tensione 0.54 mV
+   correlazione dell'errore di durata con l'ampiezza +0.51, con le oscillazioni -0.37
+
+scritto /tmp/fine_scarica.json
