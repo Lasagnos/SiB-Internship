@@ -1,0 +1,14 @@
+# confronta_implementazioni.py, 2026-12-22T18:03Z, container Linux, Python 3.11.18, ambiente di generazione (requisiti_generazione.txt: pybamm 26.4.3, numpy 1.26.4, scipy 1.12.0; casadi 3.7.2, pybammsolvers 0.6.0)
+pybamm 26.4.3 numpy 1.26.4
+
+== lithium: capacita' misurata 5.0775 Ah
+   0.1C   BasicDFN vs DFN: |dV| max 0.1855 mV, media 0.0223 mV; t_max 36019.60 vs 36019.13 s (+0.0013%); c_e max|d|/ampiezza 1.29e-03; c_s_n max|d|/ampiezza 3.83e-04; c_s_p max|d|/ampiezza 1.96e-04
+   0.5C   BasicDFN vs DFN: |dV| max 0.0640 mV, media 0.0122 mV; t_max 7110.16 vs 7110.15 s (+0.0000%); c_e max|d|/ampiezza 9.76e-04; c_s_n max|d|/ampiezza 1.97e-04; c_s_p max|d|/ampiezza 1.31e-03
+
+== sodium: capacita' misurata 0.0027 Ah
+   0.1C   BasicDFN vs DFN: |dV| max 1.6647 mV, media 0.0514 mV; t_max 36239.63 vs 36239.87 s (-0.0007%); c_e max|d|/ampiezza 2.32e-03; c_s_n max|d|/ampiezza 8.40e-05; c_s_p max|d|/ampiezza 2.81e-04
+   0.1C NaBasicDFN vs DFN: |dV| max 1.6647 mV, media 0.0514 mV; t_max 36239.63 vs 36239.87 s (-0.0007%); c_e max|d|/ampiezza 2.32e-03; c_s_n max|d|/ampiezza 8.40e-05; c_s_p max|d|/ampiezza 2.81e-04
+   0.1C NaBasicDFN vs BasicDFN: |dV| max 0.000e+00 V, dt_max 0.000e+00 s, max|dc_e| 0.000e+00
+   0.5C   BasicDFN vs DFN: |dV| max 1.5227 mV, media 0.0521 mV; t_max 6384.18 vs 6384.20 s (-0.0003%); c_e max|d|/ampiezza 1.33e-03; c_s_n max|d|/ampiezza 4.04e-04; c_s_p max|d|/ampiezza 9.36e-04
+   0.5C NaBasicDFN vs DFN: |dV| max 1.5227 mV, media 0.0521 mV; t_max 6384.18 vs 6384.20 s (-0.0003%); c_e max|d|/ampiezza 1.33e-03; c_s_n max|d|/ampiezza 4.04e-04; c_s_p max|d|/ampiezza 9.36e-04
+   0.5C NaBasicDFN vs BasicDFN: |dV| max 0.000e+00 V, dt_max 0.000e+00 s, max|dc_e| 0.000e+00

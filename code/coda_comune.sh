@@ -32,7 +32,12 @@ SEMI="${SEMI:-0 1 2}"
 cd "$RADICE" || { echo "manca $RADICE"; exit 1; }
 mkdir -p coda log_corse
 
-esegui () {          # $1 etichetta, resto: argomenti di training_loop
+# QUALE SCRIPT: training_loop.py, salvo che la coda dica altro in SCRIPT_PY prima di includere
+# questo file (coda_tensione.sh, 22 dicembre 2026, lo usa per script/tensione_durata.py, che
+# prende un sottocomando come primo argomento e le stesse --epoche e --dir in coda).
+SCRIPT_PY="${SCRIPT_PY:-script/training_loop.py}"
+
+esegui () {          # $1 etichetta, resto: argomenti di $SCRIPT_PY
     local et="$1"; shift
     local sent="coda/.fatto_${et}"
     if [ -f "$sent" ]; then
@@ -46,7 +51,7 @@ esegui () {          # $1 etichetta, resto: argomenti di training_loop
     # Scritto come 'if python ... | tee ...; then touch sentinella' una corsa schiantata
     # prenderebbe la sentinella e verrebbe SALTATA al riavvio della coda - cioe' il
     # meccanismo di ripresa avrebbe nascosto esattamente i fallimenti che deve far vedere.
-    python -u script/training_loop.py "$@" --epoche "$EPOCHE" --dir "$DATI" \
+    python -u "$SCRIPT_PY" "$@" --epoche "$EPOCHE" --dir "$DATI" \
         2>&1 | tee "log_corse/${et}.log"
     local esito=${PIPESTATUS[0]}
     if [ "$esito" -eq 0 ]; then
