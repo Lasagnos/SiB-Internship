@@ -51,7 +51,8 @@ relativa per campione a quella sul lotto, perche' e' questa la forma di perdita_
 Uso, dalla radice:
     python script/tensione_durata.py addestra tensione sodium constant --seme 0
     python script/tensione_durata.py addestra durata sodium constant --seme 0
-    python script/tensione_durata.py riepilogo --ridotti risultati/tensione_ridotti.json
+    python script/tensione_durata.py riepilogo --ridotti risultati/tensione_ridotti.json \
+        --latex risultati/tab_tensione.tex
     python script/tensione_durata.py rivaluta --corse corse_locali/tensione   # controllo, su CPU
 La coda e' code/coda_tensione.sh. Prova veloce: --epoche 1 --n-train 64.
 """
@@ -392,6 +393,39 @@ def riepilogo(a):
            "soglie": SOGLIE, "esito": esito, "per_dataset": righe}
     Path(a.json).write_text(json.dumps(out, indent=1))
     print(f"\nscritto {a.json}")
+    if a.latex:
+        if not ridotti:
+            raise SystemExit("--latex vuole anche --ridotti: la tabella mette la rete accanto ai ridotti")
+        Path(a.latex).write_text(tabella_latex(righe), encoding="utf-8")
+        print(f"scritto {a.latex}")
+
+
+#: l'ordine delle righe e i nomi, come nella Tabella tab:eff-velocita
+RIGHE_LATEX = [("sodium_constant", "Sodio, costante"), ("lithium_constant", "Litio, costante"),
+               ("sodium_modulated", "Sodio, modulato"), ("lithium_modulated", "Litio, modulato")]
+
+
+def tabella_latex(righe):
+    """La tabella della rete accanto ai modelli ridotti, sul test: tensione in mV, durata in %."""
+    def n(v, cifre):
+        return f"\\num{{{float(f'{v:.{cifre}g}'):g}}}"
+    corpo = []
+    for k, nome in RIGHE_LATEX:
+        r = righe[k]
+        corpo.append(" & ".join([
+            nome,
+            n(np.mean(r["tensione_rmse_mediana_mV"]), 2), n(r["SPMe"]["rmse_mediana_mV"], 2),
+            n(r["SPM"]["rmse_mediana_mV"], 2), n(np.mean(r["tensione_max_p95_mV"]), 2),
+            n(100 * np.mean(r["durata_rel_mediana"]), 2), n(100 * r["SPMe"]["durata_rel_mediana"], 2),
+            n(100 * r["durata_3600_su_C_mediana"], 2)]) + " \\\\")
+    return "\n".join([
+        "% Generato da tensione_durata.py riepilogo --latex; non modificare a mano.",
+        "\\begin{tabular}{lrrrrrrr}",
+        "\\toprule",
+        "& \\multicolumn{4}{c}{Tensione [\\si{\\milli\\volt}]} & \\multicolumn{3}{c}{Durata [\\si{\\percent}]} \\\\",
+        "\\cmidrule(lr){2-5} \\cmidrule(lr){6-8}",
+        "Insieme & Rete & SPMe & SPM & Rete, p95 & Rete & SPMe & $3600/\\text{C-rate}$ \\\\",
+        "\\midrule", *corpo, "\\bottomrule", "\\end{tabular}", ""])
 
 
 def rivaluta(a):
@@ -488,6 +522,8 @@ def main(argv=None):
     r.add_argument("--json", default="risultati/tensione_durata.json")
     r.add_argument("--n", type=int, default=2455)
     r.add_argument("--epoche", type=int, default=STANDARD["epoche"])
+    r.add_argument("--latex", default=None,
+                   help="scrive anche la tabella della tesi, per esempio risultati/tab_tensione.tex")
     v = sp.add_parser("rivaluta")
     v.add_argument("--corse", default="corse_locali/tensione")
     v.add_argument("--risultati", default="risultati/tensione_durata")

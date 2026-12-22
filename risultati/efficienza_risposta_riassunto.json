@@ -1,0 +1,231 @@
+{
+ "macchina": {
+  "host": "AURORAPC",
+  "sistema": "Windows 11",
+  "processore": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "core_logici": 16,
+  "python": "3.12.0",
+  "numpy": "1.26.4",
+  "data": "2026-12-22T20:35:06",
+  "torch": "2.6.0+cu124",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "thread_torch": 10,
+  "misura": "FP32, TF32 spento"
+ },
+ "previsioni": {
+  "C1": {
+   "misura": "gpu_lotto_1",
+   "rapporti": {
+    "constant": 2.0838394782882728,
+    "modulated": 2.0349343646619023
+   },
+   "soglie": [
+    1.3,
+    2.5
+   ],
+   "regge": true
+  },
+  "C2": {
+   "misura": "gpu_lotto_308",
+   "rapporti": {
+    "constant": 1.0127927997444175,
+    "modulated": 0.9093951887382709
+   },
+   "soglie": [
+    null,
+    1.1
+   ],
+   "regge": true
+  },
+  "C3": {
+   "misura": "cpu_lotto_1",
+   "rapporti": {
+    "constant": 1.0674742485274389,
+    "modulated": 1.0854939611190653
+   },
+   "soglie": [
+    null,
+    1.15
+   ],
+   "regge": true
+  }
+ },
+ "insiemi": {
+  "sodium_constant": {
+   "dfn_dati_s": 0.23773515000240877,
+   "accelerazione_campi": {
+    "gpu_lotto_1": 78.68767935422855,
+    "gpu_lotto_32": 175.12939964275816,
+    "gpu_lotto_308": 204.99843134675186,
+    "cpu_lotto_1": 4.903555326996002,
+    "cpu_lotto_32": 16.78835519834408,
+    "cpu_lotto_308": 15.740592749452448,
+    "cpu_1thread_lotto_1": 4.964964271679366,
+    "cpu_1thread_lotto_32": 10.027827113007596,
+    "cpu_1thread_lotto_308": 6.521854659316452
+   },
+   "accelerazione_risposta": {
+    "gpu_lotto_1": 37.76091209235797,
+    "gpu_lotto_32": 163.8726331639255,
+    "gpu_lotto_308": 202.40905286696753,
+    "cpu_lotto_1": 4.593605263790078,
+    "cpu_lotto_32": 16.19938066717107,
+    "cpu_lotto_308": 15.749088171638233,
+    "cpu_1thread_lotto_1": 4.79332280270225,
+    "cpu_1thread_lotto_32": 9.994929043686644,
+    "cpu_1thread_lotto_308": 6.338159777645802
+   },
+   "tensione_e_durata_s": {
+    "gpu_lotto_1": 0.0031196999916573986,
+    "gpu_lotto_32": 0.00011572187486308394,
+    "gpu_lotto_308": 1.2622402705760164e-05,
+    "cpu_lotto_1": 0.0036603499902412295,
+    "cpu_lotto_32": 0.00042711250034699333,
+    "cpu_lotto_308": 0.00013641201293431584,
+    "cpu_1thread_lotto_1": 0.002125449987943284,
+    "cpu_1thread_lotto_32": 0.00030777031315665226,
+    "cpu_1thread_lotto_308": 0.00023968311691166855
+   },
+   "spme_soluzione_s": 0.011381098008714617,
+   "spme_interrogazione_s": 0.016935670014936476,
+   "addestramento_in_piu_s": {
+    "tensione": 232.84721830983958,
+    "durata": 34.607309171929955
+   },
+   "pareggio_campi": 7983.179412315029,
+   "pareggio_risposta": 9251.744363194617
+  },
+  "lithium_constant": {
+   "dfn_dati_s": 0.0596680499939248,
+   "accelerazione_campi": {
+    "gpu_lotto_1": 19.74945810733693,
+    "gpu_lotto_32": 43.954921151475716,
+    "gpu_lotto_308": 51.45161180477609,
+    "cpu_lotto_1": 1.2307207596193037,
+    "cpu_lotto_32": 4.213631923089254,
+    "cpu_lotto_308": 3.9506588533450886,
+    "cpu_1thread_lotto_1": 1.2461335077190445,
+    "cpu_1thread_lotto_32": 2.5168381263911095,
+    "cpu_1thread_lotto_308": 1.636890253129428
+   },
+   "accelerazione_risposta": {
+    "gpu_lotto_1": 9.477437352112995,
+    "gpu_lotto_32": 41.129637195686605,
+    "gpu_lotto_308": 50.801715630048044,
+    "cpu_lotto_1": 1.1529278212725604,
+    "cpu_lotto_32": 4.065807919062825,
+    "cpu_lotto_308": 3.952791080218968,
+    "cpu_1thread_lotto_1": 1.203054006215571,
+    "cpu_1thread_lotto_32": 2.508581191541861,
+    "cpu_1thread_lotto_308": 1.5907855211070854
+   },
+   "tensione_e_durata_s": {
+    "gpu_lotto_1": 0.0031196999916573986,
+    "gpu_lotto_32": 0.00011572187486308394,
+    "gpu_lotto_308": 1.2622402705760164e-05,
+    "cpu_lotto_1": 0.0036603499902412295,
+    "cpu_lotto_32": 0.00042711250034699333,
+    "cpu_lotto_308": 0.00013641201293431584,
+    "cpu_1thread_lotto_1": 0.002125449987943284,
+    "cpu_1thread_lotto_32": 0.00030777031315665226,
+    "cpu_1thread_lotto_308": 0.00023968311691166855
+   },
+   "spme_soluzione_s": 0.0032636719942092897,
+   "spme_interrogazione_s": 0.008747863997705281,
+   "addestramento_in_piu_s": {
+    "tensione": 232.8712298506871,
+    "durata": 34.520685964263976
+   },
+   "pareggio_campi": 20202.38270436825,
+   "pareggio_risposta": 26451.803109416018
+  },
+  "sodium_modulated": {
+   "dfn_dati_s": 0.3233710299921222,
+   "accelerazione_campi": {
+    "gpu_lotto_1": 103.16675374497737,
+    "gpu_lotto_32": 236.79857935736646,
+    "gpu_lotto_308": 250.3289450476227,
+    "cpu_lotto_1": 6.956699165358594,
+    "cpu_lotto_32": 22.90446467674004,
+    "cpu_lotto_308": 21.17470386104026,
+    "cpu_1thread_lotto_1": 6.8073883818648655,
+    "cpu_1thread_lotto_32": 14.107890228522662,
+    "cpu_1thread_lotto_308": 8.799970104122933
+   },
+   "accelerazione_risposta": {
+    "gpu_lotto_1": 50.697828655578384,
+    "gpu_lotto_32": 224.24616583617984,
+    "gpu_lotto_308": 275.26970468684635,
+    "cpu_lotto_1": 6.408786611937245,
+    "cpu_lotto_32": 22.340898400597318,
+    "cpu_lotto_308": 20.190868071406033,
+    "cpu_1thread_lotto_1": 6.505647785348655,
+    "cpu_1thread_lotto_32": 13.464765562656567,
+    "cpu_1thread_lotto_308": 8.77816078834027
+   },
+   "tensione_e_durata_s": {
+    "gpu_lotto_1": 0.003173899996909313,
+    "gpu_lotto_32": 9.535937488180934e-05,
+    "gpu_lotto_308": 1.4734740388676427e-05,
+    "cpu_lotto_1": 0.0033826499857241288,
+    "cpu_lotto_32": 0.0004317375000937318,
+    "cpu_lotto_308": 0.00013445389616551095,
+    "cpu_1thread_lotto_1": 0.0021699999779229984,
+    "cpu_1thread_lotto_32": 0.0003099687501162407,
+    "cpu_1thread_lotto_308": 0.00024221428573984266
+   },
+   "spme_soluzione_s": 0.021458754006307573,
+   "spme_interrogazione_s": 0.027415149996522815,
+   "addestramento_in_piu_s": {
+    "tensione": 234.46605271147564,
+    "durata": 35.23384416010231
+   },
+   "pareggio_campi": 6946.51353950886,
+   "pareggio_risposta": 7868.408914535391
+  },
+  "lithium_modulated": {
+   "dfn_dati_s": 0.09400969199603423,
+   "accelerazione_campi": {
+    "gpu_lotto_1": 29.99240452687524,
+    "gpu_lotto_32": 68.84154561101782,
+    "gpu_lotto_308": 72.77506281930233,
+    "cpu_lotto_1": 2.022435794141368,
+    "cpu_lotto_32": 6.658733992487927,
+    "cpu_lotto_308": 6.155861853586966,
+    "cpu_1thread_lotto_1": 1.9790285020030653,
+    "cpu_1thread_lotto_32": 4.101413831441817,
+    "cpu_1thread_lotto_308": 2.5583073384250286
+   },
+   "accelerazione_risposta": {
+    "gpu_lotto_1": 14.738757695439666,
+    "gpu_lotto_32": 65.19233643800575,
+    "gpu_lotto_308": 80.02578386220978,
+    "cpu_lotto_1": 1.8631479000181483,
+    "cpu_lotto_32": 6.494895283618985,
+    "cpu_lotto_308": 5.869843345495991,
+    "cpu_1thread_lotto_1": 1.8913071605400418,
+    "cpu_1thread_lotto_32": 3.9144460880586296,
+    "cpu_1thread_lotto_308": 2.551966983633746
+   },
+   "tensione_e_durata_s": {
+    "gpu_lotto_1": 0.003173899996909313,
+    "gpu_lotto_32": 9.535937488180934e-05,
+    "gpu_lotto_308": 1.4734740388676427e-05,
+    "cpu_lotto_1": 0.0033826499857241288,
+    "cpu_lotto_32": 0.0004317375000937318,
+    "cpu_lotto_308": 0.00013445389616551095,
+    "cpu_1thread_lotto_1": 0.0021699999779229984,
+    "cpu_1thread_lotto_32": 0.0003099687501162407,
+    "cpu_1thread_lotto_308": 0.00024221428573984266
+   },
+   "spme_soluzione_s": 0.009624182002153248,
+   "spme_interrogazione_s": 0.016032033993396907,
+   "addestramento_in_piu_s": {
+    "tensione": 235.5476564207735,
+    "durata": 34.73683991314223
+   },
+   "pareggio_campi": 14140.965900215857,
+   "pareggio_risposta": 17748.77625578561
+  }
+ }
+}

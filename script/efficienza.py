@@ -3,7 +3,7 @@ QUANTO COSTA UNA RISPOSTA: il solutore contro il surrogato, al crescere della co
 solutore. Lo studio di efficienza del Task 4 del tirocinio, e la proposta di Mercuri di misurare
 il guadagno di velocita' in funzione del livello del solutore.
 
-Cinque sottocomandi, ciascuno con le sole dipendenze che gli servono, cosi' che solutore e rete
+Sei sottocomandi, ciascuno con le sole dipendenze che gli servono, cosi' che solutore e rete
 si possano cronometrare sulla STESSA macchina anche se vivono in ambienti diversi:
 
   scale       (numpy; su icarus, dove stanno i dataset) scrive risultati/scale_dataset.json con
@@ -27,6 +27,9 @@ si possano cronometrare sulla STESSA macchina anche se vivono in ambienti divers
   risposta    (torch, neuraloperator) il costo della risposta intera del surrogato: i tre campi,
               la tensione e la durata, con le reti di tensione_durata.py accanto a quella dei
               campi (22 dicembre 2026). Stesso protocollo di fno.
+
+  riassunto-risposta (numpy) la risposta intera contro il solutore: verdetti C1-C3 di
+              code/misura_risposta.ps1, accelerazioni, tensione e durata contro l'SPMe, pareggio.
 
   riassunto   (numpy) mette insieme i due JSON: accelerazione per livello, punto di pareggio
               contando generazione e addestramento, e il confronto a parita' di accuratezza con
@@ -617,6 +620,72 @@ def comando_risposta(a):
                risultati)
 
 
+#: le soglie delle previsioni C1-C3 di code/misura_risposta.ps1, fissate prima della misura:
+#: rapporto fra la risposta intera e i soli campi, per campione, nella stessa sessione
+SOGLIE_RISPOSTA = {"C1": ("gpu_lotto_1", 1.3, 2.5), "C2": ("gpu_lotto_308", None, 1.1),
+                   "C3": ("cpu_lotto_1", None, 1.15)}
+
+
+def comando_riassunto_risposta(a):
+    """
+    La risposta intera contro il solutore: i rapporti con i soli campi e i verdetti C1-C3, le
+    accelerazioni sul livello dei dati, il costo delle sole tensione e durata contro una soluzione
+    dell'SPMe, e il pareggio con l'addestramento delle due reti in piu' (dai JSON delle corse di
+    tensione_durata.py). Stesse convenzioni di riassunto: il solutore in media sui suoi campioni,
+    il surrogato in mediana delle ripetizioni; il costo delle reti non dipende dalla chimica,
+    quindi le reti del sodio valgono anche per il litio, come in tab:eff-velocita.
+    """
+    sol = json.loads(Path(a.solutore).read_text(encoding="utf-8"))
+    risp = json.loads(Path(a.risposta).read_text(encoding="utf-8"))
+    per_profilo = {}
+    for nome, v in risp["checkpoint"].items():
+        profilo = nome.split("_")[2]
+        per_profilo[profilo] = {k: {q: m[q]["mediana"] for q in ("campi", "tensione", "durata", "risposta")}
+                                for k, m in v["misure"].items() if "risposta" in m}
+    out = {"macchina": risp["macchina"], "previsioni": {}, "insiemi": {}}
+    print("PREVISIONI (code/misura_risposta.ps1): risposta intera / soli campi")
+    for c, (chiave, lo, hi) in SOGLIE_RISPOSTA.items():
+        rapporti = {p: m[chiave]["risposta"] / m[chiave]["campi"] for p, m in per_profilo.items()}
+        regge = all((lo is None or r >= lo) and r <= hi for r in rapporti.values())
+        out["previsioni"][c] = {"misura": chiave, "rapporti": rapporti, "soglie": [lo, hi],
+                                "regge": regge}
+        print(f"  {c} {chiave:14s} " + ", ".join(f"{p} {r:.3f}" for p, r in rapporti.items())
+              + f"  -> {'regge' if regge else 'cade'}")
+    for insieme, v in sol["insiemi"].items():
+        chimica, profilo = insieme.split("_")
+        m = per_profilo[profilo]
+        t_s = v["livelli"]["DFN:x20:r60"]["interrogazione_s"]["media"]
+        spme = v["livelli"]["SPMe:x20:r60"]
+        extra = []
+        rd = Path(a.reti_risultati)
+        for modello in ("tensione", "durata"):
+            extra.append(float(np.mean([json.loads(f.read_text())["addestramento_s"] for f in
+                                        sorted(rd.glob(f"{modello}_{insieme}_s*_n2455_e400.json"))])))
+        debito_campi = a.punti_disegno * t_s + a.minuti_addestramento * 60.0
+        debito_intera = debito_campi + sum(extra)
+        r = {"dfn_dati_s": t_s,
+             "accelerazione_campi": {k: t_s / q["campi"] for k, q in m.items()},
+             "accelerazione_risposta": {k: t_s / q["risposta"] for k, q in m.items()},
+             "tensione_e_durata_s": {k: q["tensione"] + q["durata"] for k, q in m.items()},
+             "spme_soluzione_s": spme["soluzione_s"]["media"],
+             "spme_interrogazione_s": spme["interrogazione_s"]["media"],
+             "addestramento_in_piu_s": {"tensione": extra[0], "durata": extra[1]},
+             "pareggio_campi": debito_campi / (t_s - m["gpu_lotto_1"]["campi"]),
+             "pareggio_risposta": debito_intera / (t_s - m["gpu_lotto_1"]["risposta"])}
+        out["insiemi"][insieme] = r
+        print(f"\n== {insieme}: DFN dei dati {t_s * 1e3:.1f} ms")
+        for k in ("gpu_lotto_1", "gpu_lotto_308", "cpu_lotto_1"):
+            print(f"   {k:14s} campi {m[k]['campi'] * 1e3:7.3f} ms ({r['accelerazione_campi'][k]:6.1f}x)"
+                  f"  risposta {m[k]['risposta'] * 1e3:7.3f} ms ({r['accelerazione_risposta'][k]:6.1f}x)"
+                  f"  tensione+durata {r['tensione_e_durata_s'][k] * 1e3:6.3f} ms")
+        print(f"   SPMe: soluzione {r['spme_soluzione_s'] * 1e3:.2f} ms, interrogazione "
+              f"{r['spme_interrogazione_s'] * 1e3:.2f} ms")
+        print(f"   addestramento in piu' {sum(extra) / 60:.1f} min; pareggio sulla GPU a lotto 1: "
+              f"{r['pareggio_campi']:.0f} con i soli campi, {r['pareggio_risposta']:.0f} con la "
+              f"risposta intera")
+    salva_json(a.uscita, out)
+
+
 # ----------------------------------------------------------------------------------------------
 # riassunto (numpy)
 # ----------------------------------------------------------------------------------------------
@@ -791,6 +860,13 @@ def main():
     s.add_argument("--ripetizioni", type=int, default=200)
     s.add_argument("--riscaldamento", type=int, default=5)
     s.add_argument("--uscita")
+    s = sub.add_parser("riassunto-risposta")
+    s.add_argument("--solutore", default="risultati/efficienza_solutore_aurorapc.json")
+    s.add_argument("--risposta", default="risultati/efficienza_risposta_aurorapc.json")
+    s.add_argument("--reti-risultati", default="risultati/tensione_durata")
+    s.add_argument("--punti-disegno", type=int, default=4096)
+    s.add_argument("--minuti-addestramento", type=float, default=15.0)
+    s.add_argument("--uscita", default="risultati/efficienza_risposta_riassunto.json")
     s = sub.add_parser("riassunto")
     s.add_argument("--solutore", required=True)
     s.add_argument("--fno", required=True)
@@ -804,7 +880,8 @@ def main():
     s.add_argument("--uscita", default="risultati/efficienza_riassunto.json")
     a = ap.parse_args()
     {"scale": comando_scale, "solutore": comando_solutore, "fno": comando_fno,
-     "risposta": comando_risposta, "riassunto": comando_riassunto}[a.comando](a)
+     "risposta": comando_risposta, "riassunto-risposta": comando_riassunto_risposta,
+     "riassunto": comando_riassunto}[a.comando](a)
 
 
 if __name__ == "__main__":

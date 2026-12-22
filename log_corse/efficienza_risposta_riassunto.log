@@ -1,0 +1,34 @@
+# efficienza.py riassunto-risposta, 2026-12-22T20:31Z: risultati/efficienza_risposta_aurorapc.json (portatile, 22 dicembre 2026) contro risultati/efficienza_solutore_aurorapc.json (19 novembre 2026)
+PREVISIONI (code/misura_risposta.ps1): risposta intera / soli campi
+  C1 gpu_lotto_1    constant 2.084, modulated 2.035  -> regge
+  C2 gpu_lotto_308  constant 1.013, modulated 0.909  -> regge
+  C3 cpu_lotto_1    constant 1.067, modulated 1.085  -> regge
+
+== sodium_constant: DFN dei dati 237.7 ms
+   gpu_lotto_1    campi   3.021 ms (  78.7x)  risposta   6.296 ms (  37.8x)  tensione+durata  3.120 ms
+   gpu_lotto_308  campi   1.160 ms ( 205.0x)  risposta   1.175 ms ( 202.4x)  tensione+durata  0.013 ms
+   cpu_lotto_1    campi  48.482 ms (   4.9x)  risposta  51.753 ms (   4.6x)  tensione+durata  3.660 ms
+   SPMe: soluzione 11.38 ms, interrogazione 16.94 ms
+   addestramento in piu' 4.5 min; pareggio sulla GPU a lotto 1: 7983 con i soli campi, 9252 con la risposta intera
+
+== lithium_constant: DFN dei dati 59.7 ms
+   gpu_lotto_1    campi   3.021 ms (  19.7x)  risposta   6.296 ms (   9.5x)  tensione+durata  3.120 ms
+   gpu_lotto_308  campi   1.160 ms (  51.5x)  risposta   1.175 ms (  50.8x)  tensione+durata  0.013 ms
+   cpu_lotto_1    campi  48.482 ms (   1.2x)  risposta  51.753 ms (   1.2x)  tensione+durata  3.660 ms
+   SPMe: soluzione 3.26 ms, interrogazione 8.75 ms
+   addestramento in piu' 4.5 min; pareggio sulla GPU a lotto 1: 20202 con i soli campi, 26452 con la risposta intera
+
+== sodium_modulated: DFN dei dati 323.4 ms
+   gpu_lotto_1    campi   3.134 ms ( 103.2x)  risposta   6.378 ms (  50.7x)  tensione+durata  3.174 ms
+   gpu_lotto_308  campi   1.292 ms ( 250.3x)  risposta   1.175 ms ( 275.3x)  tensione+durata  0.015 ms
+   cpu_lotto_1    campi  46.483 ms (   7.0x)  risposta  50.457 ms (   6.4x)  tensione+durata  3.383 ms
+   SPMe: soluzione 21.46 ms, interrogazione 27.42 ms
+   addestramento in piu' 4.5 min; pareggio sulla GPU a lotto 1: 6947 con i soli campi, 7868 con la risposta intera
+
+== lithium_modulated: DFN dei dati 94.0 ms
+   gpu_lotto_1    campi   3.134 ms (  30.0x)  risposta   6.378 ms (  14.7x)  tensione+durata  3.174 ms
+   gpu_lotto_308  campi   1.292 ms (  72.8x)  risposta   1.175 ms (  80.0x)  tensione+durata  0.015 ms
+   cpu_lotto_1    campi  46.483 ms (   2.0x)  risposta  50.457 ms (   1.9x)  tensione+durata  3.383 ms
+   SPMe: soluzione 9.62 ms, interrogazione 16.03 ms
+   addestramento in piu' 4.5 min; pareggio sulla GPU a lotto 1: 14141 con i soli campi, 17749 con la risposta intera
+scritto risultati/efficienza_risposta_riassunto.json

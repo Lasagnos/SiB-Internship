@@ -57,6 +57,8 @@ L'errore relativo di riferimento, $E_0$, è la chiave `derivate.l2_rel_0` del JS
 | `riepilogo_*.py` | i verdetti delle code |
 | `tabelle_*.py`, `fig_*.py` | le tabelle e le figure dei risultati |
 | `efficienza.py` | il costo di una risposta, solutore contro surrogato |
+| `tensione_durata.py` | la tensione e la durata della scarica, con due reti a parte accanto a quella dei campi |
+| `tensione_ridotti.py` | la tensione e la durata dei modelli ridotti (SPMe, SPM) sugli stessi campioni di test |
 
 Gli altri script sono diagnostiche e controlli: ciascuno spiega nella propria docstring che cosa misura e come si lancia.
 

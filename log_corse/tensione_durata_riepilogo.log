@@ -1,4 +1,4 @@
-# tensione_durata.py riepilogo, 2026-12-22T19:26Z: corse di coda_tensione.sh (icarus, 22 dicembre 2026) e modelli ridotti di risultati/tensione_ridotti.json (icarus, stessa data)
+# tensione_durata.py riepilogo --latex, 2026-12-22T19:33Z: corse di coda_tensione.sh (icarus, 22 dicembre 2026) e modelli ridotti di risultati/tensione_ridotti.json (icarus, stessa data)
 
 VERDETTI (soglie in testata):
   D1: cade
@@ -15,3 +15,4 @@ PER DATASET (test, media e intervallo dei tre semi):
   lithium_modulated  durata 0.554% [0.552, 0.555]  3600/C 1.2%   tensione RMSE 0.51 mV [0.50, 0.52]  max p95 8.3 mV   DFN 0.00 mV, durata 0.0000%   SPMe 1.24 mV, durata 0.0061%   SPM 17.00 mV, durata 0.0638%
 
 scritto /mnt/user-data/outputs/codice/tensione_durata.json
+scritto /mnt/user-data/outputs/codice/tab_tensione.tex
