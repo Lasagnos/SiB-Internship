@@ -53,7 +53,7 @@ L'errore relativo di riferimento, $E_0$, è la chiave `derivate.l2_rel_0` del JS
 | `Dataset_Generator.py`, `Dataset_Normalizer.py` | la generazione e la normalizzazione dei dati |
 | `training_loop.py` | l'addestramento, con le perdite `dati`, `h1` e `residuo` e le loro varianti |
 | `valutazione.py` | l'errore sul test, per canale e per campione |
-| `confronto.py`, `famiglia.py` | il confronto fra varianti e l'incertezza delle affermazioni principali |
+| `confronto.py`, `famiglia.py` | il confronto fra varianti e l'incertezza delle ipotesi principali |
 | `riepilogo_*.py` | i verdetti delle code |
 | `tabelle_*.py`, `fig_*.py` | le tabelle e le figure dei risultati |
 | `efficienza.py` | il costo di una risposta, solutore contro surrogato |

@@ -1,0 +1,28 @@
+identificabilita.py sha256 b999ad53b4bf; PyBaMM 26.6.2.0, numpy 2.2.6, scipy 1.15.3, Python 3.10.20, Linux, come in requisiti_generazione.txt
+
+
+===== lithium (capacita' 5.07746 Ah, 2.3 s)
+  0.1C  riferimento c_e fra 931 e 1114
+    alpha_e  0.5: c_e spostato del  5.30%, tensione   4.0 mV, c_e fra 860 e 1252: ammesso
+    alpha_e  2.0: c_e spostato del  2.56%, tensione   1.9 mV, c_e fra 966 e 1054: ammesso
+  0.3C  riferimento c_e fra 799 e 1361
+    alpha_e  0.5: c_e spostato del 19.12%, tensione  12.2 mV, c_e fra 591 e 1989: ammesso
+    alpha_e  2.0: c_e spostato del  8.15%, tensione   5.3 mV, c_e fra 899 e 1161: ammesso
+  0.5C  riferimento c_e fra 666 e 1703
+    alpha_e  0.5: c_e spostato del 37.07%, tensione  24.8 mV, c_e fra 327 e 2914: SCARTATO
+    alpha_e  2.0: c_e spostato del 14.60%, tensione   9.2 mV, c_e fra 833 e 1286: ammesso
+  controllo: alpha_e 0.7 al centro sposta c_e del 7.62%
+
+===== sodium (capacita' 0.00270042 Ah, 4.9 s)
+  0.1C  riferimento c_e fra 893 e 1040
+    alpha_e  0.5: c_e spostato del  4.62%, tensione   3.9 mV, c_e fra 781 e 1080: ammesso
+    alpha_e  2.0: c_e spostato del  2.38%, tensione   1.8 mV, c_e fra 947 e 1020: ammesso
+  0.3C  riferimento c_e fra 675 e 1121
+    alpha_e  0.5: c_e spostato del 12.48%, tensione  16.0 mV, c_e fra 342 e 1244: ammesso
+    alpha_e  2.0: c_e spostato del  6.81%, tensione   6.5 mV, c_e fra 840 e 1060: ammesso
+  0.5C  riferimento c_e fra 463 e 1202
+    alpha_e  0.5: c_e spostato del 18.53%, tensione  52.9 mV, c_e fra -5 e 1399: SCARTATO
+    alpha_e  2.0: c_e spostato del 10.73%, tensione  12.0 mV, c_e fra 733 e 1100: ammesso
+  controllo: alpha_e 0.7 al centro sposta c_e del 5.53%
+
+scritto risultati/identificabilita.json
