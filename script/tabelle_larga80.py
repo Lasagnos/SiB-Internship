@@ -61,7 +61,8 @@ def tab_affermazioni(rep):
     def testa():
         return ["\\begin{tabular}{l>{\\raggedright\\arraybackslash}p{2.4cm}llrcrrrrc}",
                 "\\toprule",
-                "& Affermazione & Par. & Dati & \\multicolumn{2}{c}{32 canali} & "
+                # 'Ipotesi' e non 'Affermazione' dal 24 dicembre 2026; i numeri non cambiano.
+                "& Ipotesi & Par. & Dati & \\multicolumn{2}{c}{32 canali} & "
                 "\\multicolumn{1}{c}{80 canali} & Att. & \\multicolumn{2}{c}{$p$ di Holm} & Esito \\\\",
                 "\\cmidrule(lr){5-6}\\cmidrule(lr){9-10}",
                 "& & & & 11 semi & esito & \\multicolumn{1}{c}{10 semi} & & semi & test & \\\\",
@@ -111,7 +112,7 @@ def tab_gruppi(rep):
            "\\toprule",
            " & & \\multicolumn{2}{c}{Confermate} & \\multicolumn{2}{c}{Fra le larghezze} \\\\",
            "\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}",
-           "Affermazioni & Sigle & a 32 & a 80 & att. & $p$ \\\\",
+           "Ipotesi & Sigle & a 32 & a 80 & att. & $p$ \\\\",
            "\\midrule"]
     for nome, sigle, g in GRUPPI:
         c32 = sum(s in conf32 for s in sigle)

@@ -290,10 +290,11 @@ def scrivi_latex(righe, assenze, percorso):
     da qui e non si ricopiano a mano. La prima ha le affermazioni sulla
     supervisione delle derivate (S, A, B, C), la seconda quelle sui solidi e sul residuo (D, R) e
     le assenze; le separa la riga '% --- seconda tabella ---'."""
+    # 'Ipotesi' e non 'Affermazione' dal 24 dicembre 2026; i numeri non cambiano.
     def testa():
         return ["\\begin{tabular}{l>{\\raggedright\\arraybackslash}p{3.7cm}lp{1.15cm}rrrc}",
                 "\\toprule",
-                "& Affermazione & Par. & Dati & Media & IC sul test & $p$ di Holm & Conc. \\\\",
+                "& Ipotesi & Par. & Dati & Media & IC sul test & $p$ di Holm & Conc. \\\\",
                 "\\midrule"]
 
     def riga(r, ph):
@@ -311,7 +312,7 @@ def scrivi_latex(righe, assenze, percorso):
     out += [riga(r, p_holm(r)) for r in righe if r["sigla"][0] in "SABC"]
     out += ["\\bottomrule", "\\end{tabular}", "% --- seconda tabella ---"] + testa()
     out += [riga(r, p_holm(r)) for r in righe if r["sigla"][0] not in "SABC"]
-    out += ["\\midrule", "\\multicolumn{8}{l}{\\emph{Affermazioni di assenza: solo "
+    out += ["\\midrule", "\\multicolumn{8}{l}{\\emph{Ipotesi di assenza: solo "
             "l'intervallo}} \\\\"]
     out += [riga(r, "---") for r in assenze]
     out += ["\\bottomrule", "\\end{tabular}"]

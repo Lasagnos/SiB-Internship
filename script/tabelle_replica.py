@@ -189,7 +189,8 @@ def tab_replica(rep):
     def testa():
         return ["\\begin{tabular}{l>{\\raggedright\\arraybackslash}p{3.0cm}llrrrrrc}",
                 "\\toprule",
-                "& Affermazione & Par. & Dati & 0--2 & 3--10 & \\multicolumn{1}{c}{Undici semi} & "
+                # 'Ipotesi' e non 'Affermazione' dal 24 dicembre 2026; i numeri non cambiano.
+                "& Ipotesi & Par. & Dati & 0--2 & 3--10 & \\multicolumn{1}{c}{Undici semi} & "
                 "\\multicolumn{2}{c}{$p$ di Holm} & Esito \\\\",
                 "\\cmidrule(lr){8-9}",
                 "& & & & & & & semi nuovi & test & \\\\",
