@@ -13,7 +13,10 @@ quella spiegazione prevede, sui dati e sugli errori delle reti di tensione_durat
            attorno ai picchi della corrente (fase 0.25, dove sin vale 1) se ne dipende;
   errori   l'errore delle reti sul test, per fasce di ampiezza e di numero di oscillazioni: se la
            spiegazione regge cresce con l'ampiezza e cala con le oscillazioni, perche' il salto
-           vale un periodo, cioe' 1/oscillazioni della scarica.
+           vale un periodo, cioe' 1/oscillazioni della scarica;
+  durata   (23 dicembre 2026) quanto la scarica vera dura rispetto a 3600/C-rate, la durata su cui
+           period_from_cycles calcola il periodo: il numero di oscillazioni campionato e' quello
+           su 3600/C-rate, e le oscillazioni effettive sono quel numero per questo rapporto.
 
 Uso, dalla radice:
     python script/fine_scarica.py --dir dati --risultati risultati/tensione_durata \
@@ -45,6 +48,13 @@ def un_dataset(cartella, risultati, chimica, n, epoche):
     a, cicli, c = X[:, nomi.index("mod_amplitude")], X[:, nomi.index("mod_cycles")], X[:, 0]
     fase = np.mod(T / periodo(c, cicli), 1.0)
     out = {"n_campioni": int(len(T)), "fase": {}}
+    rapporto = T / (3600.0 / c)
+    efficaci = cicli * rapporto
+    out["durata_su_3600_su_C"] = {
+        "percentili": {str(q): float(np.percentile(rapporto, q)) for q in (0, 5, 50, 95, 100)},
+        "quota_sotto_1": float(np.mean(rapporto < 1.0)),
+        "oscillazioni_effettive_max": float(efficaci.max()),
+        "oscillazioni_campionate_max": float(cicli.max())}
     for nome, m in (("a_sotto_0.05", a < 0.05), ("a_sopra_0.2", a > 0.2)):
         h, _ = np.histogram(fase[m], bins=10, range=(0.0, 1.0))
         out["fase"][nome] = {"n": int(m.sum()), "istogramma_decimi": h.tolist(),
@@ -85,6 +95,11 @@ def main(argv=None):
         r = un_dataset(a.dir, a.risultati, chimica, a.n, a.epoche)
         out["dataset"][chimica] = r
         print(f"\n== {chimica} modulato ({r['n_campioni']} campioni)")
+        dd = r["durata_su_3600_su_C"]
+        print("   durata vera / (3600/C-rate): " + ", ".join(
+            f"p{q} {v:.3f}" for q, v in dd["percentili"].items()) +
+            f"; sotto 1 nel {100 * dd['quota_sotto_1']:.0f}% dei campioni; oscillazioni effettive "
+            f"al massimo {dd['oscillazioni_effettive_max']:.1f} (campionate {dd['oscillazioni_campionate_max']:.1f})")
         for k, v in r["fase"].items():
             print(f"   fase finale, {k} (n={v['n']}): {v['istogramma_decimi']}  "
                   f"quota fra 0.5 e 0.8: {100 * v['quota_fra_0.5_e_0.8']:.1f}%")
