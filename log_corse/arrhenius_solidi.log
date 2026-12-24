@@ -1,0 +1,16 @@
+arrhenius_solidi.py sha256 bb0554a3a01f; PyBaMM 26.6.2.0, numpy 2.2.6, scipy 1.15.3, Python 3.10.20, Linux, come in requisiti_generazione.txt
+
+
+===== lithium (capacita' 5.07746 Ah, 2.4 s)
+  senza_arrhenius  T 283.15 K: c_s_n  2.82%, c_s_p  0.62%, c_e 23.62%
+  senza_arrhenius  T 313.15 K: c_s_n  1.29%, c_s_p  0.26%, c_e  8.32%
+  con_arrhenius    T 283.15 K: c_s_n  2.87%, c_s_p  1.32%, c_e 23.59%
+  con_arrhenius    T 313.15 K: c_s_n  1.32%, c_s_p  0.87%, c_e  8.32%
+
+===== sodium (capacita' 0.00270042 Ah, 4.2 s)
+  senza_arrhenius  T 283.15 K: c_s_n  0.54%, c_s_p  2.81%, c_e 14.88%
+  senza_arrhenius  T 313.15 K: c_s_n  0.26%, c_s_p  1.14%, c_e  6.96%
+  con_arrhenius    T 283.15 K: c_s_n  7.39%, c_s_p  5.61%, c_e 14.75%
+  con_arrhenius    T 313.15 K: c_s_n  4.64%, c_s_p  2.88%, c_e  6.96%
+
+scritto risultati/arrhenius_solidi.json
