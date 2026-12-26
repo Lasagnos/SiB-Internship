@@ -1,0 +1,57 @@
+# La valutazione in FP32 non dipende dal dispositivo: lo stesso checkpoint valutato su GPU e su CPU.
+# icarus, 26 dicembre 2026, ambiente trio_batterie, dalla radice del repository.
+# Esito: tutte le righe stampate coincidono, cifra per cifra.
+
+$ python script/valutazione.py metriche --checkpoints "corse/**/fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth" --data-dir dati --json /tmp/gpu.json
+Valutazione su cuda, TF32 spento.
+1 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.348       5.481       5.144
+    p95                        0.774      17.402      13.952
+  L2 rel. per campione       0.00152     0.00164     0.00164
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    261.8x       82.1x      100.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9998      0.9996
+  |d/dt| pred/vero            0.9999      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0003      0.9796      0.9730
+  L2 rel. derivate            0.0130      0.0181      0.0256
+  E0 = L2 rel. (RMS)         0.00164     0.00228     0.00241
+    quota peggiore %            11.2         9.6        13.7
+    E0 senza peggiore        0.00154     0.00217     0.00224
+    mediana per camp.        0.00120     0.00105     0.00102
+    E2/E0  d/dt                12.4x        2.4x        8.1x
+    E4/E0  d2/dt2              35.9x       18.5x       90.9x
+    E4/E0  d2/dx2               7.3x      117.9x      135.0x
+
+risultati aggiornati in '/tmp/gpu.json'
+
+$ python script/valutazione.py metriche --checkpoints "corse/**/fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth" --data-dir dati --json /tmp/cpu.json --cpu
+Valutazione su cpu, TF32 spento.
+1 checkpoint da 1 cartelle: corse
+
+fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth
+  perdita 'h1', seme 1, n_train 2455, 400 epoche, 4.208M parametri
+  test 308 campioni              c_e       c_s_n       c_s_p
+  RMSE mol/m3                  0.348       5.481       5.144
+    p95                        0.774      17.402      13.952
+  L2 rel. per campione       0.00152     0.00164     0.00164
+  campo medio (banale)        90.993     449.952     519.047
+  guadagno                    261.8x       82.1x      100.9x
+  punti negativi %            0.0000      0.0000      0.0000
+  |d/dx| pred/vero            0.9999      0.9998      0.9996
+  |d/dt| pred/vero            0.9999      0.9999      0.9999
+  |d2/dx2| pred/vero          1.0003      0.9796      0.9730
+  L2 rel. derivate            0.0130      0.0181      0.0256
+  E0 = L2 rel. (RMS)         0.00164     0.00228     0.00241
+    quota peggiore %            11.2         9.6        13.7
+    E0 senza peggiore        0.00154     0.00217     0.00224
+    mediana per camp.        0.00120     0.00105     0.00102
+    E2/E0  d/dt                12.4x        2.4x        8.1x
+    E4/E0  d2/dt2              35.9x       18.5x       90.9x
+    E4/E0  d2/dx2               7.3x      117.9x      135.0x
+
+risultati aggiornati in '/tmp/cpu.json'

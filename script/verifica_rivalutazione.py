@@ -9,8 +9,10 @@ rivalutato.
 
   - ogni campo del canonico deve esserci nel rivalutato con lo stesso valore: stringhe e interi
     uguali, numeri entro 1e-6 relativo (o 1e-12 assoluto vicino a zero). E' sotto l'ultima
-    cifra che si riporta; non si chiede l'uguaglianza bit a bit perche' su GPU cuFFT e le
-    somme atomiche non sono deterministiche all'ultimo bit, anche con il TF32 spento;
+    cifra che si riporta; non si chiede l'uguaglianza bit a bit perche' su GPU alcune
+    operazioni, come le somme atomiche, non sono deterministiche all'ultimo bit, anche con il
+    TF32 spento (cuFFT invece lo e', a parita' di piano, versione e scheda: corretto il 26
+    dicembre 2026);
   - ogni voce rivalutata deve portare i due campi nuovi, e il file dei pezzi deve esistere con
     lo sha256 registrato, e ridare l'E0 della voce;
   - una voce del canonico assente dal rivalutato (checkpoint non trovato) e' un errore, non un
