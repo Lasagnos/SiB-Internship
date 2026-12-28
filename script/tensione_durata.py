@@ -523,7 +523,7 @@ def main(argv=None):
     r.add_argument("--n", type=int, default=2455)
     r.add_argument("--epoche", type=int, default=STANDARD["epoche"])
     r.add_argument("--latex", default=None,
-                   help="scrive anche la tabella della tesi, per esempio risultati/tab_tensione.tex")
+                   help="scrive anche la tabella in LaTeX, per esempio risultati/tab_tensione.tex")
     v = sp.add_parser("rivaluta")
     v.add_argument("--corse", default="corse_locali/tensione")
     v.add_argument("--risultati", default="risultati/tensione_durata")
