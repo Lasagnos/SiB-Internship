@@ -1,0 +1,38 @@
+--- sodium/constant, insieme di addestramento n=2455, derivate fisiche (diviso per il passo) ---
+  quote sull'INSIEME   x (0.955, 0.002, 0.043)   t (0.300, 0.418, 0.282)     <- il valore da dichiarare
+  per lotto da 16      x media (0.955, 0.002, 0.043)  sd (0.003, 0.001, 0.003)
+                       t media (0.298, 0.419, 0.283)  sd (0.030, 0.025, 0.021)
+  c_e, 5-95 percentile: x [0.949, 0.961]   t [0.249, 0.347]
+  VERIFICA contro le storie (ultimo lotto = 7 campioni):
+    atteso, per lotto da 7   x (0.956, 0.002, 0.043)   t (0.299, 0.418, 0.283)
+    fno_sodium_constant_h1_s0_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.043)   t (0.298, 0.416, 0.285)  (400 epoche)
+    fno_sodium_constant_h1_s10_n2455_e400_dglobale_fp32_ x (0.955, 0.002, 0.043)   t (0.299, 0.417, 0.283)  (400 epoche)
+    fno_sodium_constant_h1_s1_n2455_e400_dglobale_fp32_s x (0.955, 0.002, 0.043)   t (0.295, 0.421, 0.284)  (400 epoche)
+    fno_sodium_constant_h1_s2_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.042)   t (0.298, 0.420, 0.282)  (400 epoche)
+    fno_sodium_constant_h1_s3_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.042)   t (0.292, 0.420, 0.288)  (400 epoche)
+    fno_sodium_constant_h1_s4_n2455_e400_dglobale_fp32_s x (0.955, 0.002, 0.043)   t (0.293, 0.421, 0.286)  (400 epoche)
+    fno_sodium_constant_h1_s5_n2455_e400_dglobale_fp32_s x (0.955, 0.002, 0.043)   t (0.298, 0.419, 0.283)  (400 epoche)
+    fno_sodium_constant_h1_s6_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.043)   t (0.296, 0.420, 0.284)  (400 epoche)
+    fno_sodium_constant_h1_s7_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.042)   t (0.294, 0.422, 0.284)  (400 epoche)
+    fno_sodium_constant_h1_s8_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.043)   t (0.298, 0.416, 0.285)  (400 epoche)
+    fno_sodium_constant_h1_s9_n2455_e400_dglobale_fp32_s x (0.956, 0.002, 0.042)   t (0.298, 0.418, 0.283)  (400 epoche)
+
+--- lithium/constant, insieme di addestramento n=2455, derivate fisiche (diviso per il passo) ---
+  quote sull'INSIEME   x (0.921, 0.077, 0.002)   t (0.539, 0.267, 0.195)     <- il valore da dichiarare
+  per lotto da 16      x media (0.918, 0.080, 0.002)  sd (0.011, 0.010, 0.000)
+                       t media (0.532, 0.271, 0.197)  sd (0.051, 0.030, 0.022)
+  c_e, 5-95 percentile: x [0.899, 0.933]   t [0.440, 0.611]
+  VERIFICA contro le storie (ultimo lotto = 7 campioni):
+    atteso, per lotto da 7   x (0.915, 0.083, 0.002)   t (0.523, 0.276, 0.201)
+    fno_lithium_constant_h1_s0_n2455_e400_dglobale_fp32_ x (0.915, 0.082, 0.002)   t (0.525, 0.275, 0.200)  (400 epoche)
+    fno_lithium_constant_h1_s10_n2455_e400_dglobale_fp32 x (0.916, 0.081, 0.003)   t (0.531, 0.271, 0.199)  (400 epoche)
+    fno_lithium_constant_h1_s1_n2455_e400_dglobale_fp32_ x (0.915, 0.083, 0.003)   t (0.521, 0.277, 0.202)  (400 epoche)
+    fno_lithium_constant_h1_s2_n2455_e400_dglobale_fp32_ x (0.917, 0.081, 0.002)   t (0.528, 0.274, 0.198)  (400 epoche)
+    fno_lithium_constant_h1_s3_n2455_e400_dglobale_fp32_ x (0.914, 0.083, 0.003)   t (0.516, 0.280, 0.204)  (400 epoche)
+    fno_lithium_constant_h1_s4_n2455_e400_dglobale_fp32_ x (0.914, 0.083, 0.002)   t (0.518, 0.279, 0.203)  (400 epoche)
+    fno_lithium_constant_h1_s5_n2455_e400_dglobale_fp32_ x (0.916, 0.081, 0.002)   t (0.529, 0.272, 0.199)  (400 epoche)
+    fno_lithium_constant_h1_s6_n2455_e400_dglobale_fp32_ x (0.914, 0.084, 0.003)   t (0.521, 0.277, 0.201)  (400 epoche)
+    fno_lithium_constant_h1_s7_n2455_e400_dglobale_fp32_ x (0.915, 0.083, 0.002)   t (0.521, 0.277, 0.202)  (400 epoche)
+    fno_lithium_constant_h1_s8_n2455_e400_dglobale_fp32_ x (0.915, 0.083, 0.002)   t (0.524, 0.276, 0.201)  (400 epoche)
+    fno_lithium_constant_h1_s9_n2455_e400_dglobale_fp32_ x (0.916, 0.082, 0.002)   t (0.527, 0.274, 0.198)  (400 epoche)
+
