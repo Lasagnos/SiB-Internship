@@ -238,3 +238,43 @@ lithium: residuo delle predizioni / pavimento, E0 su c_e (media dei semi; semi)
 scritte figure/fronte_residuo.pdf e figure/fronte_residuo.png
 ----- sha256 del PDF scritto
 456cba55d04ce04b19e52361d9b92e6be5fc57036b72200a10b361e8cc5ec403  figure/fronte_residuo.pdf
+
+----- python3 fig_fascia.py  (sha256 dbb35973), 2026-12-30: cambia solo la scritta nei riquadri
+
+Litio: 21 campioni di test su 308 con alpha_p < 0.25
+  anodo  quota della fascia: 74.8% sui semi insieme; per seme da 39.9% a 85.3%; i tre campioni piu' pesanti: alpha_p 0.201 (37.4%), alpha_p 0.215 (18.6%), alpha_p 0.211 (11.4%)
+  catodo quota della fascia: 82.5% sui semi insieme; per seme da 75.6% a 89.5%; i tre campioni piu' pesanti: alpha_p 0.211 (41.7%), alpha_p 0.215 (26.5%), alpha_p 0.201 (6.9%)
+
+Sodio: 21 campioni di test su 308 con alpha_p < 0.25
+  anodo  quota della fascia: 35.0% sui semi insieme; per seme da 28.4% a 45.7%; i tre campioni piu' pesanti: alpha_p 0.201 (10.5%), alpha_p 0.215 (5.9%), alpha_p 0.338 (5.3%)
+  catodo quota della fascia: 33.2% sui semi insieme; per seme da 30.5% a 35.0%; i tre campioni piu' pesanti: alpha_p 0.215 (13.4%), alpha_p 0.201 (4.8%), alpha_p 0.211 (4.6%)
+
+scritte figure/fascia.pdf e figure/fascia.png
+
+----- sha256 del PDF scritto
+c28cd0f07f0dc6f41a7028089e8cbbdab36586761ecc332834ee0c59ed27eafc  figure/fascia.pdf
+
+----- python3 fig_increspatura.py  (sha256 c9f0c5e2), 2026-12-30: figura nuova, un profilo e l'errore diviso in livello e forma
+
+sodio, c_s_n: errore quadratico rispetto a quello del braccio sui soli dati, 11 semi
+  solo dati       livello 0.817  forma 0.183  totale 1.000
+  uniforme        livello 2.000  forma 0.015  totale 2.015  livello x2.48 (1.31-4.33), sale in 11; forma x0.08 (0.07-0.10), scende in 11; E0 +40.2%
+  vettore unico   livello 2.639  forma 0.025  totale 2.664  livello x3.28 (1.74-6.11), sale in 11; forma x0.14 (0.13-0.15), scende in 11; E0 +60.8%
+  globale         livello 1.723  forma 0.075  totale 1.798  livello x2.14 (1.28-3.87), sale in 11; forma x0.41 (0.37-0.45), scende in 11; E0 +32.7%
+  per direzione   livello 1.568  forma 0.167  totale 1.735  livello x1.95 (1.16-3.74), sale in 11; forma x0.91 (0.81-1.01), scende in 10; E0 +30.1%
+
+sodio, c_s_p: errore quadratico rispetto a quello del braccio sui soli dati, 11 semi
+  solo dati       livello 0.563  forma 0.437  totale 1.000
+  uniforme        livello 1.105  forma 0.167  totale 1.273  livello x2.02 (1.55-3.44), sale in 11; forma x0.39 (0.27-0.51), scende in 11; E0 +12.4%
+  vettore unico   livello 1.440  forma 0.259  totale 1.699  livello x2.64 (1.61-4.77), sale in 11; forma x0.59 (0.48-0.75), scende in 11; E0 +29.6%
+  globale         livello 1.170  forma 0.208  totale 1.377  livello x2.13 (1.37-3.40), sale in 11; forma x0.48 (0.37-0.54), scende in 11; E0 +17.0%
+  per direzione   livello 1.111  forma 0.291  totale 1.401  livello x2.02 (1.40-3.53), sale in 11; forma x0.66 (0.53-0.78), scende in 11; E0 +17.9%
+
+profilo: campione piu' vicino al centro della scatola, istante 75 di 100, seme 0
+  dati           rapporto di curvatura del campione 3.23 (media sul test, undici semi: 2.92); all'istante, livello -1.55 e forma 0.94 mol/m3
+  per_direzione  rapporto di curvatura del campione 1.18 (media sul test, undici semi: 1.15); all'istante, livello -2.54 e forma 0.44 mol/m3
+
+scritte figure/increspatura.pdf e figure/increspatura.png
+
+----- sha256 del PDF scritto
+87db24ac31048add22c4b0e9ce4905d5c9a3fbe884a6ea51580162a1177a5a1e  figure/increspatura.pdf

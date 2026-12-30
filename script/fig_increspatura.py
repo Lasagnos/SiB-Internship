@@ -1,27 +1,24 @@
 #!/usr/bin/env python3
 """
-L'increspatura contro l'onda lunga sull'anodo del sodio, dalla diagnosi della
-curvatura (risultati/diagnosi_curvatura.json, diagnosi_curvatura.py). Non valuta niente.
+L'increspatura e il livello sull'anodo del sodio, a corrente costante. Non valuta niente.
 
-CHE COSA DISEGNA. Sodio, corrente costante, 2455 campioni, 400 epoche, FP32, i tre semi della
-diagnosi, canale c_s_n. Due pannelli:
-  a. il rapporto fra la curvatura predetta e quella vera lungo l'anodo, nodo per nodo sui
-     diciotto nodi interni (la seconda differenza non esiste sui due estremi), per il braccio
-     sui soli dati e per le quattro varianti H1: dove sta il difetto di forma;
-  b. l'energia dell'errore sul campo per componente della DCT lungo l'elettrodo, di ciascuna
-     variante H1 divisa per quella del braccio sui soli dati. A destra della soglia (lunghezze
-     d'onda sotto i quattro nodi, fuori dalla banda della convoluzione spettrale) sta
-     l'increspatura. La componente 0 e' la media dell'errore lungo l'elettrodo: nel braccio sui
-     soli dati porta l'85% dell'energia, ed e' l'unica che la supervisione fa crescere. Sui
-     valori il prezzo e' quindi un errore di livello lungo l'elettrodo, non di forma: la forma,
-     a ogni lunghezza d'onda, migliora. Lo script lo controlla seme per seme e lo stampa.
-Le curve sono medie sui tre semi: aritmetiche per il rapporto, come la tabella, e per l'energia
-prima di dividere.
+CHE COSA DISEGNA. Due pannelli:
+  a. un profilo di c_s_n lungo l'anodo: quello vero, quello del braccio sui soli dati e quello
+     della variante per direzione, seme 0, a tre quarti della scarica. Il campione e' quello di
+     test piu' vicino al centro della scatola dei parametri, scelto da estrai_campi.py. Serve a
+     vedere che cos'e' l'increspatura: il rapporto di curvatura dei due bracci su tutto il
+     campione e' stampato accanto alla media degli undici semi;
+  b. l'errore quadratico sull'anodo diviso in due parti, per il braccio sui soli dati e per le
+     quattro varianti H1: il livello, cioe' la media dell'errore lungo l'elettrodo (la componente
+     0 della DCT della diagnosi), e la forma, tutto il resto. Le due parti sono ortogonali, quindi
+     si sommano. Undici semi: ogni valore e' diviso per l'errore totale del braccio sui soli dati
+     dello stesso seme, poi mediato. E0 e' la radice del totale, e lo script controlla che la
+     variazione coincida con quella di valutazione_fp32.json.
 
-Lo script stampa, per braccio, l'energia sopra e sotto la soglia rispetto al braccio sui soli
-dati e la quota dei bordi, da confrontare con la tabella della curvatura; e, per le
-quindici coppie riportate (le quattro varianti e quella con la differenza nodale, tre semi), la
-componente 0 contro tutte le altre, su entrambi i solidi del sodio.
+DA DOVE. risultati/campi_figura.npz (estrai_campi.py), risultati/diagnosi_fascia.json
+(diagnosi_curvatura.py sugli undici semi della replica) e risultati/valutazione_fp32.json.
+Fino al 30 dicembre 2026 la figura mostrava il rapporto di curvatura punto per punto e lo spettro
+DCT dell'errore, sui tre semi di diagnosi_curvatura.json (log_corse/figure.log).
 
     python script/fig_increspatura.py               # figure/increspatura.pdf e .png
 """
@@ -37,145 +34,121 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
-from matplotlib.lines import Line2D  # noqa: E402
-from matplotlib.ticker import FixedLocator, NullFormatter, NullLocator  # noqa: E402
 
-# i colori di fig_isocompito.py per i bracci che vi compaiono; il vettore unico prende lo slot 5
-BRACCI = [("dati", "solo dati", "#2a78d6", "o", "-"),
-          ("h1 uniforme", "H1, uniforme", "#6250d6", "D", "-."),
-          ("h1 globale", "H1, globale", "#eb6834", "s", "--"),
-          ("h1 per direzione", "H1, per direzione", "#1baf7a", "^", ":"),
-          ("h1 vettore unico", "H1, vettore unico", "#e87ba4", "v", (0, (5, 1.5, 1, 1.5)))]
+SEMI = range(11)
+ISTANTE = 75
+BRACCI = [("solo dati", "dati"), ("uniforme", "h1 uniforme"),
+          ("vettore unico", "h1 vettore unico (8.0, 1.0, 1.0)"), ("globale", "h1 globale"),
+          ("per direzione", "h1 per direzione x=(0.955, 0.002, 0.043) t=(0.3, 0.418, 0.282)")]
+CANALI = [("c_s_n", 1), ("c_s_p", 2)]
+BLU, VERDE = "#2a78d6", "#1baf7a"                 # i colori dei due bracci nelle altre figure
+LIVELLO, FORMA = "#6f6e69", "#d9b382"
 GRIGIO, CHIARO, INCHIOSTRO = "#52514e", "#d8d8d8", "#0b0b0b"
 
 
-def media(voci, chiave):
-    return np.mean([np.asarray(v["canali"]["c_s_n"][chiave], dtype=float) for v in voci], axis=0)
+def virgola(v, cifre=1):
+    return f"{v:.{cifre}f}".replace(".", ",")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--json", default="risultati/diagnosi_curvatura.json")
+    ap.add_argument("--risultati", default="risultati")
     ap.add_argument("--uscita", default="figure/increspatura.pdf")
     a = ap.parse_args()
-    tutte = json.loads(Path(a.json).read_text(encoding="utf-8"))
-    sel = {}
-    for chiave, *_ in BRACCI:
-        voci = [v for v in tutte if v["chimica"] == "sodium" and v["profilo"] == "constant"
-                and v["braccio"] == chiave and v["n"] == 2455 and v["epoche"] == 400]
-        if sorted(v["seme"] for v in voci) != [0, 1, 2]:
-            raise SystemExit(f"{chiave}: semi {sorted(v['seme'] for v in voci)}, attesi 0, 1, 2")
-        sel[chiave] = voci
-    soglie = {v["canali"]["c_s_n"]["soglia_dct"] for vs in sel.values() for v in vs}
-    if len(soglie) != 1:
-        raise SystemExit(f"soglie diverse fra i checkpoint: {soglie}")
-    soglia = soglie.pop()
+    R = Path(a.risultati)
+
+    V = {}
+    for v in json.loads((R / "diagnosi_fascia.json").read_text(encoding="utf-8")):
+        if v["chimica"] == "sodium" and v["profilo"] == "constant":
+            V[v["braccio"], v["seme"]] = v
+    E0 = {v["checkpoint"]: v["derivate"]["l2_rel_0"] for v in json.loads(
+        (R / "valutazione_fp32.json").read_text(encoding="utf-8"))["metriche"]}
+
+    parti = {}
+    for canale, c in CANALI:
+        sp = {b: np.array([V[b, s]["canali"][canale]["spettro_errore"] for s in SEMI])
+              for _, b in BRACCI}
+        tot = sp["dati"].sum(axis=1)
+        print(f"\nsodio, {canale}: errore quadratico rispetto a quello del braccio sui soli dati, "
+              f"{len(tot)} semi")
+        for nome, b in BRACCI:
+            liv, forma = sp[b][:, 0] / tot, sp[b][:, 1:].sum(axis=1) / tot
+            parti[canale, b] = (liv.mean(), forma.mean())
+            riga = (f"  {nome:15s} livello {liv.mean():.3f}  "
+                    f"forma {forma.mean():.3f}  totale {(liv + forma).mean():.3f}")
+            if b != "dati":
+                rl, rf = sp[b][:, 0] / sp["dati"][:, 0], forma / (sp["dati"][:, 1:].sum(axis=1) / tot)
+                e = np.array([E0[V[b, s]["checkpoint"]][c] / E0[V["dati", s]["checkpoint"]][c]
+                              for s in SEMI])
+                if np.abs(np.sqrt(liv + forma) - e).max() > 1e-3:
+                    raise SystemExit(f"{b}, {canale}: la radice del totale non e' E0")
+                riga += (f"  livello x{rl.mean():.2f} ({rl.min():.2f}-{rl.max():.2f}), sale in "
+                         f"{(rl > 1).sum()}; forma x{rf.mean():.2f} ({rf.min():.2f}-{rf.max():.2f}), "
+                         f"scende in {(rf < 1).sum()}; E0 {100 * (e.mean() - 1):+.1f}%")
+            print(riga)
+
+    z = np.load(R / "campi_figura.npz", allow_pickle=True)
+    m = z["sodium_constant__maschera"][1].astype(bool)
+    x = z["sodium_constant__x_grid"][m] * 1e6
+    P = {k: z[f"sodium_constant__centro__{k}"][1][m].astype(float)
+         for k in ("vero", "dati", "per_direzione")}
+    curva = {k: np.sqrt((np.diff(p, 2, axis=0) ** 2).mean()) for k, p in P.items()}
+    print("\nprofilo: campione piu' vicino al centro della scatola, istante "
+          f"{ISTANTE} di {P['vero'].shape[1]}, seme 0")
+    for k, b in (("dati", BRACCI[0][1]), ("per_direzione", BRACCI[4][1])):
+        d = (P[k] - P["vero"])[:, ISTANTE]
+        med = np.mean([V[b, s]["canali"]["c_s_n"]["rapporto"] for s in SEMI])
+        print(f"  {k:14s} rapporto di curvatura del campione {curva[k] / curva['vero']:.2f} (media "
+              f"sul test, undici semi: {med:.2f}); all'istante, livello {d.mean():+.2f} e forma "
+              f"{d.std():.2f} mol/m3")
 
     plt.rcParams.update({
         "font.family": "serif", "font.size": 8.5, "axes.labelsize": 9,
         "axes.edgecolor": "#888888", "axes.linewidth": 0.8, "xtick.color": "#444444",
         "ytick.color": "#444444", "xtick.labelsize": 8, "ytick.labelsize": 8,
-        "legend.fontsize": 8, "mathtext.fontset": "dejavuserif",
+        "mathtext.fontset": "dejavuserif",
     })
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(5.4, 2.9))
-    fig.subplots_adjust(left=0.09, right=0.985, top=0.79, bottom=0.16, wspace=0.3)
+    fig, (s, d) = plt.subplots(1, 2, figsize=(5.4, 2.75), gridspec_kw={"width_ratios": [1, 0.95]})
+    fig.subplots_adjust(left=0.115, right=0.99, top=0.90, bottom=0.185, wspace=0.50)
 
-    spettro_dati = media(sel["dati"], "spettro_errore")
-    k = np.arange(len(spettro_dati))
-    sopra = k > soglia
-    print(f"soglia in indice DCT: {soglia:.2f}; componenti sopra: {k[sopra].tolist()}")
-    print("braccio              rapporto  bordi   sotto la soglia  sopra la soglia  (rispetto ai dati)")
-    for chiave, etichetta, colore, marc, tratto in BRACCI:
-        prof = media(sel[chiave], "profilo_rapporto")
-        nodi = np.arange(2, 2 + len(prof))
-        ax.plot(nodi, prof, color=colore, ls=tratto, lw=1.3, marker=marc, ms=3,
-                mec="white", mew=0.4, zorder=3 if chiave == "dati" else 2)
-        sp = media(sel[chiave], "spettro_errore")
-        r = np.mean([v["canali"]["c_s_n"]["rapporto"] for v in sel[chiave]])
-        q = np.mean([v["canali"]["c_s_n"]["quota_bordi"] for v in sel[chiave]])
-        print(f"{etichetta:20s} {r:6.2f}   {q:5.2f}   x{sp[~sopra].sum() / spettro_dati[~sopra].sum():7.2f}"
-              f"         x{sp[sopra].sum() / spettro_dati[sopra].sum():7.3f}")
-        if chiave != "dati":
-            bx.plot(k, sp / spettro_dati, color=colore, ls=tratto, lw=1.3, marker=marc, ms=3,
-                    mec="white", mew=0.4, zorder=2)
-            # seme per seme: la componente 0 sale, tutte le altre insieme scendono
-            for v, w in zip(sorted(sel[chiave], key=lambda x: x["seme"]),
-                            sorted(sel["dati"], key=lambda x: x["seme"])):
-                a_ = np.asarray(v["canali"]["c_s_n"]["spettro_errore"])
-                b_ = np.asarray(w["canali"]["c_s_n"]["spettro_errore"])
-                print(f"    seme {v['seme']}: componente 0 x{a_[0] / b_[0]:.2f}, "
-                      f"componenti 1-19 x{a_[1:].sum() / b_[1:].sum():.2f}")
+    for k, col, eti, mk in (("vero", INCHIOSTRO, "vero", None), ("dati", BLU, "solo dati", "o"),
+                            ("per_direzione", VERDE, "H1, per direzione", "^")):
+        s.plot(x, P[k][:, ISTANTE], color=col, lw=1.4, marker=mk, ms=3.2, mew=0, label=eti)
+    s.set_title("a. un profilo lungo l'anodo", loc="left", fontsize=9)
+    s.set_xlabel("posizione nell'anodo [µm]")
+    s.set_ylabel(r"$c_{s,n}$ [mol/m$^3$]")
+    s.legend(frameon=False, fontsize=8, loc="lower left", handlelength=1.6, borderaxespad=0.2)
 
-    # LE QUINDICI COPPIE RIPORTATE: le quattro varianti della figura e quella con
-    # la differenza nodale, per i tre semi, su entrambi i solidi del sodio. Per ciascuna coppia,
-    # rispetto al braccio sui soli dati dello stesso seme, l'energia della componente 0 (la media
-    # dell'errore lungo l'elettrodo) e quella di tutte le altre insieme.
-    print("\nla componente 0 contro le altre, seme per seme (variante su soli dati dello stesso seme)")
-    varianti = [b[0] for b in BRACCI[1:]] + ["h1 uniforme [nodali]"]
-    for canale in ("c_s_n", "c_s_p"):
-        per_seme = {}
-        for chiave in ["dati"] + varianti:
-            voci = [v for v in tutte if v["chimica"] == "sodium" and v["profilo"] == "constant"
-                    and v["braccio"] == chiave and v["n"] == 2455 and v["epoche"] == 400]
-            per_seme[chiave] = {v["seme"]: np.asarray(v["canali"][canale]["spettro_errore"])
-                                for v in voci}
-            if sorted(per_seme[chiave]) != [0, 1, 2]:
-                raise SystemExit(f"{chiave} {canale}: semi {sorted(per_seme[chiave])}")
-        quota0 = np.mean([s_[0] / s_.sum() for s_ in per_seme["dati"].values()])
-        r0, r1 = [], []
-        for chiave in varianti:
-            for seme in (0, 1, 2):
-                a_, b_ = per_seme[chiave][seme], per_seme["dati"][seme]
-                r0.append(a_[0] / b_[0])
-                r1.append(a_[1:].sum() / b_[1:].sum())
-        print(f"  {canale}: la componente 0 porta il {100 * quota0:.1f}% dell'energia dei soli dati "
-              f"(media sui semi); su {len(r0)} coppie sale in {sum(x > 1 for x in r0)} "
-              f"(x{min(r0):.2f}-x{max(r0):.2f}), le altre insieme scendono in "
-              f"{sum(x < 1 for x in r1)} (x{min(r1):.2f}-x{max(r1):.2f})")
-
-    ax.axhline(1.0, color=GRIGIO, lw=0.8, zorder=1)
-    ax.set_yscale("log")
-    ax.yaxis.set_major_locator(FixedLocator([0.5, 1, 2, 5]))
-    ax.yaxis.set_major_formatter(plt.FixedFormatter(["0,5", "1", "2", "5"]))
-    ax.yaxis.set_minor_locator(NullLocator())
-    ax.yaxis.set_minor_formatter(NullFormatter())
-    ax.set_xticks([2, 5, 10, 15, 19])
-    ax.set_xlabel("nodo dell'anodo, verso il separatore")
-    ax.set_title("a. curvatura, predetta su vera", loc="left", fontsize=9)
-
-    bx.axvspan(soglia, len(k) - 0.5, color="#ececec", lw=0, zorder=0)
-    bx.axhline(1.0, color=GRIGIO, lw=0.8, zorder=1)
-    bx.text(soglia + 0.4, 0.97, "increspatura", transform=bx.get_xaxis_transform(),
-            fontsize=8, color=INCHIOSTRO, va="top")
-    bx.annotate("0: media lungo\nl'elettrodo", xy=(0, 2.0), xytext=(1.6, 2.6), fontsize=7.5,
-                color=INCHIOSTRO, va="center",
-                arrowprops={"arrowstyle": "-", "color": GRIGIO, "lw": 0.6})
-    bx.set_yscale("log")
-    bx.set_ylim(2e-3, 6)
-    bx.yaxis.set_major_locator(FixedLocator([0.01, 0.1, 1]))
-    bx.yaxis.set_major_formatter(plt.FixedFormatter(["0,01", "0,1", "1"]))
-    bx.yaxis.set_minor_formatter(NullFormatter())
-    bx.set_xlim(-0.5, len(k) - 0.5)
-    bx.set_xticks([0, 5, 10, 15, 19])
-    bx.set_xlabel("componente della DCT in $x$")
-    bx.set_title("b. errore, H1 su soli dati", loc="left", fontsize=9)
-    for a_ in (ax, bx):
-        a_.grid(True, which="major", color=CHIARO, lw=0.5, zorder=0)
-        a_.set_axisbelow(True)
+    py = np.arange(len(BRACCI))[::-1]
+    liv = np.array([parti["c_s_n", b][0] for _, b in BRACCI])
+    forma = np.array([parti["c_s_n", b][1] for _, b in BRACCI])
+    d.barh(py, liv, height=0.6, color=LIVELLO, label="livello", zorder=2)
+    d.barh(py, forma, height=0.6, left=liv, color=FORMA, label="forma", zorder=2)
+    for y, t in zip(py, liv + forma):
+        d.text(t + 0.05, y, virgola(t), ha="left", va="center", fontsize=8, color=INCHIOSTRO)
+    d.plot([1, 1], [-0.55, 4.45], color=GRIGIO, lw=0.8, ls=(0, (3, 2)), zorder=1)
+    d.set_yticks(py, [n for n, _ in BRACCI])
+    d.tick_params(axis="y", length=0)
+    d.set_xlim(0, 3.1)
+    d.set_xticks([0, 1, 2, 3])
+    d.set_ylim(-0.55, 5.15)
+    d.set_title("b. errore sull'anodo", loc="left", fontsize=9)
+    d.set_xlabel("errore quadratico relativo")
+    d.legend(frameon=False, fontsize=8, loc="upper right", ncols=2, handlelength=1.1,
+             columnspacing=1.2, borderaxespad=0.0)
+    for ax, asse in ((s, "y"), (d, "x")):
+        ax.grid(True, axis=asse, color=CHIARO, lw=0.5, zorder=0)
+        ax.set_axisbelow(True)
         for lato in ("top", "right"):
-            a_.spines[lato].set_visible(False)
-    voci = [Line2D([], [], color=c, ls=t, lw=1.3, marker=m, ms=3, mec="white", mew=0.4, label=e)
-            for _, e, c, m, t in BRACCI]
-    fig.legend(handles=voci, loc="upper center", ncol=3, frameon=False,
-               bbox_to_anchor=(0.53, 1.0), columnspacing=1.2, handlelength=2.6)
+            ax.spines[lato].set_visible(False)
+    s.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(5, integer=True))
+
     uscita = Path(a.uscita)
     uscita.parent.mkdir(parents=True, exist_ok=True)
-    # senza data di creazione il PDF e' identico byte per byte a ogni esecuzione con le stesse
-    # versioni di matplotlib e dei dati: chi rilancia lo script puo' confrontare lo sha256
     fig.savefig(uscita, metadata={"CreationDate": None})
     fig.savefig(uscita.with_suffix(".png"), dpi=200)
-    print(f"scritte {uscita} e {uscita.with_suffix('.png')}")
+    print(f"\nscritte {uscita} e {uscita.with_suffix('.png')}")
     return 0
 
 

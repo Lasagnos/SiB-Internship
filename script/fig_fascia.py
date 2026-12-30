@@ -13,8 +13,9 @@ fosse ripartito in parti uguali, 1/308.
 
 DA DOVE. risultati/campioni_test.json (i parametri dei campioni di test, campioni_test.py) e
 risultati/valutazione_fp32_per_campione/ (e2 per campione, valutazione.py), come
-fascia_alpha_p.py. Lo script stampa la quota della fascia seme per seme, da confrontare con il
-testo (al litio fra il 79 e l'89 percento sul catodo e fra il 70 e l'85 sull'anodo).
+fascia_alpha_p.py. Lo script stampa la quota della fascia sui semi insieme, quella scritta nei
+riquadri e nel testo (al litio 75 percento sull'anodo e 82 sul catodo, al sodio 35 e 33), e
+seme per seme.
 
     python script/fig_fascia.py                     # figure/fascia.pdf e .png
 """
@@ -89,7 +90,7 @@ def main() -> int:
             ax.scatter(ap[~fascia], 100 * quota[~fascia], s=7, color=GRIGIO, alpha=0.55, lw=0,
                        zorder=2)
             ax.scatter(ap[fascia], 100 * quota[fascia], s=11, color=ARANCIO, lw=0, zorder=3)
-            ax.text(0.97, 0.93, f"fascia: {100 * quota[fascia].sum():.0f}% dell'errore",
+            ax.text(0.97, 0.93, f"in arancio: {100 * quota[fascia].sum():.0f}% dell'errore",
                     transform=ax.transAxes, ha="right", va="top", fontsize=8, color=INCHIOSTRO)
             ax.set_xscale("log")
             ax.set_yscale("log")
