@@ -1,0 +1,1187 @@
+{
+ "soglie": {
+  "O1": 5.0,
+  "O2": [
+   0.5,
+   2.0,
+   5
+  ],
+  "O3": 3.0,
+  "O4": 1.0
+ },
+ "gia_vista": "fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth",
+ "esiti": {
+  "O1": {
+   "regge": true,
+   "min": 16.092667700910603,
+   "max": 23.345547164519004,
+   "n": 4
+  },
+  "O2": {
+   "regge": false,
+   "dentro": 0,
+   "n": 6,
+   "min": 0.08230394565492725,
+   "max": 0.30449434191755365
+  },
+  "O3": {
+   "regge": true,
+   "ingresso": [
+    11.583622150215293,
+    19.47184399174234
+   ],
+   "create": [
+    6.884573675053312,
+    9.537151109643576
+   ]
+  },
+  "O4": {
+   "regge": true,
+   "min": 4.9323153296582865,
+   "max": 14.483967261952426,
+   "n": 6
+  }
+ },
+ "reti": [
+  {
+   "checkpoint": "fno_lithium_constant_dati_s0_n2455_e400_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.6479182999743044e-05,
+     "corte": 0.0014126263739462916,
+     "resto": 0.0014169844057424297,
+     "ingresso": 0.0011809831511021135,
+     "create": 0.0005929819136901471,
+     "senza_entrambe": 0.001474504941127899,
+     "tolto_ingresso": 0.0011733877011766167,
+     "tolte_create": 0.0005774329326882013
+    },
+    "c_s_p": {
+     "increspatura": 4.5962864948310456e-05,
+     "corte": 0.0016978220175003157,
+     "resto": 0.0016990405799331431,
+     "ingresso": 0.0019422139628593124,
+     "create": 0.0005270927621997822,
+     "senza_entrambe": 0.0019318222451993414,
+     "tolto_ingresso": 0.0020110509672385322,
+     "tolte_create": 0.0005088339947815291
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.200178634368058e-07,
+    "somma": 2.7939677238464355e-09
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s1_n2455_e400_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 6.350567227743887e-05,
+     "corte": 0.00132580403708669,
+     "resto": 0.0013309926577121528,
+     "ingresso": 0.001070199853699672,
+     "create": 0.0008694129183570955,
+     "senza_entrambe": 0.0013570109590967877,
+     "tolto_ingresso": 0.0010682404328634504,
+     "tolte_create": 0.0008762514900734945
+    },
+    "c_s_p": {
+     "increspatura": 5.378035270548313e-05,
+     "corte": 0.001256646510334481,
+     "resto": 0.0012632007781723815,
+     "ingresso": 0.0012688070988700804,
+     "create": 0.0006465219628288688,
+     "senza_entrambe": 0.0013507912996230955,
+     "tolto_ingresso": 0.0012907934226977652,
+     "tolte_create": 0.0006562667790099357
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 4.6835293687763624e-07,
+    "somma": 2.7939677238464355e-09
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_dati_s2_n2455_e400_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.421539372183513e-05,
+     "corte": 0.0013203107652920648,
+     "resto": 0.001324674021654255,
+     "ingresso": 0.0009329815345197496,
+     "create": 0.0011560508596361674,
+     "senza_entrambe": 0.0013015056248941947,
+     "tolto_ingresso": 0.0009330860651675811,
+     "tolte_create": 0.001170543455439097
+    },
+    "c_s_p": {
+     "increspatura": 3.930332832155344e-05,
+     "corte": 0.0013537464082544765,
+     "resto": 0.0013566360876000173,
+     "ingresso": 0.0011115280670877948,
+     "create": 0.0007173468778806075,
+     "senza_entrambe": 0.0014039421194469639,
+     "tolto_ingresso": 0.0011242346024496008,
+     "tolte_create": 0.0007208256389841578
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 4.6112040763546247e-07,
+    "somma": 1.3969838619232178e-09
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.262471719935803e-06,
+     "corte": 0.00021943435370915863,
+     "resto": 0.0002197752192047137,
+     "ingresso": 0.00023002157534724282,
+     "create": 0.00010203471876322886,
+     "senza_entrambe": 0.00025027066055196813,
+     "tolto_ingresso": 0.00023435712794274777,
+     "tolte_create": 9.886784316505525e-05
+    },
+    "c_s_p": {
+     "increspatura": 8.28025042821139e-06,
+     "corte": 0.0007291447748771098,
+     "resto": 0.0007291207713246165,
+     "ingresso": 0.0011114223132379474,
+     "create": 0.0001620414694252606,
+     "senza_entrambe": 0.0009600113081434963,
+     "tolto_ingresso": 0.001139696562018639,
+     "tolte_create": 0.00013637838000681702
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 6.157516168059374e-07,
+    "somma": 2.0954757928848267e-09
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.574769724442248e-06,
+     "corte": 0.0003508154714594922,
+     "resto": 0.0003511901636628152,
+     "ingresso": 0.000330838004813446,
+     "create": 0.00010881407398128553,
+     "senza_entrambe": 0.0003674295817087726,
+     "tolto_ingresso": 0.00033345447504262786,
+     "tolte_create": 0.00010706711519999952
+    },
+    "c_s_p": {
+     "increspatura": 8.328279282270886e-06,
+     "corte": 0.0007412385316434827,
+     "resto": 0.0007413230048660453,
+     "ingresso": 0.001313719334679822,
+     "create": 0.0003209085691941964,
+     "senza_entrambe": 0.0010032511416877875,
+     "tolto_ingresso": 0.001374699596720717,
+     "tolte_create": 0.0002623557146038615
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.45011118902039e-07,
+    "somma": 2.7939677238464355e-09
+   }
+  },
+  {
+   "checkpoint": "fno_lithium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "lithium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.160108912053153e-06,
+     "corte": 0.000309634175146631,
+     "resto": 0.0003097176596259226,
+     "ingresso": 0.00041954399548560744,
+     "create": 0.00017435561981783929,
+     "senza_entrambe": 0.00034697447576838964,
+     "tolto_ingresso": 0.00043124537174028994,
+     "tolte_create": 0.00016594657939045758
+    },
+    "c_s_p": {
+     "increspatura": 8.303058520729239e-06,
+     "corte": 0.0008173291489636941,
+     "resto": 0.0008173647291266871,
+     "ingresso": 0.0015677679272325913,
+     "create": 0.0003864438494909898,
+     "senza_entrambe": 0.001196633593847947,
+     "tolto_ingresso": 0.0016750252264333479,
+     "tolte_create": 0.0002831466601283183
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.312717235028686e-07,
+    "somma": 3.725290298461914e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s0_n2455_e400_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 8.404949292285254e-05,
+     "corte": 0.0015219010607402089,
+     "resto": 0.001525888038925693,
+     "ingresso": 0.0010069587550298922,
+     "create": 0.0006339932303629024,
+     "senza_entrambe": 0.0013677163792511298,
+     "tolto_ingresso": 0.001022264899372914,
+     "tolte_create": 0.0006523142392754414
+    },
+    "c_s_p": {
+     "increspatura": 0.00010770787700097933,
+     "corte": 0.002069554778591624,
+     "resto": 0.0020692839590646926,
+     "ingresso": 0.0016857260593348884,
+     "create": 0.0006616821778512011,
+     "senza_entrambe": 0.002020340503881756,
+     "tolto_ingresso": 0.0017244521373293747,
+     "tolte_create": 0.0006716767848196428
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 4.3999892795909545e-07,
+    "somma": 1.862645149230957e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s0_n2455_e400_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 8.167190465565232e-05,
+     "corte": 0.0008764839684155439,
+     "resto": 0.0008869491446225422,
+     "ingresso": 0.0007858297611711994,
+     "create": 0.0005894331278527765,
+     "senza_entrambe": 0.0009299282292756546,
+     "tolto_ingresso": 0.0007999649969443204,
+     "tolte_create": 0.0005899086242806771
+    },
+    "c_s_p": {
+     "increspatura": 0.00010179090004365847,
+     "corte": 0.001450026172354404,
+     "resto": 0.0014540550247339249,
+     "ingresso": 0.0009431940234840381,
+     "create": 0.0006999048636582957,
+     "senza_entrambe": 0.001364759784386679,
+     "tolto_ingresso": 0.0009664628490539794,
+     "tolte_create": 0.000705004137218851
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 4.629953878065862e-07,
+    "somma": 1.3387762010097504e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s0_n2455_e400_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 6.88330351866572e-05,
+     "corte": 0.00010801210936641293,
+     "resto": 0.00013662364168567378,
+     "ingresso": 1.592521343651525e-05,
+     "create": 0.00010331091510564107,
+     "senza_entrambe": 0.00013418542873221723,
+     "tolto_ingresso": 7.103289359415678e-05,
+     "tolte_create": 0.00013320230366329133
+    },
+    "c_s_p": {
+     "increspatura": 9.910814640550663e-05,
+     "corte": 0.00027847714009166983,
+     "resto": 0.00029961464918862616,
+     "ingresso": 2.9382790890359152e-05,
+     "create": 0.0002605828632034692,
+     "senza_entrambe": 0.0002868374554943652,
+     "tolto_ingresso": 0.00010268492048776931,
+     "tolte_create": 0.0002851835968845534
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.242284260020824e-07,
+    "somma": 1.4551915228366852e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s0_n2455_e400_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.955657402992014e-05,
+     "corte": 0.0002652654099585209,
+     "resto": 0.00028120978464790425,
+     "ingresso": 0.00015935879766154927,
+     "create": 0.0002034271483416935,
+     "senza_entrambe": 0.00032625820441650993,
+     "tolto_ingresso": 0.00017723740174133365,
+     "tolte_create": 0.00022568370189739287
+    },
+    "c_s_p": {
+     "increspatura": 0.00010299386203076964,
+     "corte": 0.0009560401704003229,
+     "resto": 0.0009634265354956741,
+     "ingresso": 0.0005973880610939777,
+     "create": 0.00046629651877535915,
+     "senza_entrambe": 0.000950225031577302,
+     "tolto_ingresso": 0.0006093506835771795,
+     "tolte_create": 0.0004806752544761371
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.150680522092443e-07,
+    "somma": 1.862645149230957e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s1_n2455_e400_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.818823576251088e-05,
+     "corte": 0.001258257296246542,
+     "resto": 0.0012647602691922787,
+     "ingresso": 0.0009057029796648764,
+     "create": 0.0007456930194635041,
+     "senza_entrambe": 0.0012836794028724305,
+     "tolto_ingresso": 0.0009341534575570861,
+     "tolte_create": 0.0007692564782726292
+    },
+    "c_s_p": {
+     "increspatura": 0.00010361161288708537,
+     "corte": 0.0017812939133968737,
+     "resto": 0.0017880786979808602,
+     "ingresso": 0.0013423621731871985,
+     "create": 0.000829231733102087,
+     "senza_entrambe": 0.0018040852794161109,
+     "tolto_ingresso": 0.0013602040308775408,
+     "tolte_create": 0.0008506465247352758
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 4.691591755090485e-07,
+    "somma": 2.6775524020195007e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s1_n2455_e400_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.38150445351518e-05,
+     "corte": 0.0011937108970013126,
+     "resto": 0.0011983823159877182,
+     "ingresso": 0.000842103081453408,
+     "create": 0.0006687914086928998,
+     "senza_entrambe": 0.0012954083594557905,
+     "tolto_ingresso": 0.000812439714794517,
+     "tolte_create": 0.0006433816262805902
+    },
+    "c_s_p": {
+     "increspatura": 9.683161397430912e-05,
+     "corte": 0.0016258800821499807,
+     "resto": 0.0016282682270252144,
+     "ingresso": 0.0013635342217182995,
+     "create": 0.0008977915694461498,
+     "senza_entrambe": 0.0017933421239150977,
+     "tolto_ingresso": 0.0013046349971419576,
+     "tolte_create": 0.0008933026102967251
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.194768277760886e-07,
+    "somma": 1.280568540096283e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s1_n2455_e400_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.281194617797677e-05,
+     "corte": 0.00016271174746857047,
+     "resto": 0.00018245753416378836,
+     "ingresso": 3.59938141274343e-05,
+     "create": 0.0001775328411936152,
+     "senza_entrambe": 0.00019884329993091846,
+     "tolto_ingresso": 8.087988071284782e-05,
+     "tolte_create": 0.0001980665654662455
+    },
+    "c_s_p": {
+     "increspatura": 0.00010692390938478948,
+     "corte": 0.00044335307655180494,
+     "resto": 0.0004546059916357962,
+     "ingresso": 3.102500181687859e-05,
+     "create": 0.0004493651106176841,
+     "senza_entrambe": 0.0004612907227785632,
+     "tolto_ingresso": 0.00011227427755998014,
+     "tolte_create": 0.0004601351859974005
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.292984042171156e-07,
+    "somma": 2.9103830456733704e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s1_n2455_e400_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 8.300160852882974e-05,
+     "corte": 0.0006838599611956102,
+     "resto": 0.0006901449124565768,
+     "ingresso": 0.0006063175563388402,
+     "create": 0.00020476469123919817,
+     "senza_entrambe": 0.0006895659969536247,
+     "tolto_ingresso": 0.000620127784974647,
+     "tolte_create": 0.00022334600168476065
+    },
+    "c_s_p": {
+     "increspatura": 0.0001006921463006976,
+     "corte": 0.0013183399773428384,
+     "resto": 0.0013201731539389818,
+     "ingresso": 0.0010582007167968513,
+     "create": 0.00042667012986329826,
+     "senza_entrambe": 0.00133092891455235,
+     "tolto_ingresso": 0.001049784143353921,
+     "tolte_create": 0.0004309451784259098
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.267546043796756e-07,
+    "somma": 2.7939677238464355e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s2_n2455_e400_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.927026046319987e-05,
+     "corte": 0.0018506076043873386,
+     "resto": 0.001854654889589789,
+     "ingresso": 0.0015435381449242088,
+     "create": 0.0005457419483995652,
+     "senza_entrambe": 0.0018586850973592937,
+     "tolto_ingresso": 0.0015575133886733064,
+     "tolte_create": 0.0005653561523929083
+    },
+    "c_s_p": {
+     "increspatura": 0.00010137078626435641,
+     "corte": 0.0016851297138367513,
+     "resto": 0.0016878437195269036,
+     "ingresso": 0.0012825029161318863,
+     "create": 0.0007221669409487139,
+     "senza_entrambe": 0.0016186543582847259,
+     "tolto_ingresso": 0.00130557499287672,
+     "tolte_create": 0.0007182033177118956
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.209863616073562e-07,
+    "somma": 1.3969838619232178e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s2_n2455_e400_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.293499325618358e-05,
+     "corte": 0.0008274873556928478,
+     "resto": 0.0008333811304414445,
+     "ingresso": 0.0006538356812713331,
+     "create": 0.00046074658160142115,
+     "senza_entrambe": 0.0008633213827739623,
+     "tolto_ingresso": 0.000649178774381349,
+     "tolte_create": 0.0004726921498205382
+    },
+    "c_s_p": {
+     "increspatura": 9.885722664564151e-05,
+     "corte": 0.0012033518415585846,
+     "resto": 0.0012101192992921336,
+     "ingresso": 0.000877660630358593,
+     "create": 0.000588831869768763,
+     "senza_entrambe": 0.0012224530292239326,
+     "tolto_ingresso": 0.0008852186417648071,
+     "tolte_create": 0.0006042845733743845
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.197058499106788e-07,
+    "somma": 1.3969838619232178e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s2_n2455_e400_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.506867448128066e-05,
+     "corte": 0.00017536806698750345,
+     "resto": 0.00019543164536213518,
+     "ingresso": 3.6118092170771214e-05,
+     "create": 0.0001896809731515462,
+     "senza_entrambe": 0.00019985169520981807,
+     "tolto_ingresso": 8.427748978645845e-05,
+     "tolte_create": 0.00020931495371076568
+    },
+    "c_s_p": {
+     "increspatura": 0.00010400513549582447,
+     "corte": 0.00032941601239827297,
+     "resto": 0.00034500436853817555,
+     "ingresso": 4.9187216799203646e-05,
+     "create": 0.00031610620459792007,
+     "senza_entrambe": 0.00034833926059099277,
+     "tolto_ingresso": 0.00011487174621554337,
+     "tolte_create": 0.00033131372526122046
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.168093366592075e-07,
+    "somma": 3.4924596548080444e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_dati_s2_n2455_e400_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "dati",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 7.64894610597391e-05,
+     "corte": 0.0005497407301059297,
+     "resto": 0.0005546132561160298,
+     "ingresso": 0.00048652641959488616,
+     "create": 0.00024150356618456677,
+     "senza_entrambe": 0.000557428189399144,
+     "tolto_ingresso": 0.0004942750917836588,
+     "tolte_create": 0.0002527479998891592
+    },
+    "c_s_p": {
+     "increspatura": 0.00010429682920559746,
+     "corte": 0.0006426589662851938,
+     "resto": 0.0006506203454825218,
+     "ingresso": 0.0008055623915046864,
+     "create": 0.0004945551783001134,
+     "senza_entrambe": 0.0006907351424758041,
+     "tolto_ingresso": 0.0008024624131618062,
+     "tolte_create": 0.0005108145264938463
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.116103807267791e-07,
+    "somma": 1.862645149230957e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.730226952434999e-06,
+     "corte": 0.0001252584621953383,
+     "resto": 0.00012538430434409314,
+     "ingresso": 0.00015923105108469758,
+     "create": 2.074295411208541e-05,
+     "senza_entrambe": 0.00014461634918479151,
+     "tolto_ingresso": 0.00016190310301112372,
+     "tolte_create": 2.0067733945278406e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.311932197154175e-05,
+     "corte": 0.0006301677203695849,
+     "resto": 0.0006312723437066987,
+     "ingresso": 0.000865363584193406,
+     "create": 0.00016316130552200648,
+     "senza_entrambe": 0.000759050314359497,
+     "tolto_ingresso": 0.0008761724885369404,
+     "tolte_create": 0.00015795964252991545
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 6.282318167905032e-07,
+    "somma": 9.313225746154785e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.687799038114949e-06,
+     "corte": 0.0001279877271620834,
+     "resto": 0.00012802898899720355,
+     "ingresso": 0.00019116979656594343,
+     "create": 3.6973028371167815e-05,
+     "senza_entrambe": 0.00015953343016976562,
+     "tolto_ingresso": 0.00019511101686851717,
+     "tolte_create": 3.3562074378116637e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.388875510533566e-05,
+     "corte": 0.0004783076180096515,
+     "resto": 0.0004802882898293196,
+     "ingresso": 0.0006644000670286281,
+     "create": 0.00017325820049090727,
+     "senza_entrambe": 0.0005900433921426408,
+     "tolto_ingresso": 0.0006809807025654235,
+     "tolte_create": 0.00017164710464213716
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.572419468080625e-07,
+    "somma": 1.1641532182693481e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.57437587774688e-06,
+     "corte": 7.876774493155643e-06,
+     "resto": 1.0010036306650036e-05,
+     "ingresso": 8.004922486664181e-06,
+     "create": 5.241599483594167e-06,
+     "senza_entrambe": 1.0786254877485311e-05,
+     "tolto_ingresso": 9.93599213782579e-06,
+     "tolte_create": 7.956522694017154e-06
+    },
+    "c_s_p": {
+     "increspatura": 4.410483377932869e-05,
+     "corte": 6.541141817865826e-05,
+     "resto": 7.871517369873201e-05,
+     "ingresso": 1.1726562512362061e-05,
+     "create": 5.575038805241264e-05,
+     "senza_entrambe": 7.526209744205769e-05,
+     "tolto_ingresso": 4.5761553118241304e-05,
+     "tolte_create": 7.153515436338674e-05
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.458731493490632e-07,
+    "somma": 5.820766091346741e-11
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s0_n2455_e400_dcanale_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 0,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.652582918432053e-06,
+     "corte": 2.8473794125110224e-05,
+     "resto": 2.9632651516233538e-05,
+     "ingresso": 2.8645356450690834e-05,
+     "create": 5.87983968111187e-06,
+     "senza_entrambe": 3.005131392066645e-05,
+     "tolto_ingresso": 3.0112088608124075e-05,
+     "tolte_create": 8.318856056194362e-06
+    },
+    "c_s_p": {
+     "increspatura": 4.4383140870491994e-05,
+     "corte": 0.0002045705371405431,
+     "resto": 0.0002092715031646342,
+     "ingresso": 0.000150457768530077,
+     "create": 5.637597766522743e-05,
+     "senza_entrambe": 0.00020098053611987944,
+     "tolto_ingresso": 0.00015756842710184206,
+     "tolte_create": 7.282834170541169e-05
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 6.01516831011395e-07,
+    "somma": 2.9103830456733704e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.6752246987884e-06,
+     "corte": 0.00010848420490207744,
+     "resto": 0.00010854845977703314,
+     "ingresso": 0.0001246260941527033,
+     "create": 1.6596548550885544e-05,
+     "senza_entrambe": 0.000114926721808719,
+     "tolto_ingresso": 0.00012631686655120039,
+     "tolte_create": 1.7148173481874874e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.434036754386211e-05,
+     "corte": 0.0005162128471215333,
+     "resto": 0.000518121886698992,
+     "ingresso": 0.0007197422237201859,
+     "create": 0.00016448112579381348,
+     "senza_entrambe": 0.0006279738320884939,
+     "tolto_ingresso": 0.0007329995678571146,
+     "tolte_create": 0.00016119650089466717
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.938833851359959e-07,
+    "somma": 1.280568540096283e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.680806741329044e-06,
+     "corte": 0.00027805654332235835,
+     "resto": 0.0002781105172379503,
+     "ingresso": 0.0005789101541658309,
+     "create": 0.00018597089636811963,
+     "senza_entrambe": 0.0004165312173763361,
+     "tolto_ingresso": 0.0006542603964487775,
+     "tolte_create": 0.00010844562231453997
+    },
+    "c_s_p": {
+     "increspatura": 4.271406944640764e-05,
+     "corte": 0.0006635826640616863,
+     "resto": 0.0006648278710201068,
+     "ingresso": 0.001203917953052157,
+     "create": 0.00028794083249040434,
+     "senza_entrambe": 0.0009599933225541905,
+     "tolto_ingresso": 0.0012605036682578731,
+     "tolte_create": 0.00023738906784097124
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.328703309714911e-07,
+    "somma": 2.7939677238464355e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.597519895602225e-06,
+     "corte": 8.490547761379728e-06,
+     "resto": 9.99564382553005e-06,
+     "ingresso": 5.343761322108988e-06,
+     "create": 6.223403541496796e-06,
+     "senza_entrambe": 1.033064548771737e-05,
+     "tolto_ingresso": 7.564312113059187e-06,
+     "tolte_create": 8.500291097830175e-06
+    },
+    "c_s_p": {
+     "increspatura": 4.2649421226235307e-05,
+     "corte": 0.00011684492197282187,
+     "resto": 0.000124502225316762,
+     "ingresso": 1.3591529497733154e-05,
+     "create": 0.00010684794237949153,
+     "senza_entrambe": 0.00012278162828118115,
+     "tolto_ingresso": 4.479526580753549e-05,
+     "tolte_create": 0.00011525703438625548
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.574191845880705e-07,
+    "somma": 5.820766091346741e-11
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s1_n2455_e400_dcanale_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 1,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.622511584663697e-06,
+     "corte": 2.8576283889492747e-05,
+     "resto": 2.949233265340331e-05,
+     "ingresso": 3.0161628819512182e-05,
+     "create": 4.929909182901654e-06,
+     "senza_entrambe": 3.0472430439248645e-05,
+     "tolto_ingresso": 3.1139014582953146e-05,
+     "tolte_create": 7.272398494546879e-06
+    },
+    "c_s_p": {
+     "increspatura": 4.4145344705339534e-05,
+     "corte": 0.00022444711969024243,
+     "resto": 0.0002285434600073416,
+     "ingresso": 0.00016038334762875472,
+     "create": 7.396204165881716e-05,
+     "senza_entrambe": 0.00022967387015333072,
+     "tolto_ingresso": 0.0001660185598544997,
+     "tolte_create": 8.616980520642578e-05
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.438662356027635e-07,
+    "somma": 2.3283064365386963e-10
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rif",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.664073878334306e-06,
+     "corte": 0.00020998438634575744,
+     "resto": 0.00020988144555457406,
+     "ingresso": 0.0002836923545074729,
+     "create": 4.306660434798811e-05,
+     "senza_entrambe": 0.00024784177911240626,
+     "tolto_ingresso": 0.0002896709365574142,
+     "tolte_create": 3.753572183904136e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.439049552329101e-05,
+     "corte": 0.00033570131874997345,
+     "resto": 0.00033836299194090863,
+     "ingresso": 0.0004725986033571822,
+     "create": 0.00012143011231639851,
+     "senza_entrambe": 0.0004093129990725133,
+     "tolto_ingresso": 0.00048583768276001495,
+     "tolte_create": 0.00012104749535303944
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.532061777557828e-07,
+    "somma": 1.1641532182693481e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_noreg_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.70116846854765e-06,
+     "corte": 0.00014334988797848382,
+     "resto": 0.0001433949121235522,
+     "ingresso": 0.00015765670846807934,
+     "create": 2.2738473074605478e-05,
+     "senza_entrambe": 0.00014648806205595107,
+     "tolto_ingresso": 0.00015962899771344987,
+     "tolte_create": 2.2522558330699046e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.232054913522049e-05,
+     "corte": 0.0004324299797608943,
+     "resto": 0.0004344641992583453,
+     "ingresso": 0.0005214447487597507,
+     "create": 0.00015584825920376453,
+     "senza_entrambe": 0.0004927355093658834,
+     "tolto_ingresso": 0.000526156861284888,
+     "tolte_create": 0.00016099162797508155
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.415802775132761e-07,
+    "somma": 1.1641532182693481e-09
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_noreg_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "noreg_rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.641418647522842e-06,
+     "corte": 1.4793415628515963e-05,
+     "resto": 1.5585469821103934e-05,
+     "ingresso": 9.501797771422212e-06,
+     "create": 9.067328973134795e-06,
+     "senza_entrambe": 1.4613806690046399e-05,
+     "tolto_ingresso": 1.0869703422619539e-05,
+     "tolte_create": 1.0369271325743284e-05
+    },
+    "c_s_p": {
+     "increspatura": 4.4149825171382735e-05,
+     "corte": 8.301639379882507e-05,
+     "resto": 9.411180195531774e-05,
+     "ingresso": 3.1779819481929494e-05,
+     "create": 6.187687609267489e-05,
+     "senza_entrambe": 9.474089887119619e-05,
+     "tolto_ingresso": 5.4790960640820305e-05,
+     "tolte_create": 7.642418838185779e-05
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 5.273018359730486e-07,
+    "somma": 7.275957614183426e-11
+   }
+  },
+  {
+   "checkpoint": "fno_sodium_constant_h1_s2_n2455_e400_dcanale_fp32_padrifl_finale.pth",
+   "chimica": "sodium",
+   "profilo": "constant",
+   "braccio": "uniforme",
+   "seme": 2,
+   "n": 2455,
+   "hidden": 32,
+   "cella": "rifl",
+   "k_max": 16,
+   "canali": {
+    "c_s_n": {
+     "increspatura": 5.6364183247385246e-06,
+     "corte": 2.4072785554363826e-05,
+     "resto": 2.4732796820856394e-05,
+     "ingresso": 2.2995021243105564e-05,
+     "create": 6.968550330348317e-06,
+     "senza_entrambe": 2.487884674691386e-05,
+     "tolto_ingresso": 2.3680071887756778e-05,
+     "tolte_create": 8.667856927518616e-06
+    },
+    "c_s_p": {
+     "increspatura": 4.474777991945076e-05,
+     "corte": 8.705604342796931e-05,
+     "resto": 9.770825023743519e-05,
+     "ingresso": 5.388666591149562e-05,
+     "create": 6.922278921609238e-05,
+     "senza_entrambe": 9.592273016889177e-05,
+     "tolto_ingresso": 6.953907194378987e-05,
+     "tolte_create": 8.23744849812212e-05
+    }
+   },
+   "controlli": {
+    "forward": 0.0,
+    "corte_y3": 6.406950774362485e-07,
+    "somma": 2.3283064365386963e-10
+   }
+  }
+ ]
+}
